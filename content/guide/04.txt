@@ -1,0 +1,45 @@
+id: asia
+ko-title: 동양의 또 다른 수학 전통
+en-title: Mathematical Traditions Across Asia
+ko-summary: 중국의 산술과 논증, 인도의 수와 급수, 조선의 조합적 탐구를 비교하여 수학사의 다원성을 이해한다.
+en-summary: Compare Chinese calculation and justification, Indian number systems and series, and Korean combinatorial explorations to appreciate the plurality of mathematical history.
+tags: 중국, 구장산술, 유휘, 인도, 브라마굽타, 마다바, 케랄라, 한국, 최석정, China, Liu Hui, India, Madhava, Korea, Choi
+related: classics, history, mathematicians, philosophy
+@@ history | 중국의 수학은 공식의 모음에 불과했는가 | Was Chinese mathematics merely a collection of rules? | NINE,CHINESE,LIU
+《구장산술》은 오랜 기간 축적된 문제와 절차를 담고 있으며, 토지 측량, 곡물 교환, 분배, 세금, 부피, 직각삼각형 계산, 연립 문제 등 다양한 영역을 포괄한다. 서양 수학사의 시각에서 이 책을 계산 기술의 집합으로만 평가하는 경우가 있었다. 그러나 문제가 어떻게 일반적인 방법으로 풀리는지, 그 방법을 어떻게 정당화하는지 살펴보면 다른 종류의 수학적 추론이 보인다.
+3세기 유휘가 남긴 주석은 계산 절차의 이유를 밝히고 그림에 의한 분해 및 재구성을 활용하는 중요한 전통을 보여 준다. 유휘의 원둘레와 원넓이에 관련된 다각형 계산을 현대적 언어로 설명할 때는 수치 근사와 극한을 구별해야 한다. 당대의 수학적 추론을 존중하되 현대 해석학의 엄밀한 극한 정의를 그에게 귀속해서는 안 된다.
+===
+The Nine Chapters on the Mathematical Art contains problems and procedures accumulated over a long period. They include surveying, grain exchange, division, taxation, volumes, right-triangle calculations and simultaneous problems. Some Western-centered histories treated the work as little more than calculation techniques. Examining how problems are generalized and methods justified reveals other forms of mathematical reasoning.
+Liu Hui's third-century commentary illustrates a tradition of explaining procedures and using geometrical dissection and reconstruction. When discussing his polygonal calculations related to circles in modern language, we must distinguish numerical approximation from a formally defined limit. His reasoning deserves respect without attributing modern rigorous analysis to him.
+@@ example | 연립방정식과 절차의 보편성 | Simultaneous equations and general procedures | NINE
+다음은 《구장산술》의 방정술과 같은 유형을 이해하기 위한 현대적 문제다. x+y=7이고 2x+y=11이라고 하자. 두 번째 식에서 첫 번째 식을 빼면 x=4이다. 첫 번째 식에 대입하면 y=3이다. 중요한 것은 이 두 수를 찾았다는 사실뿐 아니라, 비슷한 형태의 다른 문제에도 소거 절차를 적용할 수 있다는 점이다.
+오늘날 행렬의 행 연산을 사용하는 소거법과 고대 중국의 계산 배열 방식에는 비교할 만한 수학적 관계가 있다. 다만 현대의 행렬 표기, 벡터 공간, 선형변환 이론을 그대로 중국 고전의 개념으로 간주해서는 안 된다. 서로 닮은 알고리즘이 서로 다른 이론적 환경에서 작동할 수 있다는 점이 중요하다.
+===
+Consider a modern example related in type to the fangcheng procedures in the Nine Chapters: x+y=7 and 2x+y=11. Subtracting the first equation from the second gives x=4; substitution gives y=3. Beyond finding these values, the key idea is that elimination can apply to other problems of a similar form.
+Modern elimination using elementary row operations and ancient Chinese computational arrays exhibit mathematical relationships worth comparing. However, modern matrix notation, vector spaces and the theory of linear transformations are not concepts explicitly contained in the classical text. Similar algorithms can function in different theoretical settings.
+@@ history | 인도에서 이어진 수와 무한급수의 탐구 | India's exploration of number and infinite series | BRAHMA,MADHAVA,CHRON-500
+인도 수학에서는 십진 위치 기수법과 0, 양수 및 음수의 연산이 중요한 역할을 했다. 7세기 브라마굽타는 0과 음수에 관한 연산 규칙을 체계적으로 다루었다. 이러한 전통은 수가 양의 물량만을 나타내지 않고 상쇄와 관계를 표현할 수 있음을 보여 준다. 다만 0으로 나누는 문제에 관한 그의 설명은 현대의 규칙과 완전히 일치하지 않는다.
+남인도 케랄라의 마다바에게 귀속되는 삼각함수와 원주율 관련 무한급수의 연구는 근대 유럽 미적분학에 앞선 중요한 사례다. 마다바 자신의 수학 저술이 소실되었으므로 상당 부분은 후대 계승자들의 기록을 통해 파악한다. 이 성과를 근대 유럽의 미적분학 전체와 동일시하거나 직접 전파가 있었다고 단정하지 않는다.
+===
+Decimal place value, zero and operations involving positive and negative numbers played important roles in Indian mathematics. In the seventh century, Brahmagupta treated rules involving zero and negative numbers systematically. This shows that numbers can express cancellation and relations rather than only positive physical quantities. His treatment of division by zero, however, did not entirely match modern rules.
+Research on infinite series associated with Madhava of Kerala, including trigonometric and π-related expansions, predates European modern calculus. Much is known through records of later successors because Madhava's own mathematical writings have not survived. The achievements should not be equated with the entire modern European calculus or taken as evidence of direct transmission.
+@@ history | 조선의 조합적 탐구 | Combinatorial exploration in Joseon Korea | CHOI
+조선 후기에 최석정은 수학 저술 《구수략》을 통해 수의 배치와 조합에 관련된 문제를 탐구했다. 마방진과 서로 직교하는 라틴 방진의 사례는 특정한 양을 계산하는 작업을 넘어, 일정한 배열 조건을 만족하는 구조 자체가 연구의 대상이 될 수 있음을 보여 준다. 그의 작업은 동아시아 수학 전통 안에서 살펴야 하며, 서양의 발전 단계에 단순히 대입해서 평가할 필요는 없다.
+현대 라틴 방진은 각 행과 각 열에 주어진 기호가 정확히 한 번씩 나타나는 배열이다. 예를 들어 세 기호 A, B, C를 첫 행에는 A B C, 둘째 행에는 B C A, 셋째 행에는 C A B로 놓을 수 있다. 이는 현대적 입문 예시이고 최석정의 원문 배열을 그대로 옮긴 것이 아니다. 같은 대상을 여러 개의 배열 조건으로 연구하는 발상은 후대 조합론을 이해하는 다리가 된다.
+===
+In late Joseon Korea, Choi Seok-jeong investigated problems of arrangement and combination in his mathematical work Gusuryak. Magic squares and examples of orthogonal Latin squares show that research can concern configurations satisfying certain conditions, beyond calculating a particular quantity. His work should be read in its East Asian mathematical setting, not merely assigned to a stage of Western development.
+A modern Latin square uses prescribed symbols exactly once in each row and column. For three symbols A, B and C, the rows can be A B C, B C A and C A B. This is a new introductory example, not a transcription of Choi's text. Studying arrangements subject to multiple conditions can serve as a bridge to modern combinatorics.
+@@ reflection | 다원적인 수학사는 무엇을 바꾸는가 | What changes when mathematical history becomes plural? |
+수학 정리의 타당성은 어느 문명에서 만들어졌는지에 따라 달라지지 않는다. 그러나 사람들이 어떠한 문제에 관심을 두고 어떤 표기와 논증으로 접근했는지는 역사적으로 다양하다. 수학적 보편성과 수학적 활동의 문화적 다양성을 동시에 인식해야 한다.
+어떤 전통이 공리적 체계를 만들지 않았다고 해서 미성숙하다고 단정할 수 없고, 오늘날의 정리와 닮았다고 해서 당대에 현대적 개념이 그대로 있었다고 할 수도 없다. 역사의 빈칸을 우월성 경쟁으로 채우기보다 남은 자료, 후대 전승, 현대적 비교를 구분하여 탐구해야 한다.
+===
+The validity of a theorem does not depend on the civilization in which it was developed. Yet interests, notations and styles of reasoning varied historically. Mathematical universality and the cultural plurality of mathematical practices must both be recognized.
+A tradition need not be immature merely because it did not construct an axiomatic system. Nor does resemblance to a modern theorem show that an identical modern concept existed then. Rather than fill historical gaps with contests for superiority, distinguish surviving evidence, later traditions and modern comparison.
+@@ exercise | 직접 해보기 | Try it yourself |
+A B C / B C A / C A B 배열에서 각 행과 열에 각 기호가 한 번씩 나타나는지 확인하라. 첫 행의 두 기호만 서로 바꾸면 어떤 조건이 깨지는가?
+===
+Check whether each symbol appears once in each row and column of A B C / B C A / C A B. What fails if only the first two symbols in the first row are exchanged?
+@@ answer | 해설 | Explanation |
+원래 배열은 라틴 방진 조건을 만족한다. 첫 행을 B A C로 바꾸면 첫 열은 B,B,C, 둘째 열은 A,C,A가 되어 열 조건이 깨진다. 각 행의 성질만으로 전체 배열의 구조를 판단할 수 없음을 보여 준다.
+===
+The original arrangement satisfies the Latin-square condition. Changing the first row to B A C produces the columns B,B,C and A,C,A, so the column condition fails. Properties of individual rows do not alone determine the structure of the whole array.

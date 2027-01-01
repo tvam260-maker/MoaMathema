@@ -1,0 +1,45 @@
+id: calculus
+ko-title: 변화와 무한을 계산하다
+en-title: Calculating Change and Infinity
+ko-summary: 접선과 넓이의 문제에서 미적분학이 형성된 경로를 살피고, 극한과 미분 및 적분의 현대적 의미를 이해한다.
+en-summary: Trace the development of calculus through tangent and area problems and understand modern limits, derivatives and integrals.
+tags: 미적분, 뉴턴, 라이프니츠, 극한, 접선, 적분, 변화, 무한급수, calculus, Newton, Leibniz, limit, derivative
+related: classics, modern, lab, history, problems
+@@ history | 순간적인 변화를 어떻게 이해하는가 | How can instantaneous change be understood? | CALCULUS,MATH-OVERVIEW,MADHAVA
+곡선의 넓이와 부피, 운동하는 물체의 위치와 속도, 접선의 기울기를 구하는 문제는 오랜 역사적 배경을 지닌다. 그리스의 소진법은 면적이나 부피를 더 세밀한 도형으로 근사하며 논증하는 전통을 보여 준다. 인도의 케랄라 학파는 삼각함수 등에 관련된 무한급수를 탐구했다. 이러한 사례는 미적분학의 형성에 여러 수학적 문제의 역사적 맥락이 있었음을 알려 주되, 오늘날의 미적분학 체계와 그대로 동일시해서는 안 된다.
+17세기 뉴턴과 라이프니츠의 연구는 접선과 변화율, 넓이와 누적량에 관련된 계산 방법을 강력한 체계로 발전시켰다. 두 사람의 관점과 기호는 달랐고, 선행 수학자들의 연구를 바탕으로 발전했다. 미적분학의 전환은 개인의 우선권 문제에만 머무르지 않는다. 서로 달라 보이는 두 가지 변화의 문제를 하나의 수학적 관계로 조직했다는 점이 중요하다.
+===
+Areas and volumes bounded by curves, positions and velocities of moving objects, and tangent slopes have long histories. The Greek method of exhaustion developed arguments using progressively finer geometrical approximations. India's Kerala tradition investigated infinite series relating to trigonometric functions. Such examples provide historical context for the emergence of calculus without being identical to the modern calculus system.
+In the seventeenth century Newton and Leibniz developed methods concerning tangents, rates of change, areas and accumulation into powerful systems. Their approaches and notation differed and drew on prior work. The turning point was not merely a priority dispute; it involved organizing apparently different problems about change into a connected mathematical framework.
+@@ example | 평균과 순간의 차이 | Average versus instantaneous rate |
+물체의 위치를 s(t)=t²라고 가정하자. 여기서 t의 정의역과 단위를 정하고, s가 길이를 나타내도록 단위에 맞는 계수를 1로 둔다. 시간 t=2에서 t=2+h까지의 평균 변화율은 (s(2+h)−s(2))/h이다. h≠0일 때 식을 전개하면 ((2+h)²−4)/h=4+h가 된다.
+h가 0에 가까워지면 이 평균 변화율은 4에 가까워진다. 따라서 t=2에서의 미분계수는 4이다. h=0을 처음부터 대입해서 0/0으로 계산한 것이 아니라 h≠0인 범위에서 변화율을 구하고 극한을 취했다는 점을 주목하자. 미분은 순간 변화에 대한 문제를 극한을 통해 엄밀하게 표현하는 방식이다.
+===
+Suppose an object's position is modeled by s(t)=t². Specify the time domain and units, taking the coefficient to be one in compatible units. The average rate of change from t=2 to t=2+h is (s(2+h)−s(2))/h. For h≠0, expansion gives ((2+h)²−4)/h=4+h.
+As h approaches zero, the average rate approaches four. Thus the derivative at t=2 is four. We did not substitute h=0 at the beginning and calculate 0/0. We used a nonzero interval and then took a limit. Differentiation formulates instantaneous change rigorously through limits.
+@@ concept | 넓이와 누적량 | Area and accumulation |
+함수 f(x)=x가 0에서 1까지 정의되어 있을 때 그래프 아래의 넓이는 밑변과 높이가 모두 1인 직각삼각형의 넓이로 1/2이다. 적분 기호로는 ∫₀¹ x dx=1/2라고 쓴다. 직사각형으로 더 세밀하게 나누어 각 넓이를 합하고 구간의 폭을 줄이는 방법을 생각할 수도 있다.
+누적되는 양은 반드시 기하학적 넓이만을 의미하지 않는다. 일정 시간의 유량, 이동량, 일률의 누적 등 상황과 단위에 따라 다른 양을 나타낼 수 있다. 음의 값이 포함되면 부호 있는 적분과 기하학적 넓이를 구별해야 한다. 단위와 모델이 수식의 의미를 부여한다는 점은 제1장에서 측정의 문제와 연결된다.
+===
+For f(x)=x on [0,1], the area under the graph is that of a right triangle with base and height one: 1/2. In integral notation, ∫₀¹ x dx=1/2. One can also use increasingly fine rectangles, sum their areas and decrease the interval widths.
+Accumulation need not mean geometrical area alone. It may represent accumulated flow, displacement, or accumulated power over time, depending on the units and context. If negative values occur, distinguish signed integrals from geometrical area. Units and modeling conditions give meaning to the expression, as in the measurement discussion in Chapter 1.
+@@ concept | 미분과 적분은 어떤 관계인가 | How are differentiation and integration related? |
+연속함수 f가 주어졌다고 하고 A(x)=∫₀ˣ f(t)dt를 정의하자. 적절한 조건에서 A′(x)=f(x)가 성립한다. 다시 말해 x까지 누적한 양이 얼마나 빠르게 변하는지는 그 지점의 f의 값과 연결된다. 미적분학의 기본정리는 변화율과 누적량 사이의 관계를 보여 주는 중요한 결과다.
+현대의 정의는 19세기 이후 엄밀화된 극한 이론을 통해 기술할 수 있다. 역사적으로 뉴턴과 라이프니츠가 사용했던 여러 표현과 추론은 현대적인 ε–δ 정의와 동일하지 않았다. 오늘날의 미적분학 교재는 현재의 수학적 언어를 제공하는 반면, 원전은 당시의 문제를 이해하는 데 필요한 서로 다른 개념적 맥락을 제공한다.
+===
+Let f be continuous and define A(x)=∫₀ˣ f(t)dt. Under the relevant conditions, A′(x)=f(x). The rate of change of the accumulation up to x is linked to the value of f at that point. The fundamental theorem of calculus captures a central relationship between rates and accumulated quantities.
+Modern definitions can be formulated through rigorous limit theory developed particularly in the nineteenth century. Newton's and Leibniz's expressions and arguments were not identical to modern ε–δ definitions. A modern textbook provides today's mathematical language, whereas original texts provide the distinct conceptual setting of the earlier problems.
+@@ reflection | 무한한 과정과 유한한 결과 | Infinite processes and finite results |
+1/2+1/4+1/8+⋯는 처음 n개 항의 합이 1−1/2ⁿ이기 때문에 1로 수렴한다. 실제로 무한히 많은 덧셈을 끝냈다는 뜻이 아니라, 유한 부분합들의 수열이 일정한 값에 가까워지는 방식으로 무한급수의 값을 정의한다. 변화와 무한함을 다룬다고 해서 무엇이든 무조건 합산하거나 미분할 수 있는 것은 아니다. 조건이 달라지면 수렴하지 않거나 미분이 불가능할 수 있다.
+예컨대 f(x)=|x|는 x=0에서 연속이지만, 왼쪽 기울기 −1과 오른쪽 기울기 1이 달라 미분 가능하지 않다. 이 사례는 직관적으로 매끄럽다고 여겨지는 변화라는 말의 의미를 수학적으로 분명히 한다. 미적분의 성공은 무한을 막연히 상상한 데 있지 않고, 어떠한 극한이 성립하는지를 정의하고 논증하는 방법을 발전시킨 데 있다.
+===
+The series 1/2+1/4+1/8+⋯ converges to one because its first n terms sum to 1−1/2ⁿ. This does not mean that infinitely many additions were physically completed; an infinite series is defined through the limit of finite partial sums. Studying change and infinity does not make every expression summable or differentiable. Convergence or differentiability can fail under different conditions.
+For example, f(x)=|x| is continuous at zero but not differentiable there because its left slope is −1 and its right slope is 1. This clarifies mathematically what smooth change means. Calculus succeeds not through vague imagination of infinity, but through definitions and arguments about the conditions under which limits exist.
+@@ exercise | 직접 해보기 | Try it yourself |
+f(x)=x²+3x라고 하자. f(1+h)−f(1)을 전개하고 h로 나눠 x=1에서의 미분계수를 구하라.
+===
+Let f(x)=x²+3x. Expand f(1+h)−f(1), divide by h, and find the derivative at x=1.
+@@ answer | 해설 | Explanation |
+(1+h)²+3(1+h)−4=5h+h²이다. h≠0이면 변화율은 5+h, h→0이면 5이다.
+===
+(1+h)²+3(1+h)−4=5h+h². For nonzero h the rate is 5+h, whose limit as h approaches zero is five.

@@ -1,0 +1,45 @@
+id: structure
+ko-title: 수에서 구조로
+en-title: From Numbers to Structures
+ko-summary: 방정식의 해를 구하는 문제에서 대칭성과 군의 구조를 찾는 문제로 이동한 추상대수학의 전환을 살핀다.
+en-summary: Explore the shift in abstract algebra from solving equations to investigating symmetry and group structure.
+tags: 갈루아, 아벨, 군론, 대칭, 군, 환, 체, 구조, Galois, Abel, group, symmetry, ring, field, structure
+related: modern, classics, lab, philosophy
+@@ history | 해를 구하는 문제에서 해의 구조로 | From finding roots to investigating their structure | GROUP,GALOIS
+대수학의 오랜 관심사 가운데 하나는 다항방정식의 해를 주어진 계수와 사칙연산 및 근호로 표현하는 것이었다. 이차방정식에 대한 일반 공식처럼 삼차와 사차 방정식도 적절한 형태의 일반 해법이 발견되었다. 그러나 모든 오차방정식에 적용되는 같은 종류의 근호 공식은 존재하지 않는다. 19세기 아벨의 연구는 이러한 불가능성의 문제를 해결하는 데 중요한 성취였다.
+갈루아의 연구는 방정식의 근들 사이에 가능한 치환과 그 대수적 구조를 분석하여 어떤 방정식이 근호로 풀리는지를 이해하는 방향을 열었다. 이 변화에서 중요한 것은 기존의 계산 능력이 더 정교해졌다는 점뿐 아니라 해법의 존재 조건과 불가능성 자체가 연구의 대상이 되었다는 점이다. 현대 군론은 갈루아 이후 여러 수학자의 연구를 거쳐 보다 일반화되었다.
+===
+A long-standing concern in algebra was expressing roots of polynomial equations through known coefficients, arithmetic operations and radicals. General methods were found for quadratics, cubics and quartics. But there is no radical formula of the same kind for all quintic equations. Abel's nineteenth-century work was a major achievement in establishing this impossibility.
+Galois's work opened the way to understanding solvability by radicals through permissible permutations of roots and their algebraic structure. The change was not merely a refinement of computational power: conditions for the existence of a method, including impossibility, became objects of study. Modern group theory was generalized by many mathematicians after Galois.
+@@ concept | 대칭 속에 숨어 있는 연산 | Operations hidden in symmetry |
+정사각형을 중심을 기준으로 시계 방향 90° 회전시키면 꼭짓점의 위치는 바뀌지만 정사각형의 형태는 유지된다. 이 회전을 r이라고 하자. 두 번 회전하면 180°, 세 번이면 270°, 네 번이면 처음 상태로 돌아온다. 회전들의 집합은 e, r, r², r³로 나타낼 수 있고, 두 회전을 연속하여 실행하는 합성이 연산이 된다. 네 번 회전한 결과 r⁴는 아무 것도 하지 않는 항등변환 e와 같다.
+이 연산에는 역원도 있다. r의 역원은 r³이다. r을 실행한 뒤 r³을 실행하면 원래 위치로 돌아오기 때문이다. 회전의 합성은 결합법칙을 만족한다. 회전만을 고려한 이 네 개 변환은 군을 이루며, 반사까지 포함하는 정사각형의 전체 대칭군에는 여덟 개 변환이 있다. 일상적 대칭을 연산의 규칙으로 번역하면 대수의 대상이 꼭 수일 필요는 없다는 점이 드러난다.
+===
+Rotating a square clockwise by 90° about its center permutes the vertices while preserving the shape. Call this rotation r. Two applications give 180°, three give 270°, and four restore the initial position. The rotations are represented by e, r, r² and r³, with composition of rotations as the operation. The fourth power r⁴ equals the identity transformation e.
+The operation also has inverses. The inverse of r is r³, since performing them in succession restores the initial position. Composition is associative. These four rotations constitute a group; the full symmetry group of the square, including reflections, has eight transformations. Translating familiar symmetry into operations reveals that algebraic objects need not be numbers.
+@@ concept | 군과 환, 체의 차이 | Groups, rings and fields |
+군은 집합 G와 두 원소에 적용하는 연산이 주어졌을 때 닫힘, 결합법칙, 항등원, 역원이라는 조건을 만족하는 구조다. 덧셈을 하는 정수의 집합 ℤ은 군이다. 항등원 0과 각 정수 n의 역원 −n이 있으며, 두 정수의 합은 다시 정수다. 그러나 자연수 전체는 덧셈에 관하여 일반적으로 군이 아니다. 양의 자연수의 덧셈 역원이 자연수 안에 없기 때문이다.
+환과 체는 두 가지 연산(흔히 덧셈과 곱셈) 및 그 사이의 분배법칙을 포함한 구조를 연구한다. 정수는 덧셈과 곱셈에 대해 환이지만, 0이 아닌 모든 원소가 곱셈 역원을 가지는 체는 아니다. 예를 들어 2의 역원 1/2는 정수가 아니다. 유리수는 체의 대표적 예다. 이러한 정의는 수학적 대상의 이름보다 그 대상들이 만족하는 관계가 중요하다는 점을 보여 준다.
+===
+A group consists of a set G with a binary operation satisfying closure, associativity, an identity and inverses. The integers ℤ under addition form a group: zero is the identity, −n is the inverse of n, and sums of integers are integers. Natural numbers under addition generally do not form a group because additive inverses of positive natural numbers lie outside the set.
+Rings and fields investigate structures with two operations, commonly addition and multiplication, related through laws such as distributivity. Integers form a ring under these operations but not a field, since not every nonzero integer has a multiplicative inverse in the integers. The inverse of two, one-half, is not an integer. The rational numbers form a field. These definitions focus on relations obeyed by mathematical objects rather than their names.
+@@ example | 서로 다른 대상이 같은 구조를 가진다 | Different objects with the same structure |
+정사각형의 네 회전을 0°, 90°, 180°, 270°라는 값 대신 0,1,2,3이라는 기호로 나타내고 두 숫자를 더한 뒤 4로 나눈 나머지로 표시한다고 하자. 예를 들어 3+2는 4로 나눈 나머지 1이 된다. 회전으로 읽으면 270°와 180°를 연속해서 실행한 결과가 90°와 같다는 뜻이다.
+이 대응은 군의 연산을 그대로 보존하는 일대일 대응이다. 이러한 구조 보존 관계를 동형이라고 부른다. 하나는 공간에서의 변환이고 다른 하나는 나머지 연산이지만, 군으로서의 구조는 동일하다. 추상화의 힘은 대상을 표면적 모습에 따라 분류하는 것이 아니라 연산과 관계의 성질을 보존하는 방식으로 비교할 수 있게 하는 데 있다.
+===
+Label the four rotations not as angles but as 0,1,2,3. Add the labels and take the remainder modulo four. For example, 3+2 gives remainder one. As rotations, applying 270° and 180° is equivalent to 90°.
+This bijection preserves the group operation. Such a structure-preserving correspondence is called an isomorphism. One group consists of transformations in space and the other of modular arithmetic, yet they share the same group structure. Abstraction enables comparison by preserved properties of operations and relations rather than by superficial appearance.
+@@ reflection | 구조는 대상보다 근본적인가 | Are structures more fundamental than objects? | STRUCT,PHIL-MATH
+수학적 구조주의에 따르면 개별적인 수학적 대상의 중요한 성질은 그 대상이 어떤 구조 속에서 차지하는 위치와 관계에 있다. 그러므로 정수나 회전의 경우에도 어떤 구체적인 구현을 사용하느냐보다, 연구하려는 연산 구조의 성질이 더 중요할 수 있다.
+그러나 모든 수학적 활동을 구조주의라는 하나의 철학으로 환원할 수는 없다. 수학자들이 구조를 비교하는 방법을 사용하는 것과 구조가 인간과 독립적으로 존재한다고 주장하는 것은 다른 명제다. 또 동형 여부만으로 모든 문맥에서 완전히 동일한 대상이라고 단정할 수는 없다. 응용이나 역사적 의미는 별도로 고려해야 한다. 다음 장에서는 수학적 구조를 기술하는 기초 개념으로 부상한 집합과 무한을 다룬다.
+===
+According to mathematical structuralism, important properties of an object concern its position and relations in a structure. For integers or rotations, the relevant operational structure can therefore matter more than a particular concrete realization.
+Yet mathematical practice cannot simply be reduced to a single philosophy called structuralism. The methodological practice of comparing structures is distinct from claiming that structures exist independently of humans. Isomorphism does not by itself make objects identical in every context; applications and historical meaning may require separate consideration. The next chapter considers sets and infinity as concepts for describing mathematical structures.
+@@ exercise | 직접 해보기 | Try it yourself |
+정사각형의 90° 회전을 r이라 하자. r²와 r³을 연속하여 실행하면 어떤 회전과 같은가? 4를 법으로 한 덧셈으로 설명하라.
+===
+Let r be a 90° clockwise rotation of a square. What rotation equals applying r² and then r³? Explain through addition modulo four.
+@@ answer | 해설 | Explanation |
+r²r³=r⁵=r이다. 2+3=5이고 5를 4로 나눈 나머지가 1이기 때문이다. 총 450° 회전은 90° 회전과 같은 변환이다.
+===
+r²r³=r⁵=r. Two plus three is five, whose remainder modulo four is one. A rotation by 450° is the same transformation as a 90° rotation.

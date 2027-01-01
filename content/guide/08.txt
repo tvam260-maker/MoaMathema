@@ -1,0 +1,49 @@
+id: space
+ko-title: 공간은 하나뿐인가
+en-title: Is There Only One Geometry?
+ko-summary: 평행선 공준과 비유클리드 기하학에서 공리, 상대적 무모순성, 수학적 모델과 실재의 관계를 탐구한다.
+en-summary: Explore the parallel postulate, non-Euclidean geometries, relative consistency and the relation between models and reality.
+tags: 비유클리드, 공리, 평행선, 로바쳅스키, 볼리아이, 리만, 벨트라미, 구면, non-Euclidean, geometry, parallel, Riemann, Beltrami
+related: classics, modern, lab, philosophy
+@@ history | 평행선 공준이 제기한 문제 | The problem of the parallel postulate | NON-EUCLID,EUCLID
+유클리드 기하학에서 평행선 공준은 다른 공준에 비해 복잡한 형태를 가진다. 후대 수학자들이 다른 전제만으로 이 공준을 증명할 수 있는지를 오랫동안 탐구했다. 적절한 유클리드 기하 체계에서 평행선 공준은 한 직선 밖의 한 점을 지나 그 직선과 만나지 않는 평행선이 정확히 하나라는 명제와 동치인 형태로 제시될 수 있다.
+19세기 로바쳅스키와 볼리아이의 연구는 평행선 공준을 바꾼 기하학을 체계적으로 탐구하는 중요한 변화를 이루었다. 리만의 기하학적 관점은 공간과 그 구조를 더 폭넓게 연구하는 길을 열었다. 다만 이들을 모두 같은 종류의 비유클리드 기하학을 발견한 인물로 묶거나 그 즉시 모든 모순의 부재를 증명했다고 설명해서는 안 된다.
+===
+Euclid's parallel postulate has a more complex form than the other postulates. Mathematicians long investigated whether it could be derived from other assumptions. Within an appropriate Euclidean framework, an equivalent statement is that exactly one line through a point outside a given line is parallel to it and does not meet it.
+Nineteenth-century work by Lobachevsky and Bolyai marked a major shift toward systematically investigating a geometry with a different parallel assumption. Riemann's geometrical perspective opened wider studies of spaces and their structures. They should not all be described as discovering the same kind of non-Euclidean geometry or as immediately proving absolute freedom from contradiction.
+@@ concept | 평면과 구면 그리고 쌍곡 공간 | Plane, sphere and hyperbolic space |
+평평한 유클리드 평면에서는 삼각형의 내각의 합이 180°이다. 구면에서 직선에 해당하는 지오데식(국소적으로 직진하는 경로)을 큰원의 호로 생각하면 사정이 달라진다. 북극에서 적도의 서로 90° 떨어진 두 지점으로 내려가고, 그 두 지점을 적도를 따라 연결하자. 세 꼭짓점의 내각이 모두 90°이므로 합은 270°이다.
+이것은 일상적인 자와 각도기로 그린 평면 삼각형이 아니라 구면 위의 큰원 호로 이루어진 삼각형이다. 쌍곡 기하학에서는 비퇴화 삼각형의 내각의 합이 180°보다 작다. 서로 다른 기하학은 같은 정의를 아무 조건 없이 적용하는 것이 아니라 공간, 거리, 곡률, 직선에 해당하는 개념의 설정에 차이가 있음을 보여 준다.
+===
+On a flat Euclidean plane the angles of a triangle add up to 180°. On a sphere, consider geodesics—locally straight paths—as arcs of great circles. Travel from the North Pole down to two equatorial points separated by 90°, then connect the two points along the equator. Each corner is a right angle, giving a total of 270°.
+This is a triangle on a sphere formed by great-circle arcs, not an ordinary triangle drawn with a ruler on a flat sheet. In hyperbolic geometry, the angle sum of a nondegenerate triangle is less than 180°. Different geometries do not simply apply identical definitions without conditions; they differ in the specification of space, distance, curvature and the notion of straightness.
+@@ concept | 비교 도해: 삼각형의 각도 | Comparison: triangle angle sums |
+평면: 60°+60°+60°=180° (정삼각형 예시)
+구면: 90°+90°+90°=270° (북극과 적도를 이용한 예시)
+쌍곡 공간: 내각의 합이 180° 미만 (비퇴화 측지 삼각형)
+이 비교에서 예시들의 각도와 변의 길이는 서로 같다는 전제는 없다. 핵심은 기하학의 구조에 따라 정리의 조건과 귀결이 달라진다는 점이다. 구면의 큰원은 전체로서 닫힌 곡선이므로 평행선 공준 하나만 간단히 교체하면 완전한 구면 기하학이 된다고 설명하는 것 역시 지나친 단순화다.
+===
+Plane: 60°+60°+60°=180° (an example of an equilateral triangle).
+Sphere: 90°+90°+90°=270° (the pole-and-equator example).
+Hyperbolic space: interior angles sum to less than 180° (nondegenerate geodesic triangles).
+There is no assumption that the angles or side lengths of these examples match. The key is that the conditions and consequences of a theorem depend on the geometry. A great circle is closed as a whole, so reducing all of spherical geometry to a simple replacement of one postulate would be an oversimplification.
+@@ history | 상대적 무모순성이라는 전환 | The significance of relative consistency | NON-EUCLID,BELTRAMI
+비유클리드 기하학을 연구하는 것과 그 체계가 모순을 만들지 않는다는 사실을 입증하는 것은 구분해야 한다. 1868년 벨트라미의 연구는 쌍곡 기하학을 유클리드 기하학 안에서 해석하는 모델을 제공하는 중요한 역할을 했다. 뒤이어 모델 연구가 발전함에 따라 비유클리드 기하학의 무모순성 문제를 유클리드 기하학의 무모순성에 상대적으로 연결할 수 있게 되었다.
+상대적 무모순성이란, 적절한 모델을 제공하는 체계가 모순이 없다는 조건 아래 다른 체계에서도 모순이 나오지 않는다는 식의 결과다. 이 접근은 유클리드 기하학의 공리들을 모두 먼저 절대적으로 증명했다고 전제하지 않는다. 형식적 체계가 성립할 수 있는 여러 가능성을 비교하는 수학적 방법이 발전한 것이다.
+===
+Investigating a non-Euclidean geometry is distinct from establishing that it cannot generate a contradiction. Beltrami's work in 1868 played an important role in providing interpretations of hyperbolic geometry within Euclidean geometry. As model constructions developed further, the consistency question for non-Euclidean geometry could be related to that of Euclidean geometry.
+Relative consistency establishes that, given the consistency of a suitable modeling system, a further system is consistent as well. This does not presuppose an absolute proof of all Euclidean axioms. It develops mathematical methods for comparing different possible formal systems.
+@@ reflection | 수학적 진리는 상대적인가 | Is mathematical truth relative? |
+서로 다른 기하학이 공존할 수 있다는 사실은 모든 수학적 주장이 아무렇게나 참이라는 뜻이 아니다. 각 정리의 정의, 가정, 결론이 명확해져야 한다는 뜻이다. 특정 공리계에서 증명된 정리는 그 체계에서 정해진 추론에 따라 다루어진다. 다른 공리계로 이동하면 어떤 명제가 유지되는지 또는 달라지는지 새로운 질문이 생긴다.
+물리적 세계를 설명하는 기하학을 선택하는 일은 또 다른 문제다. 수학적으로 이론을 구성하는 일과 실제 측정에 비추어 모델의 적합성을 평가하는 일은 구분된다. 추상적 가능성과 경험적 타당성 사이의 긴장은 수학이 현실에서 사용될 때 어떤 판단이 필요한지를 보여 준다. 공간 연구는 결국 대상의 내부 성질뿐 아니라 구조와 관계를 비교하는 현대 수학의 중심 문제로 이어진다.
+===
+The coexistence of different geometries does not make mathematical claims true arbitrarily. It means that definitions, assumptions and conclusions must be explicit. A theorem proved in a given axiomatic system is treated according to its rules. Moving to another system raises questions about which propositions remain valid and which change.
+Selecting a geometry to describe physical reality is a different problem. Constructing a mathematical theory and evaluating its suitability against measurements are distinct. The tension between abstract possibility and empirical adequacy shows why judgment matters in applications. The study of space leads toward a modern concern with comparing structures and relations.
+@@ exercise | 직접 해보기 | Try it yourself |
+북극과 적도 위의 두 점(경도 차이 90°)으로 만든 구면 삼각형에서 내각의 합을 계산하라. 이것이 유클리드 평면 삼각형의 정리를 반박하는가?
+===
+Calculate the angle sum of a spherical triangle whose vertices are the North Pole and two equatorial points separated by 90° of longitude. Does it refute the Euclidean plane-triangle theorem?
+@@ answer | 해설 | Explanation |
+내각은 세 개 모두 90°이므로 합은 270°이다. 평면의 직선이 아니라 구면의 큰원 호로 이루어진 삼각형이므로 유클리드 평면 삼각형 정리의 전제를 만족하지 않는다. 다른 기하학적 구조에서 얻은 결과이다.
+===
+All three angles are right angles, so their sum is 270°. The figure uses great-circle arcs on a sphere, not straight segments in the Euclidean plane, so the premises of the Euclidean theorem are not satisfied. It is a result in a different geometrical structure.

@@ -1,0 +1,45 @@
+id: counting
+ko-title: 인간은 왜 세기 시작했는가
+en-title: Why Did Humans Begin to Count?
+ko-summary: 수는 물건에서 추출된 관계인가, 독립적인 대상인가? 일대일 대응에서 위치 기수법까지, 수학의 출발을 살핀다.
+en-summary: Is number a relation abstracted from objects, or an independent object? Explore the beginnings of mathematical thought, from one-to-one correspondence to numeral systems.
+tags: 수, 수량, 자연수, 측량, 추상화, 자연수, number, counting, abstraction, measurement
+related: classics, modern, history, philosophy
+@@ history | 세는 행위와 수의 표현 | Counting and representing number | MATH-OVERVIEW,EGY-NUM
+집에 돌아오는 양을 우리 안에 들일 때 한 마리마다 돌 하나를 다른 바구니로 옮긴다고 상상해 보자. 다음 날 아침 돌과 양을 다시 짝지을 수 있다면, 양의 이름이나 무늬를 기억하지 않고도 몇 마리가 없는지 알아낼 수 있다. 이 장면은 특정한 고고학적 사건을 재현한 것이 아니라 수 개념의 발생을 설명하기 위한 현대적 사고 실험이다. 물건 한 개와 표시 한 개를 대응시킨다는 간단한 행위에, 서로 전혀 다른 대상이 공통된 양적 성질을 가질 수 있다는 추상화가 이미 담겨 있다.
+기록이 남기 시작하면 이전에 있던 양과 오늘 있는 양을 비교하고, 내일의 수요를 예상하고, 다른 사람에게 수량을 전달할 수 있다. 이러한 행위는 교환, 물자의 관리, 달력, 분배 및 측정과 결합하여 여러 사회에서 서로 다른 수학적 표현을 낳았다. 다만 남아 있는 기록만으로 인류가 처음으로 수를 생각한 때나 한 가지 공통의 기원을 확정할 수는 없다. 역사적 자료의 부재를 사고 자체의 부재로 착각하지 않는 것이 출발점이다.
+===
+Imagine moving one pebble into a basket for each sheep entering a pen. The next morning, pairing sheep with pebbles can show whether any are missing without remembering their names or markings. This is a modern thought experiment, not a reconstruction of a specific archaeological event. In matching one object to one sign, we already abstract a shared quantitative feature across very different objects.
+Once quantities can be recorded, people can compare yesterday with today, anticipate future needs, and communicate quantities. These practices interacted with exchange, storage, calendars, division of resources and measurement, leading to different mathematical representations in different societies. Surviving records cannot establish the first moment when humans conceived number or a single universal origin. Absence of surviving evidence is not evidence that mathematical thought was absent.
+@@ concept | 수와 숫자는 같은 것이 아니다 | Number is not numeral |
+자연수 7은 손가락 일곱 개, 나무 막대 일곱 개, 일곱 번의 소리로 나타낼 수 있다. 7, VII, 111(이진법)은 표기법은 다르지만 동일한 수를 가리킬 수 있다. 우리가 글자 7을 지운다고 해서 수 7에 관한 수학적 관계까지 사라지지는 않는다. 숫자라는 기호와 수라는 개념을 구별하면, 수학의 핵심이 단순한 기호 조작만으로 설명되지 않는다는 사실이 드러난다.
+오늘날에는 자연수를 순서에 따른 위치로 볼 수도 있고, 유한한 모임이 가진 원소의 개수로 볼 수도 있다. 첫째는 순서의 측면이고 둘째는 크기의 측면이다. 경주에서 일곱 번째라는 말과 참가자가 일곱 명이라는 말은 동일한 수를 사용하지만 관심의 대상이 다르다. 덧셈과 곱셈은 이러한 공통적 구조에 일정한 규칙을 부여한다.
+===
+The natural number seven may be represented by seven fingers, seven sticks, or seven sounds. The numerals 7, VII and 111 in binary can denote the same number. Erasing the written symbol 7 does not erase the mathematical relationships involving seven. Distinguishing the notation from the concept shows why mathematics cannot be reduced simply to manipulating written marks.
+Natural numbers may express positions in an ordered sequence or sizes of finite collections. The first use is ordinal, the second cardinal. Finishing seventh in a race and having seven participants use the same number but concern different things. Addition and multiplication give regular operations to this common structure.
+@@ example | 위치가 의미를 바꾸는 기수법 | Place value changes meaning |
+십진법의 304는 3×100+0×10+4이다. 같은 세 가지 숫자라도 순서가 바뀌면 값이 달라진다. 이진법에서는 1011₂=1×8+0×4+1×2+1=11₁₀이다. 기호 자체보다 기호가 놓인 위치와 기수(밑)가 중요하다. 위치적 기수법은 적은 수의 기호를 반복하여 매우 큰 수를 표시할 수 있게 한다.
+이 사례는 나중에 만나는 추상 구조의 작은 예다. 서로 다른 표기에서 어떤 관계를 유지하고 어떤 표현만 바꾸는지 살피면, 수학적 번역의 원리도 이해할 수 있다. 현대 컴퓨터의 이진 표현도 이와 연결되지만, 고대의 위치적 기수법을 컴퓨터의 발명으로 소급해서 설명할 수는 없다.
+===
+In decimal notation 304 means 3×100+0×10+4. Reordering the symbols changes the value. In binary, 1011₂=1×8+0×4+1×2+1=11₁₀. The position and base matter more than a symbol in isolation. Positional notation can express very large numbers using a small repeated alphabet.
+This is a modest preview of abstract structure. By asking which relations are preserved and which representations change, we see how mathematical translation works. Modern binary computers are connected to this idea, but ancient place-value systems must not be described as though they were invented for computers.
+@@ concept | 양을 세는 것과 측정하는 것 | Counting versus measuring |
+사과 다섯 개의 개수는 보통 정확히 셀 수 있다. 그러나 탁자의 길이를 자로 잴 때는 단위와 측정 도구가 필요하며 관측값에는 오차가 있을 수 있다. 길이 2.35m는 현실의 물체에 대한 측정 결과인 동시에 연속적인 양을 수로 대응시키는 모델이다. 수학 안에서는 정확히 정의된 길이와 실수의 관계를 연구하지만, 현실에서 얻은 숫자는 관측 절차와 그 한계를 갖는다.
+이 차이를 잊으면 도구가 내놓은 정밀한 소수점 자릿수를 대상의 정확성과 혼동하기 쉽다. 모델을 세울 때 무엇을 셌는가, 무엇을 측정했는가, 어떤 단위를 선택했는가, 무엇을 생략했는가를 묻는 것은 오늘날의 통계·과학·AI에서도 중요하다. 수학은 세계를 이해하는 강력한 방법이지만 세계에 대한 모든 판단과 동일하지는 않다.
+===
+Five apples can normally be counted exactly. Measuring a table requires a unit and an instrument, and the observed value may contain error. A length of 2.35 metres is both an observation about an object and a numerical model of continuous quantity. Mathematics studies precisely defined lengths and real numbers, whereas measurements have procedures and limitations.
+Confusing these can turn a tool’s many decimal places into false confidence about the object. What was counted or measured? Which unit was chosen? What was left out? Such questions matter in statistics, science and AI. Mathematics is a powerful way to understand the world; it is not identical to every judgment about the world.
+@@ reflection | 추상화는 현실의 부정인가 | Is abstraction a rejection of reality? |
+같은 수량을 가진 구슬과 책을 동일하게 취급하는 것은 그것들의 물질적인 차이를 잠시 보류한다는 뜻이다. 그러나 추상화가 차이를 모두 부정하는 것은 아니다. 우리가 관심을 갖는 관계를 선택하여 더 분명히 드러내는 것이다. 추상화는 생산적이면서도 선택적이다. 수학적 표현이 적절한가를 평가하려면 그 표현이 어떤 목적을 갖고 있는지도 보아야 한다.
+이 책의 첫 질문은 '인간은 왜 수를 발명했는가?'에 머물지 않는다. 수학적 대상을 발견한 것인지 발명한 것인지, 여러 표기와 서로 다른 문화의 수학이 동일한 관계를 탐구한다고 말할 근거가 무엇인지 묻는다. 이 질문들은 마지막 장의 연산, 이해, 판단의 문제까지 이어진다.
+===
+Treating equally numerous beads and books alike is a temporary suspension of their material differences, not a denial of all differences. Abstraction selects relationships in order to make them clearer. It is productive but selective. To evaluate whether a representation is appropriate, we must also consider its purpose.
+Our opening question is not merely why humans invented numbers. Were mathematical objects discovered or invented? On what basis can we say that different notations and cultural mathematical practices investigate the same relations? These questions lead all the way to calculation, understanding and judgment in the final chapter.
+@@ exercise | 직접 해보기 | Try it yourself |
+13을 이진법으로 표현하고, 왜 1101₂와 13₁₀의 값이 같은지 설명하라. 또 책 13권과 사람 13명은 어떤 점에서 같은가, 어떤 점에서는 비교하기 어려운가?
+===
+Write thirteen in binary and explain why 1101₂ and 13₁₀ have the same value. In what respect are thirteen books and thirteen people the same, and in what respects are they difficult to compare?
+@@ answer | 해설 | Explanation |
+13=8+4+1이므로 1101₂이다. 양자는 일대일 대응을 만들 수 있다는 의미에서 수량이 같다. 책과 인간의 가치나 기능이 같다는 결론은 수량의 동등성에서 나오지 않는다.
+===
+Thirteen equals eight plus four plus one, so its binary representation is 1101₂. One can pair the two collections one-to-one, so their cardinalities agree. Equal cardinality does not imply equal value or function.

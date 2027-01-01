@@ -1,0 +1,121 @@
+{
+  "build": "0.111-20270101.1",
+  "scope": "HTTP byte checks, preview hash, declared CSS text color pairs; not browser rendering",
+  "results": [
+    {
+      "id": "HTTP-index.html",
+      "result": "PASS",
+      "observed": "HTTP 200 및 파일 바이트 일치: index.html"
+    },
+    {
+      "id": "HTTP-app.js",
+      "result": "PASS",
+      "observed": "HTTP 200 및 파일 바이트 일치: app.js"
+    },
+    {
+      "id": "HTTP-styles.css",
+      "result": "PASS",
+      "observed": "HTTP 200 및 파일 바이트 일치: styles.css"
+    },
+    {
+      "id": "HTTP-locales.js",
+      "result": "PASS",
+      "observed": "HTTP 200 및 파일 바이트 일치: locales.js"
+    },
+    {
+      "id": "HTTP-guide-data.js",
+      "result": "PASS",
+      "observed": "HTTP 200 및 파일 바이트 일치: guide-data.js"
+    },
+    {
+      "id": "HTTP-sw.js",
+      "result": "PASS",
+      "observed": "HTTP 200 및 파일 바이트 일치: sw.js"
+    },
+    {
+      "id": "HTTP-manifest.webmanifest",
+      "result": "PASS",
+      "observed": "HTTP 200 및 파일 바이트 일치: manifest.webmanifest"
+    },
+    {
+      "id": "HTTP-assets/icon-192.png",
+      "result": "PASS",
+      "observed": "HTTP 200 및 파일 바이트 일치: assets/icon-192.png"
+    },
+    {
+      "id": "HTTP-assets/icon-512.png",
+      "result": "PASS",
+      "observed": "HTTP 200 및 파일 바이트 일치: assets/icon-512.png"
+    },
+    {
+      "id": "HTTP-assets/icon-maskable-512.png",
+      "result": "PASS",
+      "observed": "HTTP 200 및 파일 바이트 일치: assets/icon-maskable-512.png"
+    },
+    {
+      "id": "PREVIEW-CSS",
+      "result": "PASS",
+      "observed": "내장 CSS CSP SHA-256 대조"
+    },
+    {
+      "id": "PREVIEW-JS",
+      "result": "PASS",
+      "observed": "내장 JS CSP SHA-256 대조"
+    },
+    {
+      "id": "PREVIEW-DEPENDENCY",
+      "result": "PASS",
+      "observed": "단일 HTML: 외부 파일/manifest 의존성 없음"
+    },
+    {
+      "id": "COLOR-light-ink-bg",
+      "result": "PASS",
+      "observed": "light ink/bg: 11.87:1 (정의된 색상 쌍만 검사)"
+    },
+    {
+      "id": "COLOR-light-muted-surface",
+      "result": "PASS",
+      "observed": "light muted/surface: 5.99:1 (정의된 색상 쌍만 검사)"
+    },
+    {
+      "id": "COLOR-light-ink-soft",
+      "result": "PASS",
+      "observed": "light ink/soft: 11.22:1 (정의된 색상 쌍만 검사)"
+    },
+    {
+      "id": "COLOR-light-primary-surface",
+      "result": "PASS",
+      "observed": "light primary/surface: 11.70:1 (정의된 색상 쌍만 검사)"
+    },
+    {
+      "id": "COLOR-light-hero-ink-hero",
+      "result": "PASS",
+      "observed": "light hero-ink/hero: 11.87:1 (정의된 색상 쌍만 검사)"
+    },
+    {
+      "id": "COLOR-dark-ink-bg",
+      "result": "PASS",
+      "observed": "dark ink/bg: 15.00:1 (정의된 색상 쌍만 검사)"
+    },
+    {
+      "id": "COLOR-dark-muted-surface",
+      "result": "PASS",
+      "observed": "dark muted/surface: 8.37:1 (정의된 색상 쌍만 검사)"
+    },
+    {
+      "id": "COLOR-dark-ink-soft",
+      "result": "PASS",
+      "observed": "dark ink/soft: 9.10:1 (정의된 색상 쌍만 검사)"
+    },
+    {
+      "id": "COLOR-dark-primary-surface",
+      "result": "PASS",
+      "observed": "dark primary/surface: 6.96:1 (정의된 색상 쌍만 검사)"
+    },
+    {
+      "id": "COLOR-dark-hero-ink-hero",
+      "result": "PASS",
+      "observed": "dark hero-ink/hero: 10.23:1 (정의된 색상 쌍만 검사)"
+    }
+  ]
+}

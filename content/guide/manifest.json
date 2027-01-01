@@ -1,0 +1,90 @@
+{
+  "version": "0.1-draft",
+  "status": "editorial-draft",
+  "historicalSourceReview": "selected secondary sources checked; no primary source transcription",
+  "expertReview": "pending",
+  "translationReview": "pending",
+  "stats": {
+    "chapters": 12,
+    "sections": 85,
+    "sourceCount": 34,
+    "tableCount": 12,
+    "koBodyChars": 24585,
+    "enBodyChars": 47386,
+    "enBodyWords": 7009,
+    "perChapter": [
+      {
+        "chapter": 1,
+        "id": "counting",
+        "koBodyChars": 2116,
+        "enBodyWords": 595
+      },
+      {
+        "chapter": 2,
+        "id": "ancient",
+        "koBodyChars": 1876,
+        "enBodyWords": 519
+      },
+      {
+        "chapter": 3,
+        "id": "proof",
+        "koBodyChars": 2096,
+        "enBodyWords": 599
+      },
+      {
+        "chapter": 4,
+        "id": "asia",
+        "koBodyChars": 1986,
+        "enBodyWords": 590
+      },
+      {
+        "chapter": 5,
+        "id": "algebraic-language",
+        "koBodyChars": 1946,
+        "enBodyWords": 533
+      },
+      {
+        "chapter": 6,
+        "id": "coordinates",
+        "koBodyChars": 1880,
+        "enBodyWords": 516
+      },
+      {
+        "chapter": 7,
+        "id": "calculus",
+        "koBodyChars": 1890,
+        "enBodyWords": 516
+      },
+      {
+        "chapter": 8,
+        "id": "space",
+        "koBodyChars": 1908,
+        "enBodyWords": 568
+      },
+      {
+        "chapter": 9,
+        "id": "structure",
+        "koBodyChars": 2058,
+        "enBodyWords": 575
+      },
+      {
+        "chapter": 10,
+        "id": "infinity",
+        "koBodyChars": 1962,
+        "enBodyWords": 595
+      },
+      {
+        "chapter": 11,
+        "id": "foundations",
+        "koBodyChars": 2125,
+        "enBodyWords": 606
+      },
+      {
+        "chapter": 12,
+        "id": "ai-judgment",
+        "koBodyChars": 2742,
+        "enBodyWords": 797
+      }
+    ]
+  }
+}

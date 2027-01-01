@@ -1,0 +1,45 @@
+id: coordinates
+ko-title: 도형과 방정식의 만남
+en-title: When Geometry Meets Equations
+ko-summary: 좌표와 방정식으로 도형을 표현하면서 서로 다른 수학 분야를 연결하는 해석기하학의 의미를 살핀다.
+en-summary: Explore analytic geometry as a bridge between mathematical fields through coordinates and equations representing figures.
+tags: 데카르트, 페르마, 해석기하학, 좌표, 직선, 원, 함수, Descartes, analytic geometry, coordinate, circle
+related: classics, modern, lab, history
+@@ history | 기하학과 대수학을 연결하다 | Connecting geometry and algebra | DESCARTES,MATH-OVERVIEW
+17세기 유럽에서는 도형의 문제를 대수적 관계로 나타내고 다시 기하적으로 구성하는 방법이 새로운 연구 방향을 이루었다. 데카르트의 1637년 《기하학》은 그 중요한 전환을 상징한다. 이 시기에는 페르마를 비롯한 다른 수학자들의 관련 연구도 있었다. 오늘날 가르치는 Cartesian 좌표와 운동하는 점의 그래프를 데카르트가 처음부터 완전한 현대적 형태로 제시한 것은 아니므로, 역사적 방법과 후대의 교육적 표현을 구별한다.
+대수와 기하의 연결은 단순히 계산량을 줄이는 기술 이상의 의미를 갖는다. 도형을 이루는 점들의 위치를 수의 쌍으로 나타내면 도형의 성질이 변수 사이의 관계로 표현된다. 반대로 방정식을 만족하는 수의 쌍을 좌표에 나타내면 기호적 관계는 볼 수 있는 형태가 된다. 한 영역에서 어려운 문제를 다른 영역의 방법으로 풀 수 있는 가능성이 생긴다.
+===
+In seventeenth-century Europe, expressing geometrical problems through algebraic relationships and reconstructing figures from them became a new research direction. Descartes's Geometry of 1637 symbolizes this turning point. Related work was also carried out by mathematicians including Fermat. Descartes did not present today's Cartesian coordinate system and graphs of moving points in their complete modern classroom form. Historical methods and later pedagogy must be distinguished.
+Connecting algebra and geometry means more than reducing computation. When a point's position is represented by a pair of numbers, geometrical properties become relations between variables. Conversely, plotting coordinate pairs satisfying an equation turns a symbolic relation into a visible form. Problems difficult in one domain may be approachable using methods from another.
+@@ example | 원을 하나의 식으로 표현하기 | Expressing a circle by an equation |
+평면에서 원점 O=(0,0)으로부터 거리가 3인 점들의 집합을 생각하자. 피타고라스 정리에 의해 점 P=(x,y)의 원점까지 거리의 제곱은 x²+y²이다. 따라서 원의 방정식은 x²+y²=9이다. (3,0), (0,3), (−3,0), (0,−3)은 모두 이 식을 만족한다.
+원 위의 점들의 좌표를 x, y라는 기호로 나타내면, 교점과 대칭의 문제를 대수적으로 계산할 수 있다. 예컨대 직선 y=x와 원 x²+y²=9의 교점에서는 2x²=9이므로 x=±3/√2이다. 두 좌표의 부호가 함께 같아야 하므로 교점은 (3/√2, 3/√2)와 (−3/√2, −3/√2)이다. 방정식으로 얻은 해를 다시 도형에 대응시키는 과정이 중요하다.
+===
+Consider the set of all points in a plane whose distance from the origin O=(0,0) is three. By the Pythagorean theorem, the squared distance from P=(x,y) to the origin is x²+y². The circle therefore has equation x²+y²=9. The points (3,0), (0,3), (−3,0), and (0,−3) all satisfy it.
+Representing points by x and y enables algebraic calculations of intersections and symmetries. The line y=x intersects x²+y²=9 where 2x²=9, so x=±3/√2. Since both coordinates must have the same sign, the intersections are (3/√2, 3/√2) and (−3/√2, −3/√2). Translating algebraic solutions back to the figure is essential.
+@@ concept | 함수, 관계, 그리고 그래프 | Functions, relations and graphs |
+모든 방정식이 y를 x의 함수로 나타내는 것은 아니다. 원 x²+y²=9에서 x=0에 대응하는 y는 3과 −3 두 개다. 따라서 원 전체를 하나의 실함수 y=f(x)의 그래프로 볼 수는 없다. 그러나 위쪽 반원 y=√(9−x²)과 아래쪽 반원 y=−√(9−x²)은 각각 정의역 [−3,3]에서 함수가 된다.
+함수는 정해진 정의역의 각 입력에 하나의 출력이 대응하도록 정해진 관계다. 함수의 그래프만으로 함수의 모든 구조를 이해할 수 있는 것은 아니지만, 증가, 감소, 극값, 대칭과 같은 성질을 파악하는 데 유용하다. 이러한 함수의 개념은 역사적으로 발전했으며 현대의 일반적인 정의를 17세기 수학자의 용어와 동일하게 취급해서는 안 된다.
+===
+Not every equation expresses y as a function of x. For x=0 in x²+y²=9, there are two corresponding y-values, 3 and −3. The whole circle cannot therefore be the graph of a single real-valued function y=f(x). Its upper and lower semicircles, y=√(9−x²) and y=−√(9−x²), are functions on [−3,3].
+A function assigns exactly one output to each input in a specified domain. A graph does not necessarily reveal every feature of a function, but it helps us study increase, decrease, extrema and symmetry. The concept of function developed historically; its modern general definition should not be identified with seventeenth-century terminology.
+@@ concept | 좌표의 선택과 도형의 성질 | Coordinate choices and geometrical properties |
+원점의 위치를 바꿔도 반지름 3인 원이 사라지는 것은 아니다. 중심이 (a,b)인 원은 (x−a)²+(y−b)²=9로 표현된다. 기호의 외형은 달라졌지만 거리와 각의 관계는 그대로 유지된다. 회전하거나 평행이동했을 때에도 어떤 성질이 변하지 않는지 묻는 것은 대칭과 불변량의 개념으로 연결된다.
+좌표는 공간 자체가 아니라 공간을 표현하는 방법이다. 적절한 좌표를 선택하면 어려운 계산이 단순해질 수 있으며, 여러 좌표에서 표현이 달라져도 동일한 기하학적 내용을 지닐 수 있다. 따라서 수학에서 표현과 대상의 구분은 수와 숫자의 구분에서 한 걸음 더 나아가 구조와 변환을 탐구하는 문제로 확대된다.
+===
+Moving the origin does not eliminate a circle of radius three. A circle centered at (a,b) has equation (x−a)²+(y−b)²=9. The symbols look different, but distance and angle relations are preserved. Asking which properties remain unchanged under rotation and translation leads toward symmetry and invariants.
+Coordinates are a representation of space, not space itself. Choosing convenient coordinates can simplify calculation; different coordinates can express the same geometrical content. The distinction between representation and object extends beyond numbers and numerals toward the study of structures and transformations.
+@@ reflection | 두 가지 수학 언어 | Two mathematical languages |
+그림이 보여 주는 직관, 식이 제공하는 엄밀한 계산, 그리고 그 둘의 대응을 설명하는 논리는 서로 다른 장점을 갖는다. 예를 들어 방정식이 두 개의 해를 주어도 원래 문제에서 양의 길이만 허용한다면 하나의 해만 의미가 있을 수 있다. 모델링 과정에서 조건을 추적하지 않으면 형태상 정확한 계산이 문제의 의미를 놓칠 수 있다.
+해석기하학은 공간 속의 위치를 수와 함수의 언어로 바꾸어 변화의 연구로 나아갈 길을 열었다. 이제 위치가 시간에 따라 달라질 때 그 변화의 순간적 속도를 어떻게 이해할 수 있는지 다음 장에서 살펴보자.
+===
+Intuition provided by a figure, precise calculation provided by an equation, and reasoning that explains their correspondence have different strengths. An equation might give two solutions, for example, while only a positive length makes sense in the original problem. A formally correct calculation can miss the meaning of a problem if modeling conditions are neglected.
+Analytic geometry made it possible to translate positions in space into numbers and functions, opening a path toward the study of change. The next chapter asks how to understand instantaneous rates when position varies with time.
+@@ exercise | 직접 해보기 | Try it yourself |
+중심이 (2,−1), 반지름이 4인 원의 방정식을 세우고 점 (6,−1)이 그 원 위에 있는지 계산하라.
+===
+Write the equation of a circle centered at (2,−1) with radius four. Determine whether (6,−1) lies on it.
+@@ answer | 해설 | Explanation |
+(x−2)²+(y+1)²=16이다. (6−2)²+(−1+1)²=16+0=16이므로 해당 점은 원 위에 있다.
+===
+The equation is (x−2)²+(y+1)²=16. Since (6−2)²+(−1+1)²=16+0=16, the point lies on the circle.

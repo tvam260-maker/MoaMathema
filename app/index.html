@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183d46">
+  <meta name="description" content="모아마테마 — 수학적 사고의 여정">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>모아마테마 · MoaMathema</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./locales.js" defer></script>
+  <script src="./guide-data.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand" aria-label="MoaMathema">
+        <img src="./assets/icon-192.png" width="42" height="42" alt="">
+        <span class="wordmark"><strong data-i18n="brand">모아마테마</strong><small>MoaMathema <span class="version">v0.111</span></small></span>
+      </a>
+      <nav class="top-nav" aria-label="주 메뉴" id="top-nav">
+        <a href="#home" data-route="home" data-i18n="navHome">홈</a>
+        <a href="#guide" data-route="guide" data-i18n="navGuide">입문서</a>
+        <a href="#settings" data-route="settings" data-i18n="navSettings">설정</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="UI language" id="language-group">
+          <button id="lang-ko" type="button" aria-pressed="true">한국어</button>
+          <button id="lang-en" type="button" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <section id="update-banner" class="update-banner" role="status" hidden></section>
+    <div id="screen" aria-live="off"></div>
+  </main>
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+  <footer class="footer">
+    <span data-i18n="footer">모아마테마 · 독립 개발 시험판</span>
+    <span id="connection-status" role="status"></span>
+  </footer>
+  <noscript>이 앱은 JavaScript가 필요합니다. / This app requires JavaScript.</noscript>
+</body>
+</html>

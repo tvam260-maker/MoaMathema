@@ -1,0 +1,152 @@
+{
+  "build": "0.111-20270101.1",
+  "environment": "Node.js v24.24.0",
+  "scope": "static and simulated DOM; not a real browser",
+  "results": [
+    {
+      "id": "UI-LOGIC-01",
+      "result": "PASS",
+      "observed": "한국어 초기화, 8개 카드 및 계획 상태"
+    },
+    {
+      "id": "UI-LOGIC-02",
+      "result": "PASS",
+      "observed": "한영 UI 키·하위 키 1:1 일치"
+    },
+    {
+      "id": "UI-LOGIC-03",
+      "result": "PASS",
+      "observed": "EN 전환 및 한글 키워드 검색"
+    },
+    {
+      "id": "SEC-LOGIC-01",
+      "result": "PASS",
+      "observed": "HTML 문자열 검색은 일치하지 않으며 입력 실행 없음"
+    },
+    {
+      "id": "UI-LOGIC-04",
+      "result": "PASS",
+      "observed": "상세 화면과 홈 탐색"
+    },
+    {
+      "id": "UI-LOGIC-05",
+      "result": "PASS",
+      "observed": "설정 화면의 세 언어 선택 독립 동작 및 저장"
+    },
+    {
+      "id": "DB-LOGIC-01",
+      "result": "PASS",
+      "observed": "저장 설정 재로딩"
+    },
+    {
+      "id": "DB-LOGIC-02",
+      "result": "PASS",
+      "observed": "잘못된 스키마/설정의 안전한 기본값"
+    },
+    {
+      "id": "DB-LOGIC-03",
+      "result": "PASS",
+      "observed": "저장소 차단 시 화면 동작 및 안내"
+    },
+    {
+      "id": "SW-LOGIC-01",
+      "result": "PASS",
+      "observed": "파일 미리보기에서 설치 불가 상태 표기"
+    },
+    {
+      "id": "UI-LOGIC-06",
+      "result": "PASS",
+      "observed": "본문 건너뛰기에서 라우트 변경 없이 포커스"
+    },
+    {
+      "id": "CT-01",
+      "result": "PASS",
+      "observed": "콘텐츠의 승인·배포 레코드 0건"
+    },
+    {
+      "id": "SW-STATIC-01",
+      "result": "PASS",
+      "observed": "manifest 아이콘, start_url 및 스코프의 로컬 파일 확인"
+    },
+    {
+      "id": "SEC-STATIC-01",
+      "result": "PASS",
+      "observed": "외부 스크립트, CDN, API·서비스 키 없음"
+    },
+    {
+      "id": "SW-STATIC-02",
+      "result": "PASS",
+      "observed": "명시적 캐시 범위·9개 파일의 SHA-256·기존 캐시 미삭제"
+    },
+    {
+      "id": "UI-LOGIC-07",
+      "result": "PASS",
+      "observed": "미리보기 설정에서는 업데이트·캐시 검사·복구 버튼 비활성 및 안내"
+    },
+    {
+      "id": "UI-LOGIC-08",
+      "result": "PASS",
+      "observed": "NFKC 정규화 검색과 양언어 검색 유지"
+    },
+    {
+      "id": "GUIDE-01",
+      "result": "PASS",
+      "observed": "홈 입문서 링크, 12장 목차·초고 안내"
+    },
+    {
+      "id": "GUIDE-02",
+      "result": "PASS",
+      "observed": "한영 전체 본문 검색, 없는 검색어 빈 상태"
+    },
+    {
+      "id": "GUIDE-03",
+      "result": "PASS",
+      "observed": "12개 장 모두 유효한 본문, 문제·숨은 해설·표·참조"
+    },
+    {
+      "id": "GUIDE-04",
+      "result": "PASS",
+      "observed": "한영 본문 독립 전환 및 대조, UI 언어 유지"
+    },
+    {
+      "id": "GUIDE-05",
+      "result": "PASS",
+      "observed": "읽음 표시·최근 열람·모드 독립 저장 및 복원"
+    },
+    {
+      "id": "GUIDE-06",
+      "result": "PASS",
+      "observed": "기존 환경설정 키·스키마 변경 없이 읽기 기록만 분리"
+    },
+    {
+      "id": "GUIDE-07",
+      "result": "PASS",
+      "observed": "잘못된 읽기 기록 스키마·항목 검증"
+    },
+    {
+      "id": "GUIDE-08",
+      "result": "PASS",
+      "observed": "모든 인용 출처 ID 허용 및 12개 양언어 표 데이터 대응"
+    },
+    {
+      "id": "SW-UI-01",
+      "result": "PASS",
+      "observed": "정확한 빌드·완전 캐시 응답 이후에만 준비 완료 표시"
+    },
+    {
+      "id": "SW-UI-02",
+      "result": "PASS",
+      "observed": "다른 빌드 응답을 준비 완료로 표시하지 않음"
+    },
+    {
+      "id": "SW-UI-03",
+      "result": "PASS",
+      "observed": "누락된 캐시 표시 및 사용자 복구 요청 경로"
+    },
+    {
+      "id": "SW-UI-04",
+      "result": "PASS",
+      "observed": "새 버전이 대기하는 경우에만 적용 버튼, 요청 후 컨트롤러 교체 새로고침"
+    }
+  ]
+}

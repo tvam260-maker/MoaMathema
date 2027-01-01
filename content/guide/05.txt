@@ -1,0 +1,45 @@
+id: algebraic-language
+ko-title: 숫자에서 기호로
+en-title: From Numbers to Symbols
+ko-summary: 0과 음수, 알콰리즈미의 방정식 풀이, 기호 대수의 발전을 통해 연산 규칙이 어떻게 탐구 대상이 되었는지 살핀다.
+en-summary: Follow zero, negative numbers, al-Khwarizmi's equations and symbolic algebra to see how rules of operation became objects of inquiry.
+tags: 영, 0, 음수, 인도, 이슬람, 알콰리즈미, 대수학, 알고리즘, 방정식, zero, algebra, algorithm
+related: classics, modern, history, problems
+@@ history | 0은 비어 있음과 같은 것인가 | Is zero the same thing as absence? | BRAHMA,CHRON-500
+자리 기수법에서 비어 있는 자리를 표시하는 역할과, 0 자체를 하나의 수로 다루는 역할은 구별해야 한다. 302에서 0은 십의 자리가 비어 있음을 표시하지만, 5−5=0에서 그것은 연산의 결과다. 어떤 기호의 사용이 발견되었다고 해서 현대적인 0의 모든 성질이 이미 정립되어 있었다고 결론 내려서는 안 된다.
+브라마굽타의 저술은 영 및 음수에 관한 연산 규칙의 역사에서 중요한 위치를 차지한다. 현대의 산술에서는 a+0=a, a×0=0, a+(−a)=0이 성립한다. 이러한 표현은 현대적 재구성이다. 마야 문명의 영 표기 등도 서로 다른 수의 표기 전통을 보여 주므로 0을 한 인물이 어느 날 완성한 단일 발명으로 단순화하지 않는다.
+===
+Distinguish marking an empty place in positional notation from treating zero itself as a number. In 302 the zero marks an empty tens place; in 5−5=0 it is the result of an operation. Finding a particular symbol does not show that all modern properties of zero had already been established.
+Brahmagupta's work is important for the history of arithmetic involving zero and negative numbers. In modern arithmetic a+0=a, a×0=0 and a+(−a)=0. These expressions use modern notation. The Maya's representation of zero, among other traditions, also illustrates different numerical cultures; zero should not be reduced to a single invention completed by one person at one moment.
+@@ concept | 방정식의 세계로 들어가기 | Enter the world of equations |
+수치 계산에서 7+5의 결과를 찾는다면 답은 12이다. 그런데 x+5=12라는 문제에서는 모르는 수를 찾기 위해 이미 주어진 관계를 활용한다. 양변에서 5를 뺄 수 있다는 것은 등식의 의미가 보존되는 연산을 수행한다는 뜻이다. 대수학은 이러한 허용된 변형과 일반적인 해결 방법을 탐구한다.
+x가 무엇을 가리키는지에 따라 해의 범위도 달라진다. x²=2는 자연수에서는 해가 없지만 실수에서는 두 개의 해 √2와 −√2를 갖는다. 따라서 기호 조작은 언제나 정해진 대상 영역에서 수행된다. x²=−1도 실수에서는 해가 없지만 복소수에서는 i와 −i가 해다. 수의 체계가 확장되면 가능한 방정식의 해에 관한 이해도 달라진다.
+===
+Calculating 7+5 produces twelve. In x+5=12, instead, we use a given relationship to find an unknown number. Subtracting five from both sides preserves equality. Algebra investigates such permitted transformations and general methods of solution.
+The domain in which x is allowed to range affects the solutions. The equation x²=2 has no natural-number solution but two real solutions, √2 and −√2. Symbolic manipulation always takes place within a specified domain. Similarly, x²=−1 has no real solution but has i and −i as complex solutions. Extending number systems changes our understanding of what can be solved.
+@@ history | 알콰리즈미와 방정식의 체계화 | Al-Khwarizmi and systematic equations | AL-KHW
+9세기 바그다드의 학문 환경에서 활동한 알콰리즈미는 방정식의 유형과 해법을 체계화한 저술로 잘 알려져 있다. 대수학을 뜻하는 algebra라는 말은 그의 저술에 나타난 al-jabr와 관계가 있으며 algorithm도 그의 이름이 전달되는 과정과 관련된다. 이는 다양한 언어와 지역의 수학적 지식이 번역 및 재구성을 통해 이동했음을 보여 준다.
+알콰리즈미의 대수학은 현대의 x나 등호를 사용하는 기호 대수학과 동일하지 않다. 말로 방정식을 설명했고, 일부 해법을 기하학적 그림으로 정당화했다. 유클리드의 영향을 어떤 방식으로 받았는지에 대해서도 해석상의 차이가 있다. 그의 성취는 모든 기하학에서 벗어났다는 데 있지 않고, 방정식의 여러 형태와 해결 절차를 체계적으로 조직했다는 데 있다.
+===
+Al-Khwarizmi, working in the ninth-century intellectual environment of Baghdad, is known for organizing types of equations and their solutions. The word algebra relates to al-jabr in his work, and algorithm to the transmission of his name. These connections illustrate how mathematical knowledge traveled across languages and regions through translation and reconstruction.
+His algebra was not modern symbolic algebra using x and an equals sign. Equations were explained in words, and some procedures were justified through geometric figures. Interpretations differ about the form of Euclidean influence. His achievement lies not in abandoning all geometry but in systematically organizing equation types and methods.
+@@ example | 완전제곱을 만드는 원리 | Completing the square |
+x²+6x=16을 현대 기호로 푼다고 하자. x²+6x+9=16+9를 만들면 (x+3)²=25이다. 실수 범위에서는 x+3=5 또는 −5이므로 x=2 또는 −8이다. 양의 양만을 허용한 역사적 해석에서는 음의 해가 다른 지위를 가질 수 있으므로 고대 문제와 현대 문제의 해의 조건을 구분한다.
+이 변형을 기하학적으로 이해할 수도 있다. 양의 x에 대해 한 변이 x인 정사각형에 넓이 3x인 두 직사각형을 붙이면 작은 한 조각의 넓이 9가 비어 있다. 이 조각을 채워 한 변이 x+3인 정사각형을 완성한다. 그 넓이의 관계를 기호로 나타내면 x²+6x+9=(x+3)²이다. 그림에 따른 설명은 양수 조건에 의존하지만, 전개한 다항식 항등식은 실수 전체에서 성립한다.
+===
+Solve x²+6x=16 using modern notation. Add nine to both sides, obtaining (x+3)²=25. Over the real numbers x+3 equals five or minus five, so x=2 or −8. In historical interpretations restricted to positive quantities, a negative solution can have a different status. Keep historical and modern solution domains distinct.
+There is also a geometric interpretation. For positive x, attach two rectangles each of area 3x to a square of side x, leaving a small missing square of area nine. Filling it completes a square of side x+3. The area identity is x²+6x+9=(x+3)². The picture uses a positive-length assumption, whereas the expanded polynomial identity holds over all real numbers.
+@@ reflection | 기호가 사고를 대신하는가 | Do symbols replace thought? |
+기호는 복잡한 문제를 저장, 조작, 비교하기 쉽게 한다. 하지만 기호만 추적하면 연산의 조건이 빠지기 쉽다. 예를 들어 x²=x에서 양변을 x로 나누면 x=1을 얻지만, x=0의 가능성을 놓친다. x로 나누는 연산은 x가 0이 아니라는 조건을 필요로 한다. 바른 대수적 사고는 효율적인 변형과 조건의 유지가 함께 이루어져야 한다.
+기호화는 사고를 압축하고 새로운 관계를 드러내는 중요한 변화였지만, 이전의 언어적·도형적 사고를 열등한 것으로 만들지는 않았다. 오히려 하나의 관계를 말, 기호, 도형으로 서로 번역할 수 있을 때 이해가 더 풍부해진다. 이 세 표현의 교차는 해석기하학으로 이어지는 핵심 다리다.
+===
+Symbols help us store, manipulate and compare complex problems. Yet following symbols mechanically may erase conditions. Dividing both sides of x²=x by x gives x=1 but misses x=0. Division by x requires x≠0. Sound algebraic reasoning combines efficient transformations with preservation of the necessary conditions.
+Symbolization compressed reasoning and revealed new relations, but it did not make earlier verbal and geometrical reasoning inferior. Understanding becomes richer when we can translate a relationship among words, symbols and figures. Their interaction forms a bridge to analytic geometry.
+@@ exercise | 직접 해보기 | Try it yourself |
+실수 범위에서 x²−8x+15=0을 완전제곱 방법으로 풀고, 모든 해가 포함되어 있는지 확인하라.
+===
+Solve x²−8x+15=0 over the reals by completing the square and check that all solutions have been included.
+@@ answer | 해설 | Explanation |
+x²−8x=−15이므로 양변에 16을 더하면 (x−4)²=1이다. x−4=1 또는 −1이므로 x=5, 3이다. 두 값을 원래 식에 대입하여 모두 0이 됨을 확인할 수 있다.
+===
+From x²−8x=−15, add sixteen to obtain (x−4)²=1. Thus x−4=1 or −1 and x=5 or 3. Substituting both values in the original equation gives zero.

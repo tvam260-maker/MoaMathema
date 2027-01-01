@@ -1,0 +1,45 @@
+id: ancient
+ko-title: 고대 문명의 수학적 지혜
+en-title: The Mathematical Wisdom of Ancient Civilizations
+ko-summary: 이집트의 파피루스와 메소포타미아의 점토판에 담긴 계산 체계를 살펴보고, 실용과 이론을 이분법적으로 대립시키지 않는다.
+en-summary: Explore calculation in Egyptian papyri and Mesopotamian tablets without treating practical and theoretical mathematics as opposites.
+tags: 이집트, 바빌로니아, 파피루스, 점토판, 60진법, 분수, 고대, Egypt, Babylon, sexagesimal, fraction
+related: classics, history, modern
+@@ history | 남아 있는 자료에서 출발하기 | Begin with surviving evidence | EGY-MATH,EGY-PAP,MATH-OVERVIEW
+이집트에서 전해지는 린드 파피루스와 모스크바 파피루스는 고대 수학의 중요한 자료다. 거기에는 곱셈, 분수, 면적, 부피와 같은 문제 및 풀이 절차가 등장한다. 메소포타미아에서는 파피루스보다 오래 보존되기 쉬운 점토판이 여러 계산과 교육의 흔적을 남겼다. 두 문명의 자료는 행정과 실용의 요구가 정교한 수학적 방법을 촉진했다는 견해를 뒷받침한다.
+그러나 이집트 기하학이 오직 나일강 범람 이후의 측량에서 생겨났다고 단정할 수는 없다. 그런 유래 설명은 후대의 이야기와 현존 자료를 구별해 검토해야 한다. 또 점토판과 파피루스의 내용이 당대 사람들의 모든 수학적 사고를 대표하지는 않는다. 보존된 문서의 성격과 역사적 현실의 전체를 구분해야 한다.
+===
+The Rhind and Moscow papyri are important surviving sources of Egyptian mathematics. They include problems and procedures involving multiplication, fractions, areas and volumes. In Mesopotamia, comparatively durable clay tablets preserve evidence of calculation and education. The records from both civilizations support an account in which practical and administrative needs encouraged sophisticated mathematical methods.
+However, Egyptian geometry cannot be said to have originated solely in land surveys following the flooding of the Nile. Origin stories must be distinguished from surviving evidence. Nor do tablets and papyri represent every mathematical thought of their societies. The character of surviving documents must not be confused with the whole historical reality.
+@@ example | 두 배로 곱하기 | Multiplication by doubling | EGY-PAP
+오늘날 13×17을 계산할 때 세로셈을 사용할 수 있다. 이집트 계산법에서 발견되는 두 배 늘리기 방식에 착안하면 다음과 같이 계산할 수 있다. 1에 17, 2에 34, 4에 68, 8에 136을 대응시킨다. 13을 8+4+1로 나누고 오른쪽 대응값을 더하면 136+68+17=221이다. 이 예제의 숫자는 설명을 위해 새로 정한 것이다.
+이 방식은 큰 수를 두 배로 반복 확대하고 필요한 결과만 합하는 방법이다. 현대적으로 해석하면 13을 2의 거듭제곱들의 합으로 나타내는 이진 분해와 연결된다. 그러나 고대 필경사가 사용한 기호와 사고를 오늘날의 이진 컴퓨터 용어로 직접 등치하면 안 된다. 수학적 유사성과 역사적 동일성은 별개다.
+===
+To calculate 13×17, one might use modern long multiplication. Inspired by the doubling method found in Egyptian mathematics, pair 1 with 17, 2 with 34, 4 with 68, and 8 with 136. Decompose thirteen as 8+4+1 and add the corresponding values: 136+68+17=221. These numbers are newly chosen for the illustration.
+The method repeatedly doubles a value and combines the needed terms. In modern terms, it is related to binary decomposition into powers of two. That does not mean that an ancient scribe had the symbols or concepts of a modern binary computer. Mathematical similarity is distinct from historical identity.
+@@ concept | 단위분수와 여러 표현 | Unit fractions and multiple representations | EGY-MATH
+오늘날 5/6은 분자와 분모로 간결하게 표현하지만 1/2+1/3으로도 나타낼 수 있다. 고대 이집트의 분수 계산에서는 1/n 형태의 단위분수가 중요한 역할을 했다. 서로 다른 분수 표현을 합성하거나 분해하는 과정은 분배 문제에서 유용한 계산 방법이 될 수 있다.
+현대 독자는 5/6을 0.8333…이라고 쓸 수도 있다. 어떤 표기법이 좋은지는 계산의 목적과 허용되는 표현에 따라 달라진다. 계산이 간단하다는 이유만으로 현대 기호가 모든 역사적 질문에 우월한 답이 되는 것은 아니다. 각각의 표기는 서로 다른 교육·기록·계산의 환경 속에서 형성되었다.
+===
+Today five-sixths is compactly written with a numerator and denominator, but it is also one-half plus one-third. Unit fractions of the form 1/n played a major role in Egyptian fractional calculation. Combining and decomposing fractional representations can support practical division problems.
+Modern readers can also write five-sixths as 0.8333…. Which notation is useful depends on the purpose and the permitted representations. Simpler computation does not make modern notation the superior answer to every historical question. Each representation emerged within particular educational, documentary and calculative practices.
+@@ history | 메소포타미아의 60진 위치 기수법 | Mesopotamian sexagesimal place value | BAB-NUM,BAB-TRIP
+메소포타미아 수학의 특징 중 하나는 60을 밑으로 한 위치적 수 표현이다. 60은 2, 3, 4, 5, 6 등 여러 작은 정수로 나누어떨어진다. 따라서 분수나 비율을 표현할 때 편리한 경우가 많다. 현대적으로 1;30을 1+30/60=1.5라고 읽는 예는 이러한 원리를 보여 준다. 다만 원래 점토판에서 자리의 크기를 확인하는 문제는 현대의 소수점 표기만큼 명시적이지 않을 수 있다.
+플림프턴 322로 불리는 점토판에 관련된 수들은 현대적으로 피타고라스 관계를 만족하는 정수들의 연구와 연결해 해석할 수 있다. 그러나 그 점토판의 정확한 용도와 제작 방식에 대해서는 복수의 역사학적 해석이 있다. '최초의 삼각법 표'라고 단정하거나 특정한 용도를 확실한 사실로 제시하지 않는다.
+===
+An important feature of Mesopotamian mathematics is positional representation with base sixty. Sixty divides evenly by many small integers, including 2, 3, 4, 5 and 6, often making fractional and proportional representation convenient. The modern convention 1;30=1+30/60=1.5 illustrates the principle. The magnitude represented by positions on original tablets could be less explicit than in modern decimal-point notation.
+Numbers on the tablet called Plimpton 322 can be interpreted in relation to integer solutions of the Pythagorean relationship. Historians disagree over its precise purpose and methods of construction. It should not be definitively labeled the earliest trigonometric table or assigned a certain use.
+@@ reflection | 실용은 이론의 반대가 아니다 | Practice is not the opposite of theory |
+계산 규칙을 정확히 반복할 수 있으며 다른 수치에 적용할 수 있으려면 일정한 일반화가 필요하다. 어떤 고대 문서에 결론과 풀이 절차가 있고 별도의 공리적 증명이 없다고 해서 그 저자가 아무런 이유도 생각하지 않았다고 결론 내릴 수는 없다. 그리스식 증명과는 다른 설명 방식이 있었을 가능성을 자료를 통해 탐구해야 한다.
+실용과 이론은 오히려 서로 자극한다. 건축은 면적과 부피 문제를, 천문 관측은 주기와 각도 문제를, 거래는 비례와 분수 문제를 제기한다. 그러한 문제를 해결하는 과정에서 반복 가능한 관계가 발견되고, 그 관계를 일반화하는 질문이 뒤따른다. 오늘날의 응용 수학과 순수 수학도 이런 왕복 관계를 유지하고 있다.
+===
+A rule that can be repeated accurately and applied to different numbers already requires a degree of generalization. When an ancient document gives a result and procedure without a separate axiomatic proof, it does not follow that its author considered no reasons. Evidence must be examined for forms of justification different from Greek proof.
+Practice and theory stimulate each other. Construction raises questions of area and volume, astronomy of periods and angles, trade of ratios and fractions. Recurring relationships can emerge from solving these problems, prompting further general questions. Modern applied and pure mathematics likewise maintain this reciprocal relationship.
+@@ exercise | 직접 해보기 | Try it yourself |
+두 배 늘리기 방식으로 19×23을 구하라. 또 60진 분수 0;45는 십진법의 얼마인가?
+===
+Calculate 19×23 by doubling. What is the decimal value of the sexagesimal fraction 0;45?
+@@ answer | 해설 | Explanation |
+19=16+2+1이다. 23×16=368, 23×2=46, 23×1=23을 합하면 437이다. 0;45=45/60=3/4=0.75이다.
+===
+Nineteen equals 16+2+1. Adding 368, 46 and 23 gives 437. The fraction 0;45 equals 45/60=3/4=0.75.

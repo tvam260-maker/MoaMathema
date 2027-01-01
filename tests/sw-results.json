@@ -1,0 +1,92 @@
+{
+  "build": "0.111-20270101.1",
+  "environment": "Node.js v24.24.0",
+  "scope": "Service worker and Cache API test doubles with real SHA-256",
+  "results": [
+    {
+      "id": "SW-MOCK-01",
+      "result": "PASS",
+      "observed": "9개 자산 SHA-256 일치 후 설치 완료"
+    },
+    {
+      "id": "SW-MOCK-02",
+      "result": "PASS",
+      "observed": "한 파일이라도 다른 버전이면 설치 거부, 새 캐시 작성 0건"
+    },
+    {
+      "id": "SW-MOCK-03",
+      "result": "PASS",
+      "observed": "일부 저장 실패 시 설치 거부, 이전 캐시·다른 앱 보존"
+    },
+    {
+      "id": "SW-MOCK-04",
+      "result": "PASS",
+      "observed": "설치 완료 뒤 활성화, 이전 캐시/다른 앱 유지"
+    },
+    {
+      "id": "SW-MOCK-05",
+      "result": "PASS",
+      "observed": "완전한 캐시로 네트워크 차단 상태에서 첫 화면·자산 제공"
+    },
+    {
+      "id": "SW-MOCK-06",
+      "result": "PASS",
+      "observed": "캐시 파일 누락 시 오프라인 페이지를 503으로 명시, 설정 삭제 없음"
+    },
+    {
+      "id": "SW-MOCK-07",
+      "result": "PASS",
+      "observed": "온라인에서 누락 파일은 정확한 버전으로 복구"
+    },
+    {
+      "id": "SW-MOCK-08",
+      "result": "PASS",
+      "observed": "서버의 새 버전 파일이 섞인 경우 응답 거부"
+    },
+    {
+      "id": "SW-MOCK-09",
+      "result": "PASS",
+      "observed": "캐시 내용 변조 감지 및 상태 응답"
+    },
+    {
+      "id": "SW-MOCK-10",
+      "result": "PASS",
+      "observed": "명시적 캐시 복구에서 검증 후 완전히 복구, 타 캐시 보존"
+    },
+    {
+      "id": "SW-MOCK-11",
+      "result": "PASS",
+      "observed": "복구 서버가 잘못된 자산일 때 안전하게 실패"
+    },
+    {
+      "id": "SW-MOCK-12",
+      "result": "PASS",
+      "observed": "알 수 없는 경로·다른 도메인·POST 요청은 가로채지 않음"
+    },
+    {
+      "id": "SW-MOCK-13",
+      "result": "PASS",
+      "observed": "사용자 적용 메시지 전까지 선제 skipWaiting 없음"
+    },
+    {
+      "id": "SW-MOCK-14",
+      "result": "PASS",
+      "observed": "적용 시점 캐시 손상 시 skipWaiting 금지"
+    },
+    {
+      "id": "SW-MOCK-15",
+      "result": "PASS",
+      "observed": "다른 앱 경로의 클라이언트 유지보수 명령 무시"
+    },
+    {
+      "id": "SW-MOCK-16",
+      "result": "PASS",
+      "observed": "입문서 데이터도 캐시에 포함되어 오프라인 제공"
+    },
+    {
+      "id": "SW-MOCK-17",
+      "result": "PASS",
+      "observed": "검증되지 않은 입문서 데이터는 혼합 빌드 설치 거부"
+    }
+  ]
+}
