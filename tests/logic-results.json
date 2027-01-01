@@ -1,5 +1,5 @@
 {
-  "build": "0.12-20270101.1",
+  "build": "0.121-20270101.1",
   "environment": "Node.js v24.24.0",
   "scope": "static and simulated DOM; not a real browser",
   "results": [
@@ -131,7 +131,7 @@
     {
       "id": "CL-01",
       "result": "PASS",
-      "observed": "서가 및 정의 7개·공준 4개·고전 초고 표시"
+      "observed": "서가 및 제1권 발췌 40개·고전 초고 표시"
     },
     {
       "id": "CL-02",
@@ -152,6 +152,31 @@
       "id": "CL-05",
       "result": "PASS",
       "observed": "각 발췌 고유 ID·출전·저자·판본·데이터 조건 검증"
+    },
+    {
+      "id": "CL-06",
+      "result": "PASS",
+      "observed": "공통개념 9개와 편집 삭제 표시, 정의 23개"
+    },
+    {
+      "id": "CL-07",
+      "result": "PASS",
+      "observed": "명제 진술·작도 증명 별도 표시 및 원문 대조"
+    },
+    {
+      "id": "CL-08",
+      "result": "PASS",
+      "observed": "항목 바로 읽기·이전 다음·경계·선택 저장"
+    },
+    {
+      "id": "CL-09",
+      "result": "PASS",
+      "observed": "이전 고전 저장 스키마 호환 및 잘못된 권·항목 처리"
+    },
+    {
+      "id": "CL-10",
+      "result": "PASS",
+      "observed": "증명 본문 검색·검색 결과 내 항목 선택"
     },
     {
       "id": "SW-UI-01",

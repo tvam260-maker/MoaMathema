@@ -1,12 +1,12 @@
 'use strict';
 (() => {
-  const BUILD='0.12-20270101.1', KEY='moamathema.preferences.v1';
+  const BUILD='0.121-20270101.1', KEY='moamathema.preferences.v1';
   const GUIDE_KEY='moamathema.guide.progress.v1';
   const CLASSIC_KEY='moamathema.classics.progress.v1';
   const classicModes=['original','ko','en','both'];
   const classicalWorks=window.MOA_CLASSICS?.schemaVersion===1&&Array.isArray(window.MOA_CLASSICS.works)?window.MOA_CLASSICS.works:[];
   const classicById=new Map(classicalWorks.map(w=>[w.id,w]));
-  let classicPrefs={schema:1,mode:null,last:null},classicQuery='',classicKind='all';
+  let classicPrefs={schema:1,mode:null,last:null},classicQuery='',classicKind='all',classicBook=1,classicItem='all';
   const guide=window.MOA_GUIDE?.schemaVersion===1?window.MOA_GUIDE:null;
   const chapters=Array.isArray(guide?.chapters)?guide.chapters:[];
   const chapterById=new Map(chapters.map(c=>[c.id,c]));
@@ -38,7 +38,7 @@
   }catch{}
   try{
     const saved=JSON.parse(localStorage.getItem(CLASSIC_KEY)||'null');
-    if(saved?.schema===1){if(classicModes.includes(saved.mode))classicPrefs.mode=saved.mode;if(classicById.has(saved.last?.work))classicPrefs.last={work:saved.last.work};}
+    if(saved?.schema===1){if(classicModes.includes(saved.mode))classicPrefs.mode=saved.mode;if(classicById.has(saved.last?.work)){const w=classicById.get(saved.last.work);const book=w.books.find(b=>b.number===saved.last.book)||w.books[0];const item=w.passages.find(p=>p.book===book.number&&p.id===saved.last.item);classicPrefs.last={work:w.id,book:book.number,item:item?.id||'all'};classicBook=book.number;classicItem=classicPrefs.last.item;}}
   }catch{}
   function persistClassic(){try{localStorage.setItem(CLASSIC_KEY,JSON.stringify(classicPrefs));return true;}catch{return false;}}
   function persistGuide(){
@@ -287,7 +287,10 @@
   }
   // Independent classical-text workspace. No remote request is made by the reader.
   function classicMode(){return classicModes.includes(classicPrefs.mode)?classicPrefs.mode:prefs.translation;}
-  function classicRef(p){return (prefs.lang==='ko'?'제1권 ':'Book I · ')+(p.kind==='def'?T().classicDefinition:T().classicPostulate)+' '+p.number;}
+  function classicKinds(){return [['all',T().classicAll],['def',T().classicDefinition],['post',T().classicPostulate],['comm_not',T().classicCommon],['prop',T().classicProposition]];}
+  function classicRef(p){return (prefs.lang==='ko'?'제'+p.book+'권 ':'Book '+p.book+' · ')+(classicKinds().find(([k])=>k===p.kind)?.[1]||p.kind)+' '+p.number;}
+  function saveClassicPosition(w){classicPrefs.last={work:w.id,book:classicBook,item:classicItem};if(!persistClassic())announce(T().storeFail);}
+
   function classicExternal(label,url){
     if(!url||!url.startsWith('https'+':'+'//'))return null;
     const a=link(label,url,'source-title');a.target='_blank';a.rel='noopener noreferrer';return a;
@@ -307,38 +310,56 @@
     root.append(el('p','setting-hint',T().classicMore),link(T().guideTitle,'#guide','guide-related-link'));screen.append(root);
   }
   function filterClassic(w){
-    const root=$('classic-passages'),count=$('classic-result-count');if(!root||!count)return;
+    const root=$('classic-passages'),count=$('classic-result-count'),jump=$('classic-item');if(!root||!count||!jump)return;
     const q=classicQuery.trim().normalize('NFKC').toLocaleLowerCase();
-    const matches=w.passages.filter(p=>(classicKind==='all'||p.kind===classicKind)&&(!q||[p.reference,classicRef(p),p.original,p.translation.ko,p.translation.en,p.title.ko,p.title.en].join(' ').normalize('NFKC').toLocaleLowerCase().includes(q)));
-    root.replaceChildren(...matches.map(p=>classicPassage(w,p)));count.textContent=T().classicCount(matches.length);
+    const matches=w.passages.filter(p=>p.book===classicBook&&(classicKind==='all'||p.kind===classicKind)&&(!q||[p.reference,classicRef(p),p.original,p.translation.ko,p.translation.en,p.title.ko,p.title.en,p.proof?.original,p.proof?.translation.ko,p.proof?.translation.en].join(' ').normalize('NFKC').toLocaleLowerCase().includes(q)));
+    if(classicItem!=='all'&&!matches.some(p=>p.id===classicItem))classicItem='all';
+    const options=[['all',T().classicAll],...matches.map(p=>[p.id,classicRef(p)+' · '+p.title[prefs.lang]])];
+    jump.replaceChildren(...options.map(([value,label])=>{const o=el('option','',label);o.value=value;o.selected=classicItem===value;return o;}));
+    jump.value=classicItem;
+    const shown=classicItem==='all'?matches:matches.filter(p=>p.id===classicItem);
+    root.replaceChildren(...shown.map(p=>classicPassage(w,p)));count.textContent=classicItem==='all'?T().classicCount(matches.length):T().classicPosition(matches.findIndex(p=>p.id===classicItem)+1,matches.length);
     if(!matches.length)root.append(el('p','empty',T().classicNone));
+    const index=matches.findIndex(p=>p.id===classicItem);
+    const prev=$('classic-prev'),next=$('classic-next');prev.disabled=index<=0;next.disabled=!matches.length||(index>=0&&index===matches.length-1);
+    prev.onclick=()=>{if(index>0){classicItem=matches[index-1].id;saveClassicPosition(w);filterClassic(w);}};
+    next.onclick=()=>{if(index< matches.length-1){classicItem=matches[index+1].id;saveClassicPosition(w);filterClassic(w);}};
   }
-  function classicPassage(w,p){
-    const section=el('article','guide-section classic-passage');section.dataset.passage=p.id;
-    section.append(el('span','guide-kind',classicRef(p)),el('h2','classic-title',p.title[prefs.lang]));
+  function classicTextGrid(w,p){
     const mode=classicMode(),grid=el('div','guide-section-grid'+(mode==='both'?' parallel':''));
-    const original=el('div','guide-language'),gr=el('p','classic-original',p.original);gr.setAttribute('lang',w.language);
-    original.append(el('span','guide-language-label',T().classicGreek),gr);
+    const original=el('div','guide-language');original.append(el('span','guide-language-label',T().classicGreek));
+    for(const text of p.original.split('\n\n')){const gr=el('p','classic-original',text);gr.setAttribute('lang',w.language);original.append(gr);}
     if(mode==='original'||mode==='both')grid.append(original);
     if(mode!=='original'){
       const langs=mode==='both'?[prefs.translation]:[mode];
       for(const lang of langs){const body=el('div','guide-language');body.setAttribute('lang',lang);
-        body.append(el('span','guide-language-label',T().classicDraft+' · '+(lang==='ko'?'한국어':'English')),el('p','',p.translation[lang]));grid.append(body);}
+        body.append(el('span','guide-language-label',T().classicDraft+' · '+(lang==='ko'?'한국어':'English')));
+        for(const text of p.translation[lang].split('\n\n'))body.append(el('p','',text));grid.append(body);}
     }
-    section.append(grid);
+    return grid;
+  }
+  function classicPassage(w,p){
+    const section=el('article','guide-section classic-passage');section.dataset.passage=p.id;
+    section.append(el('span','guide-kind',classicRef(p)),el('h2','classic-title',p.title[prefs.lang]));
+    if(p.proof) section.append(el('h3','classic-part-title',T().classicStatement));
+    section.append(classicTextGrid(w,p));
+    if(p.proof){
+      const proof=el('section','classic-proof');proof.append(el('h3','classic-part-title',T().classicProof),classicTextGrid(w,p.proof));section.append(proof);
+      section.append(el('p','setting-hint',T().classicDiagramNotice));
+    }
     const note=el('details','classic-note');note.append(el('summary','',T().classicNote),el('p','',p.note[prefs.lang]));section.append(note);
     const cite=el('div','guide-citations');cite.append(el('span','',T().guideSource+': '+p.reference));const a=classicExternal(T().classicSource,p.source);if(a)cite.append(a);section.append(cite);
     return section;
   }
   function renderClassicWork(id){
     const w=classicById.get(id);if(!w){renderClassics();return;}
-    if(classicPrefs.last?.work!==id){classicPrefs.last={work:id};persistClassic();}
+    if(classicPrefs.last?.work!==id){classicBook=w.books[0].number;classicItem='all';classicKind='all';classicQuery='';saveClassicPosition(w);}
     const root=el('article','guide-reader classic-reader');root.append(link('← '+T().classics.title,'#classics','back'));
     const head=el('div','guide-reader-header');head.append(el('span','guide-status',T().classicAvailable),el('h1','',w.title[prefs.lang]),el('p','guide-subtitle',w.scope[prefs.lang]));root.append(head);
     const notice=el('div','status-panel guide-review');notice.append(el('strong','',T().classicDraft),el('p','',T().classicReview));root.append(notice);
     const info=el('details','box classic-edition');info.append(el('summary','',T().classicEdition),el('p','',w.edition),el('p','',w.sourceProvider),el('p','',T().classicLicenseNote));
     for(const [label,url] of [[T().classicSource,w.passages[0].source],['Perseus Digital Library',w.sourceHome],['XML · PerseusDL',w.sourceRepo],[w.sourceLicense,w.sourceLicenseUrl]]){const a=classicExternal(label,url);if(a)info.append(a);}
-    root.append(info);
+    root.append(info,el('p','setting-hint',T().classicEditorial));
     const toolbar=el('div','guide-reader-toolbar');const g=el('div','guide-mode');g.setAttribute('role','group');g.setAttribute('aria-label',T().guideMode);
     const mode=classicMode();
     for(const [value,label] of [['original',T().classicGreek],['ko',T().guideKo],['en',T().guideEn],['both',T().classicCompare]]){
@@ -353,11 +374,22 @@
       row.append(label,select);root.append(row);
     }
     const controls=el('div','section-heading');const filter=el('select');filter.id='classic-kind';filter.setAttribute('aria-label',T().classicFilter);
-    for(const [v,t] of [['all',T().classicAll],['def',T().classicDefinition],['post',T().classicPostulate]]){const o=el('option','',t);o.value=v;o.selected=v===classicKind;filter.append(o);}
-    filter.addEventListener('change',()=>{classicKind=filter.value;filterClassic(w);});
+    for(const [v,t] of classicKinds()){const o=el('option','',t);o.value=v;o.selected=v===classicKind;filter.append(o);}
+    filter.addEventListener('change',()=>{classicKind=filter.value;classicItem='all';saveClassicPosition(w);filterClassic(w);});
     const search=el('div','search'),input=el('input'),lab=el('label','',T().classicSearch);lab.htmlFor='classic-search';input.id='classic-search';input.type='search';input.placeholder=T().classicSearch;input.autocomplete='off';input.value=classicQuery;
-    input.addEventListener('input',()=>{classicQuery=input.value;filterClassic(w);});
-    search.append(lab,input,btn(T().clear,'',()=>{classicQuery='';input.value='';filterClassic(w);input.focus();}));controls.append(filter,search);root.append(controls);
+    input.addEventListener('input',()=>{classicQuery=input.value;classicItem='all';saveClassicPosition(w);filterClassic(w);});
+    search.append(lab,input,btn(T().clear,'',()=>{classicQuery='';input.value='';classicItem='all';saveClassicPosition(w);filterClassic(w);input.focus();}));controls.append(filter,search);root.append(controls);
+    const nav=el('div','classic-navigation');
+    const bookLabel=el('label','',T().classicBook),book=el('select');book.id='classic-book';bookLabel.htmlFor=book.id;
+    for(const b of w.books){const o=el('option','',b.title[prefs.lang]);o.value=String(b.number);o.selected=b.number===classicBook;book.append(o);}
+    book.disabled=w.books.length===1;book.value=String(classicBook);
+    book.addEventListener('change',()=>{const selected=w.books.find(b=>String(b.number)===book.value);if(selected){classicBook=selected.number;classicItem='all';saveClassicPosition(w);filterClassic(w);}});
+    const jumpLabel=el('label','',T().classicJump),jump=el('select');jump.id='classic-item';jumpLabel.htmlFor=jump.id;
+    jump.addEventListener('change',()=>{classicItem=jump.value;saveClassicPosition(w);filterClassic(w);});
+    const move=el('div','classic-pager'),prev=el('button','secondary','← '+T().classicPrev),next=el('button','secondary',T().classicNext+' →');
+    prev.id='classic-prev';next.id='classic-next';prev.type=next.type='button';
+    move.append(prev,next);nav.append(bookLabel,book,jumpLabel,jump,move);root.append(nav);
+
     const count=el('p','count','');count.id='classic-result-count';count.setAttribute('role','status');const body=el('div');body.id='classic-passages';root.append(count,body);
     root.append(link(T().classicRelated,'#guide-proof','guide-related-link'),link(T().classics.title,'#classics','secondary button-link classic-continue'));screen.append(root);filterClassic(w);
   }
