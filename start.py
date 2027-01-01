@@ -17,7 +17,7 @@ except OSError as exc:
     print(f'Port {PORT} is already in use or unavailable: {exc}. Close the other server and retry.')
     sys.exit(1)
 url=f'http://127.0.0.1:{PORT}/index.html'
-print(f'MoaMathema v0.123: {url}\nKeep this window open. Press Ctrl+C to stop.')
+print(f'MoaMathema v0.124: {url}\nKeep this window open. Press Ctrl+C to stop.')
 threading.Timer(.4,lambda:webbrowser.open(url)).start()
 try:server.serve_forever()
 except KeyboardInterrupt:pass

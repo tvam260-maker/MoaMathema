@@ -41,7 +41,7 @@ for name,t in [('light',light),('dark',dark)]:
     for fg,bg in [('ink','bg'),('muted','surface'),('ink','soft'),('primary','surface'),('hero-ink','hero')]:
         ratio=contrast(t[fg],t[bg])
         record(f'COLOR-{name}-{fg}-{bg}',f'{name} {fg}/{bg}: {ratio:.2f}:1 (정의된 색상 쌍만 검사)',ratio>=4.5)
-(root/'tests'/'packaging-results.json').write_text(json.dumps({'build':'0.123-20270101.1','scope':'HTTP byte checks, preview hash, declared CSS text color pairs; not browser rendering','results':checks},ensure_ascii=False,indent=2))
+(root/'tests'/'packaging-results.json').write_text(json.dumps({'build':'0.124-20270101.1','scope':'HTTP byte checks, preview hash, declared CSS text color pairs; not browser rendering','results':checks},ensure_ascii=False,indent=2))
 for r in checks:print(r['result'],r['id'],r['observed'])
 passed=sum(r['result']=='PASS' for r in checks);print(f'{passed}/{len(checks)} passed')
 raise SystemExit(0 if passed==len(checks) else 1)

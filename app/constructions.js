@@ -1,5 +1,5 @@
 'use strict';
-// Original schematic reconstructions of Euclid I.1–10 (not historical facsimiles).
+// Original schematic reconstructions of Euclid I.1–15 (not historical facsimiles).
 // Geometry uses ordinary Euclidean coordinates; numerical checks illustrate, not prove.
 (function(root,factory){
   const api=factory();
@@ -54,7 +54,7 @@
       step('공통 밑변과 두 길이','Common base and two lengths','AB의 한쪽에서 점 C를 잡는다. 목표는 같은 두 거리 AC, BC를 갖는 다른 같은 쪽 점이 없음을 보이는 것이다.','Choose C on one side of AB. The aim is to show that no other point on that side has the same distances AC and BC.',['I.prop.7']),
       step('다른 점 D를 가정','Suppose a different point D','AC=AD인 원 위에 다른 후보 D를 표시한다. 이 예의 BC와 BD는 같지 않다. 두 등식을 동시에 만족하는 후보를 실제로 그린 것은 아니다.','Mark another candidate D on the circle AC=AD. In this illustration BC and BD are not equal; it is not a realization of both alleged equalities.',['I.def.15','I.prop.7']),
       step('원전의 모순 비교','The original angle contradiction','AC=AD에서 각 ACD=ADC. 원전의 위치 관계에서는 ∠CDB가 ∠DCB보다 크다. 만일 BC=BD라면 명제 5로 그 두 각은 같아야 하므로 모순이다.','AC=AD gives ACD=ADC. In the original configuration CDB is greater than DCB. If BC=BD, Proposition 5 would make the two angles equal: a contradiction.',['I.prop.5','I.prop.7']),
-      step('같은 쪽 조건과 두 원','Same-side condition and two circles','현대적 보조 관점: 두 원은 C와 반대쪽 대칭점 C′에서 만난다. AB의 같은 쪽에는 C 하나뿐이다. C′는 원전의 새로운 보조 그림 기호다.','Modern supplementary view: the circles meet at C and its reflection C′ on the other side of AB. There is only one intersection on the chosen side. C′ is a new schematic label.',['I.prop.7'])
+      step('같은 쪽 조건과 두 원','Same-side condition and two circles','현대적 보조 관점: 두 원은 C와 반대쪽 대칭점 C′에서 만난다. AB의 같은 쪽에는 C 하나뿐이다. C′는 원전에는 없는 현대적 보조 그림 기호다.','Modern supplementary view: the circles meet at C and its reflection C′ on the other side of AB. There is only one intersection on the chosen side. C′ is a new schematic label.',['I.prop.7'])
     ],
     'i-prop-8':[
       step('세 변의 대응','Three corresponding sides','두 삼각형 ABC와 DEF에서 AB=DE, AC=DF, BC=EF라고 하자. 목표는 각 BAC와 EDF의 같음이다.','Let AB=DE, AC=DF and BC=EF in the two triangles. The goal is equality of angles BAC and EDF.',['I.prop.8']),
@@ -74,6 +74,39 @@
       step('정삼각형 ABC','Equilateral triangle ABC','명제 1로 선분 AB 위에 정삼각형 ABC를 만든다.','Use Proposition 1 to construct equilateral triangle ABC on AB.',['I.prop.1']),
       step('꼭짓점 C의 각 이등분','Bisect the angle at C','명제 9로 각 ACB를 이등분한다. 그 이등분선이 AB와 만나는 점을 D라고 한다.','Use Proposition 9 to bisect angle ACB. Call the intersection of the bisector with AB point D.',['I.prop.9']),
       step('AD=DB','AD=DB','AC=BC, CD 공통, 두 끼인각이 같으므로 명제 4를 적용하면 AD=DB이다. 좌표 모식도에서 중점을 그린 것은 이 논증의 대체가 아니다.','Since AC=BC, CD is common and the included angles are equal, Proposition 4 gives AD=DB. The drawn coordinate midpoint does not substitute for this argument.',['I.prop.4','I.prop.10'])
+    ],
+    'i-prop-11':[
+      step('직선 AB와 그 위의 점 C','Given line AB and point C on it','직선 위의 점 C에서 직각을 이루는 직선을 작도한다.','Construct a line at right angles to AB at its given point C.',['I.prop.11']),
+      step('CD와 CE를 같은 길이로','Choose CD equal to CE','AC에서 D를 잡고 C의 반대쪽에서 CE=CD인 E를 잡는다. 조절막대로 이 길이를 바꿀 수 있다.','Choose D on AC, and E on the other side of C so CE=CD. The control adjusts this length.',['I.prop.3']),
+      step('정삼각형 FDE','Equilateral triangle FDE','DE를 밑변으로 하여 명제 1의 정삼각형 FDE를 구성한다.','Construct equilateral triangle FDE on DE by Proposition 1.',['I.prop.1']),
+      step('FC를 연결하고 SSS 비교','Join FC and compare by SSS','DC=CE, DF=EF, CF 공통이므로 명제 8에 따라 인접각 DCF와 FCE가 같다.','DC=CE, DF=EF and CF is common. Proposition 8 gives equal adjacent angles DCF and FCE.',['I.post.1','I.prop.8']),
+      step('두 인접각은 직각','Both adjacent angles are right','같은 인접각은 정의 10에 의해 직각이다. 따라서 CF는 AB에 수직이다.','By Definition 10 each equal adjacent angle is right; CF is perpendicular to AB.',['I.def.10','I.prop.11'])
+    ],
+    'i-prop-12':[
+      step('직선 밖의 점 C','Point C outside the line','무한 직선 AB의 일부와 그 위에 있지 않은 점 C를 표시한다. C의 높이를 조절할 수 있다.','Show a finite portion of unlimited line AB and a point C not on it. Adjust the height of C.',['I.prop.12']),
+      step('반대쪽 점 D와 원 EFG','Opposite-side D and circle EFG','D를 직선의 반대쪽에 잡아 C 중심, 반지름 CD인 원을 그린다. E와 G는 직선과의 두 교점이며 F는 원 위의 보조 표지다.','Choose D on the opposite side and draw a circle centred at C with radius CD. E and G are intersections with the line; F names a point on the circle.',['I.post.3','I.def.15']),
+      step('현 EG의 중점 H','Midpoint H of chord EG','명제 10으로 EG를 H에서 이등분한다.','Bisect EG at H by Proposition 10.',['I.prop.10']),
+      step('CG, CH, CE를 연결','Join CG, CH and CE','GH=HE, CG=CE, CH 공통이므로 명제 8에 따라 각 CHG와 EHC가 같다.','GH=HE, CG=CE and CH is common, so Proposition 8 gives equal angles CHG and EHC.',['I.post.1','I.prop.8']),
+      step('수선 CH','Perpendicular CH','정의 10에 따라 두 각은 직각이다. CH는 C에서 AB에 내린 수선이다.','By Definition 10 both angles are right; CH is the perpendicular from C to AB.',['I.def.10','I.prop.12'])
+    ],
+    'i-prop-13':[
+      step('한 직선 위의 두 인접각','Two adjacent angles on a line','AB가 CD 위에 서 있다. 각 CBA의 크기를 바꾸면서 인접각 ABD와 비교한다.','AB stands on CD. Adjust angle CBA and compare it with adjacent angle ABD.',['I.prop.13']),
+      step('직각 또는 보조 수직선 BE','Right angles or auxiliary perpendicular BE','두 각이 같으면 이미 직각이다. 다르면 명제 11로 BE를 세운다. 90도에서는 A와 E의 방향이 일치한다.','If the angles are equal, they are right. Otherwise erect BE by Proposition 11. At 90 degrees A and E lie on the same ray.',['I.def.10','I.prop.11']),
+      step('같은 각들의 합 비교','Compare sums of the same angles','BE가 한쪽 각을 둘로 나누므로 두 직각의 합과 원래 두 각의 합은 같은 세 각의 합이다. 반대쪽 기울기는 원전 배치의 대칭이다.','BE partitions one angle, so the two right angles and the original two angles equal the same three parts. The reflected tilt is analogous to the original configuration.',['I.comm_not.1','I.comm_not.2']),
+      step('두 직각과 같은 합','Sum equals two right angles','각 CBA와 ABD의 합은 두 직각과 같다. 현대 도 단위로는 180도이다.','Angles CBA and ABD together equal two right angles, or 180 degrees in modern units.',['I.prop.13'])
+    ],
+    'i-prop-14':[
+      step('인접각 합이 두 직각인 조건','Given adjacent angles totaling two right angles','각 ABC와 ABD의 합이 두 직각인 실제 예를 표시한다. BC와 BD는 AB의 서로 다른 쪽에 있다.','Show a realization of the given adjacent angles totaling two right angles. BC and BD are on different sides of AB.',['I.prop.14']),
+      step('직선이 아니라고 가정','Suppose the rays are not collinear','BD가 곧은 연장이 아니라고 가정하고 CB의 곧은 연장 BE를 표시한다. 이 가상 D는 인접각 합 180도 조건을 실제로 충족하지 않는다.','Suppose BD is not the straight continuation and mark BE as the continuation of CB. This hypothetical D does not actually satisfy the 180-degree sum.',['I.prop.14']),
+      step('공통각을 빼는 귀류법','Contradiction by subtracting the common angle','명제 13으로 ∠ABC+∠ABE=180도이다. 원래 조건이 가상 D에도 성립한다면 공통각 ABC를 빼서 ∠ABE=∠ABD가 되지만, 그림처럼 다른 방향에서는 크기가 다르다.','By Proposition 13 ABC plus ABE equals 180 degrees. If the premise held for hypothetical D as well, subtracting ABC would give ABE=ABD, yet distinct directions here give unequal angles.',['I.prop.13','I.comm_not.3','I.comm_not.8']),
+      step('CB와 BD가 한 직선','CB and BD form a straight line','모순이므로 다른 방향이라는 가정을 버린다. 인접각 합이 두 직각이면 CB와 BD는 하나의 직선 위에 놓인다.','Discharge the non-collinear assumption. If the adjacent sum equals two right angles, CB and BD form a straight line.',['I.prop.14'])
+    ],
+    'i-prop-15':[
+      step('두 직선과 교점 E','Intersecting lines at E','직선 AB와 CD가 E에서 교차한다. 각 AEC의 크기를 조절할 수 있다.','Lines AB and CD meet at E. Adjust angle AEC.',['I.prop.15']),
+      step('직선 CD 위의 인접각','Adjacent angles on CD','AE가 직선 CD 위에 서므로 각 CEA와 AED의 합은 두 직각이다.','AE stands on CD, so angles CEA and AED together equal two right angles.',['I.prop.13']),
+      step('직선 AB 위의 인접각','Adjacent angles on AB','DE가 직선 AB 위에 서므로 각 AED와 DEB의 합도 두 직각이다.','DE stands on AB, so angles AED and DEB together also equal two right angles.',['I.prop.13']),
+      step('공통각 AED를 빼기','Subtract common angle AED','두 합에서 공통각 AED를 빼면 CEA=DEB이다. 다른 두 맞꼭지각도 마찬가지다.','Subtract common angle AED from both sums to obtain CEA=DEB. The other vertical pair follows similarly.',['I.comm_not.3']),
+      step('두 쌍의 맞꼭지각','Two pairs of vertical angles','각 AEC=DEB이고 CEB=AED이다. 네 각의 수치 합은 360도이며 원전의 삭제 표시된 따름정리와 구별해 읽는다.','AEC=DEB and CEB=AED. The numerical total is 360 degrees; read this separately from the edition’s deleted corollary.',['I.prop.15'])
     ]
   };
   const point=(x,y)=>({x,y});
@@ -84,7 +117,7 @@
   const unit=(a,b)=>mul(sub(b,a),1/distance(a,b));
   const rot=(p,a)=>point(p.x*Math.cos(a)-p.y*Math.sin(a),p.x*Math.sin(a)+p.y*Math.cos(a));
   function angle(a,v,b){const u=sub(a,v),w=sub(b,v);const x=(u.x*w.x+u.y*w.y)/(Math.hypot(u.x,u.y)*Math.hypot(w.x,w.y));return Math.acos(Math.max(-1,Math.min(1,x)))*180/Math.PI;}
-  const control=id=>id==='i-prop-9'?'angle':'length';
+  const control=id=>['i-prop-9','i-prop-13','i-prop-14','i-prop-15'].includes(id)?'angle':'length';
   function geometry(id,raw=0,value=initial){
     if(!Object.hasOwn(catalog,id))return null;const steps=catalog[id];
     const i=Math.max(0,Math.min(steps.length-1,Number.isFinite(Number(raw))?Math.trunc(Number(raw)):0));
@@ -191,6 +224,43 @@
       if(i>=1){P('C',c,8,-10);S(a,c,'built');S(b,c,'built');}
       if(i>=2){P('D',d,-6,14);S(c,d,'built');A(a,c,d,'result',23);A(d,c,b,'result',23);}
       if(i===3){S(a,d,'result');S(d,b,'result');measure=[['AB',distance(a,b)],['AD',distance(a,d)],['DB',distance(d,b)]];}
+    }else if(id==='i-prop-11'){
+      const a=P('A',point(-1.62,0),-15,14),b=P('B',point(1.62,0),8,14),c=P('C',point(0,0),-6,17);
+      const d=point(-length,0),e=point(length,0),f=point(0,Math.sqrt(3)*length);
+      bounds=[-1.93,-.3,1.93,2.44];S(a,b,'given');
+      if(i>=1){P('D',d,-8,15);P('E',e,5,15);S(d,c,'built');S(c,e,'built');}
+      if(i>=2){P('F',f,8,-10);S(d,f,'built');S(e,f,'built');}
+      if(i>=3){S(c,f,i===4?'result':'built');A(d,c,f,'result',23);A(f,c,e,'result',23);}
+      if(i===4){measure=[['∠DCF',angle(d,c,f),'°'],['∠FCE',angle(f,c,e),'°']];measurement='angle';}
+    }else if(id==='i-prop-12'){
+      const a=P('A',point(-1.93,0),-15,14),b=P('B',point(1.93,0),8,14),c=P('C',point(0,length),7,-10);
+      const d=point(.3,-.35),r=distance(c,d),x=Math.sqrt(r*r-length*length),e=point(x,0),g=point(-x,0),f=point(0,length+r),h=point(0,0);
+      bounds=[-2.15,-.73,2.15,3.1];S(a,b,'given');
+      if(i>=1){P('D',d,11,13);P('E',e,7,14);P('G',g,-14,14);P('F',f,7,-12);C(c,r,'circleA');S(c,d,'extension');}
+      if(i>=2){P('H',h,-7,15);S(g,h,'built');S(h,e,'built');}
+      if(i>=3){S(c,g,'built');S(c,e,'built');S(c,h,i===4?'result':'built');A(c,h,g,'result',23);A(e,h,c,'result',23);}
+      if(i===4){measure=[['GH',distance(g,h)],['HE',distance(h,e)],['∠CHG',angle(c,h,g),'°'],['∠EHC',angle(e,h,c),'°']];measurement='mixed';}
+    }else if(id==='i-prop-13'){
+      const theta=length*100*Math.PI/180,b=P('B',point(0,0),-7,17),c=P('C',point(-1.52,0),-15,13),d=P('D',point(1.52,0),8,13);
+      const a=P('A',point(-1.33*Math.cos(theta),1.33*Math.sin(theta)),8,-10),e=point(0,.99);
+      bounds=[-1.82,-.35,1.82,1.63];S(c,d,'given');S(b,a,'given');
+      if(i===1||i===2){P('E',e,-18,-3);S(b,e,'extension');A(c,b,e,'built',23);A(e,b,d,'built',23);if(i===2&&Math.abs(a.x)>1e-9){A(a,b,e,'result',32);}}
+      if(i===0||i===3){A(c,b,a,'result',26);A(a,b,d,'result',26);}
+      if(i===3){measure=[['∠CBA',angle(c,b,a),'°'],['∠ABD',angle(a,b,d),'°'],['Σ',angle(c,b,a)+angle(a,b,d),'°']];measurement='angle';}
+    }else if(id==='i-prop-14'){
+      const theta=length*100*Math.PI/180,b=P('B',point(0,0),-7,17),a=P('A',point(-1.22*Math.cos(theta),1.22*Math.sin(theta)),8,-10),c=P('C',point(-1.48,0),-15,13);
+      const falseCase=i===1||i===2,e=point(1.48,0),d=P('D',falseCase?point(1.48*Math.cos(.34),-1.48*Math.sin(.34)):e,8,13);
+      bounds=[-1.82,-.8,1.82,1.53];S(b,a,'given');S(c,b,'given');S(b,d,falseCase?'extension':'given');
+      if(falseCase){P('E',e,8,-12);S(b,e,'built');if(i===2){A(c,b,a,'built',24);A(a,b,e,'built',24);A(a,b,d,'result',37);}}
+      else{A(c,b,a,'result',24);A(a,b,d,'result',24);if(i===3){S(c,b,'result');S(b,d,'result');measure=[['∠ABC',angle(a,b,c),'°'],['∠ABD',angle(a,b,d),'°'],['Σ',angle(a,b,c)+angle(a,b,d),'°']];measurement='angle';}}
+    }else if(id==='i-prop-15'){
+      const theta=length*100*Math.PI/180,e=P('E',point(0,0),9,-9),a=P('A',point(-1.45,0),-16,13),b=P('B',point(1.45,0),8,13);
+      const c=P('C',point(-1.3*Math.cos(theta),1.3*Math.sin(theta)),7,-11),d=P('D',mul(c,-1),7,15);
+      bounds=[-1.8,-1.59,1.8,1.59];S(a,b,'given');S(c,d,'given');
+      if(i===1){A(c,e,a,'built',25);A(a,e,d,'result',25);}
+      if(i===2){A(a,e,d,'result',25);A(d,e,b,'built',25);}
+      if(i===3||i===4){A(c,e,a,'result',25);A(d,e,b,'result',25);if(i===4){A(c,e,b,'built',35);A(a,e,d,'built',35);measure=[['∠AEC',angle(a,e,c),'°'],['∠DEB',angle(d,e,b),'°'],['∠CEB',angle(c,e,b),'°'],['∠AED',angle(a,e,d),'°'],['Σ',angle(a,e,c)+angle(d,e,b)+angle(c,e,b)+angle(a,e,d),'°']];measurement='angle';}}
+
     }
     return {id,index:i,length,steps:steps.length,points,lines,circles,labels,bounds,measure,measurement,arcs,fills,description:steps[i]};
   }

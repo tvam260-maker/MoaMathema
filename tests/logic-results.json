@@ -1,5 +1,5 @@
 {
-  "build": "0.123-20270101.1",
+  "build": "0.124-20270101.1",
   "environment": "Node.js v24.24.0",
   "scope": "static and simulated DOM; not a real browser",
   "results": [
@@ -131,7 +131,7 @@
     {
       "id": "CL-01",
       "result": "PASS",
-      "observed": "서가 및 제1권 발췌 47개·고전 초고 표시"
+      "observed": "서가 및 제1권 발췌 52개·고전 초고 표시"
     },
     {
       "id": "CL-02",
@@ -196,7 +196,7 @@
     {
       "id": "GEO-04",
       "result": "PASS",
-      "observed": "모든 2806개 단계·길이 조합의 유한 좌표·도형 범위·관련 출전·양언어"
+      "observed": "모든 4209개 단계·입력 조합의 유한 좌표·도형 범위·관련 출전·양언어"
     },
     {
       "id": "GEO-05",
@@ -211,7 +211,7 @@
     {
       "id": "CON-UI-01",
       "result": "PASS",
-      "observed": "명제 패널 10개, 각 버튼 및 캔버스에 의미 있는 안내"
+      "observed": "명제 패널 15개, 각 버튼 및 캔버스에 의미 있는 안내"
     },
     {
       "id": "CON-UI-02",
@@ -267,6 +267,41 @@
       "id": "CON-UI-05",
       "result": "PASS",
       "observed": "각도 슬라이더·각호 렌더러·영어 단위와 설명"
+    },
+    {
+      "id": "CL-11",
+      "result": "PASS",
+      "observed": "I.13 일부 삭제 및 I.15 따름정리 삭제 표시를 한영·원문에 유지"
+    },
+    {
+      "id": "GEO-14",
+      "result": "PASS",
+      "observed": "I.11 직선 위 수직선: 등거리·정삼각형·직각·SSS 조건"
+    },
+    {
+      "id": "GEO-15",
+      "result": "PASS",
+      "observed": "I.12 외부점 수선: 원 반지름·두 교점·중점·수직"
+    },
+    {
+      "id": "GEO-16",
+      "result": "PASS",
+      "observed": "I.13 모든 각도와 수직 보조선: 인접 합과 90도 특수 경우"
+    },
+    {
+      "id": "GEO-17",
+      "result": "PASS",
+      "observed": "I.14 실제 직선 및 비공선 귀류 후보를 구별"
+    },
+    {
+      "id": "GEO-18",
+      "result": "PASS",
+      "observed": "I.15 맞꼭지각 두 쌍 및 각 합 180·360도"
+    },
+    {
+      "id": "CON-UI-06",
+      "result": "PASS",
+      "observed": "I.11–15 끝 단계·키보드 값 단위·리셋 및 독립 조절"
     },
     {
       "id": "SW-UI-01",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "0.1.2",
+  "contentVersion": "0.1.3",
   "works": [
     {
       "id": "euclid-elements",
@@ -13,8 +13,8 @@
         "en": "Euclid"
       },
       "scope": {
-        "ko": "제1권 정의 1–23, 공준 1–5, 공통개념 1–9(판본 번호), 명제 1–10 발췌 (전문 아님)",
-        "en": "Book I: Definitions 1–23, Postulates 1–5, Common Notions 1–9 (edition numbering), Propositions 1–10; not the full book"
+        "ko": "제1권 정의 1–23, 공준 1–5, 공통개념 1–9(판본 번호), 명제 1–15 발췌 (전문 아님)",
+        "en": "Book I: Definitions 1–23, Postulates 1–5, Common Notions 1–9 (edition numbering), Propositions 1–15; not the full book"
       },
       "language": "grc",
       "edition": "Euclid. Euclidis Opera omnia, Vol. 1, ed. J. L. Heiberg. Leipzig: Teubner, 1883.",
@@ -1082,6 +1082,146 @@
             "translation": {
               "ko": "주어진 유한한 직선을 AB라 하자. 유한한 직선 AB를 이등분해야 한다.\n\n그 위에 정삼각형 ABC를 구성하고 직선 CD로 각 ACB를 이등분하자. 나는 직선 AB가 점 D에서 이등분되었다고 말한다.\n\nAC가 CB와 같고 CD는 공통이므로 AC, CD는 각각 BC, CD와 같다. 그리고 각 ACD는 각 BCD와 같다. 그러므로 밑변 AD는 밑변 BD와 같다.\n\n그러므로 주어진 유한한 직선 AB는 점 D에서 이등분되었다. 이것이 작도해야 할 것이었다.",
               "en": "Let AB be the given finite straight line. It must be bisected.\n\nConstruct equilateral triangle ABC upon it and bisect angle ACB with straight line CD. I say that AB has been bisected at D.\n\nSince AC equals CB and CD is common, AC and CD are respectively equal to BC and CD. Angle ACD equals BCD. Therefore base AD equals base BD.\n\nThus the given finite straight line AB has been bisected at D. This is what had to be done."
+            }
+          }
+        },
+        {
+          "id": "i-prop-11",
+          "kind": "prop",
+          "number": 11,
+          "reference": "I.prop.11",
+          "book": 1,
+          "title": {
+            "ko": "직선 위의 점에서 수직선 작도",
+            "en": "Construct a perpendicular at a point on a line"
+          },
+          "original": "τῇ δοθείσῃ εὐθείᾳ ἀπὸ τοῦ πρὸς αὐτῇ δοθέντος σημείου πρὸς ὀρθὰς γωνίας εὐθεῖαν γραμμὴν ἀγαγεῖν.",
+          "translation": {
+            "ko": "주어진 직선 위에 주어진 점에서 그 직선과 직각을 이루는 직선을 그어라.",
+            "en": "Draw a straight line at right angles to a given straight line from a given point on it."
+          },
+          "note": {
+            "ko": "명제 3과 1로 같은 길이와 정삼각형을 만들고 명제 8로 인접한 두 각이 같음을 보인다. 수직의 정의(I.def.10)로 각이 직각임을 결론짓는다.",
+            "en": "Propositions 3 and 1 provide equal lengths and an equilateral triangle. Proposition 8 establishes equality of adjacent angles, and Definition 10 makes each a right angle."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.11/",
+          "proof": {
+            "original": "ἔστω ἡ μὲν δοθεῖσα εὐθεῖα ἡ ΑΒ τὸ δὲ δοθὲν σημεῖον ἐπʼ αὐτῆς τὸ Γ· δεῖ δὴ ἀπὸ τοῦ Γ σημείου τῇ ΑΒ εὐθείᾳ πρὸς ὀρθὰς γωνίας εὐθεῖαν γραμμὴν ἀγαγεῖν.\n\nεἰλήφθω ἐπὶ τῆς ΑΓ τυχὸν σημεῖον τὸ Δ, καὶ κείσθω τῇ ΓΔ ἴση ἡ ΓΕ, καὶ συνεστάτω ἐπὶ τῆς ΔΕ τρίγωνον ἰσόπλευρον τὸ ΖΔΕ, καὶ ἐπεζεύχθω ἡ ΖΓ· λέγω, ὅτι τῇ δοθείσῃ εὐθείᾳ τῇ ΑΒ ἀπὸ τοῦ πρὸς αὐτῇ δοθέντος σημείου τοῦ Γ πρὸς ὀρθὰς γωνίας εὐθεῖα γραμμὴ ἦκται ἡ ΖΓ.\n\nἐπεὶ γὰρ ἴση ἐστὶν ἡ ΔΓ τῇ ΓΕ, κοινὴ δὲ ἡ ΓΖ, δύο δὴ αἱ ΔΓ, ΓΖ δυσὶ ταῖς ΕΓ, ΓΖ ἴσαι εἰσὶν ἑκατέρα ἑκατέρᾳ· καὶ βάσις ἡ ΔΖ βάσει τῇ ΖΕ ἴση ἐστίν· γωνία ἄρα ἡ ὑπὸ ΔΓΖ γωνίᾳ τῇ ὑπὸ ΕΓΖ ἴση ἐστίν· καί εἰσιν ἐφεξῆς. ὅταν δὲ εὐθεῖα ἐπʼ εὐθεῖαν σταθεῖσα τὰς ἐφεξῆς γωνίας ἴσας ἀλλήλαις ποιῇ, ὀρθὴ ἑκατέρα τῶν ἴσων γωνιῶν ἐστιν· ὀρθὴ ἄρα ἐστὶν ἑκατέρα τῶν ὑπὸ ΔΓΖ, ΖΓΕ.\n\nτῇ ἄρα δοθείσῃ εὐθείᾳ τῇ ΑΒ ἀπὸ τοῦ πρὸς αὐτῇ δοθέντος σημείου τοῦ Γ πρὸς ὀρθὰς γωνίας εὐθεῖα γραμμὴ ἦκται ἡ ΓΖ· ὅπερ ἔδει ποιῆσαι.",
+            "translation": {
+              "ko": "주어진 직선을 AB라 하고 그 위의 주어진 점을 C라 하자. 점 C에서 직선 AB와 직각을 이루는 직선을 그어야 한다.\n\nAC 위에 임의의 점 D를 잡고 CD와 같은 CE를 놓자. DE 위에 정삼각형 FDE를 구성하고 FC를 잇자. 나는 FC가 주어진 직선 AB 위의 주어진 점 C에서 AB와 직각을 이루도록 그어진 직선이라고 말한다.\n\nDC가 CE와 같고 CF가 공통이므로 DC, CF는 각각 EC, CF와 같다. 또 밑변 DF는 밑변 FE와 같다. 따라서 각 DCF는 각 ECF와 같다. 그리고 이 두 각은 서로 인접한다. 한 직선이 다른 직선 위에 서서 인접한 각들을 서로 같게 하면 각각의 같은 각은 직각이다. 그러므로 각 DCF와 FCE는 각각 직각이다.\n\n그러므로 주어진 직선 AB 위의 주어진 점 C에서 AB와 직각을 이루는 직선 CF가 그어졌다. 이것이 작도해야 할 것이었다.",
+              "en": "Let AB be the given straight line and C the given point upon it. From C draw a straight line at right angles to AB.\n\nTake an arbitrary point D on AC, and lay off CE equal to CD. Construct equilateral triangle FDE on DE and join FC. I say that FC has been drawn at right angles to the given straight line AB from the given point C on it.\n\nSince DC equals CE and CF is common, DC and CF equal EC and CF respectively. The base DF also equals the base FE. Thus angle DCF equals angle ECF, and they are adjacent. When a straight line standing on another makes its adjacent angles equal, each equal angle is right. Therefore each of angles DCF and FCE is a right angle.\n\nThus CF has been drawn at right angles to the given straight line AB from the given point C on it. This is what had to be done."
+            }
+          }
+        },
+        {
+          "id": "i-prop-12",
+          "kind": "prop",
+          "number": 12,
+          "reference": "I.prop.12",
+          "book": 1,
+          "title": {
+            "ko": "직선 밖의 점에서 수선 내리기",
+            "en": "Draw a perpendicular from a point outside a line"
+          },
+          "original": "ἐπὶ τὴν δοθεῖσαν εὐθεῖαν ἄπειρον ἀπὸ τοῦ δοθέντος σημείου, ὃ μή ἐστιν ἐπʼ αὐτῆς, κάθετον εὐθεῖαν γραμμὴν ἀγαγεῖν.",
+          "translation": {
+            "ko": "주어진 무한 직선 위에 있지 않은 주어진 점에서 그 직선에 수직선을 그어라.",
+            "en": "Draw a perpendicular to a given unlimited straight line from a given point which is not on it."
+          },
+          "note": {
+            "ko": "원전은 반대쪽 점 D를 택해 C 중심의 원으로 직선과 두 교점 E, G를 만든다. 명제 10의 이등분점 H 및 명제 8, 정의 10을 사용한다. F는 원의 명명에 쓰인 점이다. 원과 직선의 교점 존재는 작도의 전제이며 좌표 모형은 유한한 화면에서 무한 직선을 일부만 표현한다.",
+            "en": "Choose D on the opposite side, so the circle centred at C meets the line at E and G. Use the midpoint H from Proposition 10, Proposition 8 and Definition 10. F names a point on the circle. Intersection existence is presupposed; only a finite portion of an unlimited line is displayed."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.12/",
+          "proof": {
+            "original": "ἔστω ἡ μὲν δοθεῖσα εὐθεῖα ἄπειρος ἡ ΑΒ τὸ δὲ δοθὲν σημεῖον, ὃ μή ἐστιν ἐπʼ αὐτῆς, τὸ Γ· δεῖ δὴ ἐπὶ τὴν δοθεῖσαν εὐθεῖαν ἄπειρον τὴν ΑΒ ἀπὸ τοῦ δοθέντος σημείου τοῦ Γ, ὃ μή ἐστιν ἐπʼ αὐτῆς, κάθετον εὐθεῖαν γραμμὴν ἀγαγεῖν.\n\nεἰλήφθω γὰρ ἐπὶ τὰ ἕτερα μέρη τῆς ΑΒ εὐθείας τυχὸν σημεῖον τὸ Δ, καὶ κέντρῳ μὲν τῷ Γ διαστήματι δὲ τῷ ΓΔ κύκλος γεγράφθω ὁ ΕΖΗ, καὶ τετμήσθω ἡ ΕΗ εὐθεῖα δίχα κατὰ τὸ Θ, καὶ ἐπεζεύχθωσαν αἱ ΓΗ, ΓΘ, ΓΕ εὐθεῖαι· λέγω, ὅτι ἐπὶ τὴν δοθεῖσαν εὐθεῖαν ἄπειρον τὴν ΑΒ ἀπὸ τοῦ δοθέντος σημείου τοῦ Γ, ὃ μή ἐστιν ἐπʼ αὐτῆς, κάθετος ἦκται ἡ ΓΘ.\n\nἐπεὶ γὰρ ἴση ἐστὶν ἡ ΗΘ τῇ ΘΕ, κοινὴ δὲ ἡ ΘΓ, δύο δὴ αἱ ΗΘ, ΘΓ δύο ταῖς ΕΘ, ΘΓ ἴσαι εἰσὶν ἑκατέρα ἑκατέρᾳ· καὶ βάσις ἡ ΓΗ βάσει τῇ ΓΕ ἐστιν ἴση· γωνία ἄρα ἡ ὑπὸ ΓΘΗ γωνίᾳ τῇ ὑπὸ ΕΘΓ ἐστιν ἴση. καί εἰσιν ἐφεξῆς. ὅταν δὲ εὐθεῖα ἐπʼ εὐθεῖαν σταθεῖσα τὰς ἐφεξῆς γωνίας ἴσας ἀλλήλαις ποιῇ, ὀρθὴ ἑκατέρα τῶν ἴσων γωνιῶν ἐστιν, καὶ ἡ ἐφεστηκυῖα εὐθεῖα κάθετος καλεῖται ἐφʼ ἣν ἐφέστηκεν.\n\nἐπὶ τὴν δοθεῖσαν ἄρα εὐθεῖαν ἄπειρον τὴν ΑΒ ἀπὸ τοῦ δοθέντος σημείου τοῦ Γ, ὃ μή ἐστιν ἐπʼ αὐτῆς, κάθετος ἦκται ἡ ΓΘ· ὅπερ ἔδει ποιῆσαι.",
+            "translation": {
+              "ko": "주어진 무한 직선을 AB라 하고 그 위에 있지 않은 주어진 점을 C라 하자. 점 C에서 주어진 무한 직선 AB에 수직선을 내려야 한다.\n\n직선 AB의 반대쪽에 임의의 점 D를 잡고 C를 중심으로 CD를 반지름으로 하는 원 EFG를 그리자. 직선 EG를 점 H에서 이등분하고 CG, CH, CE를 잇자. 나는 주어진 무한 직선 AB 위에 있지 않은 주어진 점 C에서 내려진 수선이 CH라고 말한다.\n\nGH가 HE와 같고 HC는 공통이므로 GH, HC는 각각 EH, HC와 같다. 또한 밑변 CG는 밑변 CE와 같다. 따라서 각 CHG는 각 EHC와 같으며 서로 인접한다. 한 직선이 다른 직선 위에 서서 인접한 각들을 서로 같게 하면 각각은 직각이고, 서 있는 그 직선을 밑의 직선에 대한 수직선이라 부른다.\n\n그러므로 주어진 무한 직선 AB 위에 있지 않은 주어진 점 C에서 그 직선으로 수선 CH가 내려졌다. 이것이 작도해야 할 것이었다.",
+              "en": "Let AB be the given unlimited straight line, and C the given point not on it. Draw a perpendicular from C to AB.\n\nChoose an arbitrary point D on the other side of straight line AB. Draw circle EFG with centre C and radius CD. Bisect EG at H, and join CG, CH and CE. I say that CH is the perpendicular drawn to the given unlimited straight line AB from the given point C not on it.\n\nSince GH equals HE and HC is common, GH and HC equal EH and HC respectively. The base CG equals base CE. Thus angle CHG equals angle EHC, and they are adjacent. When a straight line standing on another makes adjacent angles equal, each is right, and the standing line is called perpendicular to the line on which it stands.\n\nThus the perpendicular CH has been drawn to the given unlimited straight line AB from the given point C not on it. This is what had to be done."
+            }
+          }
+        },
+        {
+          "id": "i-prop-13",
+          "kind": "prop",
+          "number": 13,
+          "reference": "I.prop.13",
+          "book": 1,
+          "title": {
+            "ko": "한 직선 위의 인접각의 합",
+            "en": "Sum of adjacent angles on a straight line"
+          },
+          "original": "ἐὰν εὐθεῖα ἐπʼ εὐθεῖαν σταθεῖσα γωνίας ποιῇ, ἤτοι δύο ὀρθὰς ἢ δυσὶν ὀρθαῖς ἴσας ποιήσει.",
+          "translation": {
+            "ko": "한 직선이 다른 직선 위에 서서 각들을 만들면 두 직각을 만들거나 그 합이 두 직각과 같은 각들을 만든다.",
+            "en": "If a straight line stands on another and makes angles, it makes either two right angles or angles together equal to two right angles."
+          },
+          "note": {
+            "ko": "두 각이 같으면 정의 10에 의해 직각이다. 같지 않으면 명제 11의 수직선을 보조선으로 그리고 공통개념 1의 등식 및 각의 합을 사용한다. 원문은 비스듬한 한 배치를 사용하며 반대 배치는 대칭으로 설명된다. 도 단위는 현대적 측정이다.",
+            "en": "If the angles are equal, Definition 10 makes them right. Otherwise draw the auxiliary perpendicular of Proposition 11 and compare sums using Common Notion 1. The text uses one oblique configuration; the reflected arrangement is analogous. Degrees are modern measurements."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.13/",
+          "proof": {
+            "original": "εὐθεῖα γάρ τις ἡ ΑΒ ἐπʼ εὐθεῖαν τὴν ΓΔ σταθεῖσα γωνίας ποιείτω τὰς ὑπὸ ΓΒΑ, ΑΒΔ· λέγω, ὅτι αἱ ὑπὸ ΓΒΑ, ΑΒΔ γωνίαι ἤτοι δύο ὀρθαί εἰσιν ἢ δυσὶν ὀρθαῖς ἴσαι.\n\nεἰ μὲν οὖν ἴση ἐστὶν ἡ ὑπὸ ΓΒΑ τῇ ὑπὸ ΑΒΔ, δύο ὀρθαί εἰσιν. εἰ δὲ οὔ, ἤχθω ἀπὸ τοῦ Β σημείου τῇ ΓΔ [εὐθείᾳ] πρὸς ὀρθὰς ἡ ΒΕ· αἱ ἄρα ὑπὸ ΓΒΕ, ΕΒΔ δύο ὀρθαί εἰσιν· καὶ ἐπεὶ ἡ ὑπὸ ΓΒΕ δυσὶ ταῖς ὑπὸ ΓΒΑ, ΑΒΕ ἴση ἐστίν, κοινὴ προσκείσθω ἡ ὑπὸ ΕΒΔ· αἱ ἄρα ὑπὸ ΓΒΕ, ΕΒΔ τρισὶ ταῖς ὑπὸ ΓΒΑ, ΑΒΕ, ΕΒΔ ἴσαι εἰσίν. πάλιν, ἐπεὶ ἡ ὑπὸ ΔΒΑ δυσὶ ταῖς ὑπὸ ΔΒΕ, ΕΒΑ ἴση ἐστίν, κοινὴ προσκείσθω ἡ ὑπὸ ΑΒΓ· αἱ ἄρα ὑπὸ ΔΒΑ, ΑΒΓ τρισὶ ταῖς ὑπὸ ΔΒΕ, ΕΒΑ, ΑΒΓ ἴσαι εἰσίν. ἐδείχθησαν δὲ καὶ αἱ ὑπὸ ΓΒΕ, ΕΒΔ τρισὶ ταῖς αὐταῖς ἴσαι· τὰ δὲ τῷ αὐτῷ ἴσα καὶ ἀλλήλοις ἐστὶν ἴσα· καὶ αἱ ὑπὸ ΓΒΕ, ΕΒΔ ἄρα ταῖς ὑπὸ ΔΒΑ, ΑΒΓ ἴσαι εἰσίν· ἀλλὰ αἱ ὑπὸ ΓΒΕ, ΕΒΔ δύο ὀρθαί εἰσιν· καὶ αἱ ὑπὸ ΔΒΑ, ΑΒΓ ἄρα δυσὶν ὀρθαῖς ἴσαι εἰσίν.\n\nἐὰν ἄρα εὐθεῖα ἐπʼ εὐθεῖαν σταθεῖσα γωνίας ποιῇ, ἤτοι δύο ὀρθὰς ἢ δυσὶν ὀρθαῖς ἴσας ποιήσει· ὅπερ ἔδει δεῖξαι.",
+            "translation": {
+              "ko": "어떤 직선 AB가 직선 CD 위에 서서 각 CBA와 ABD를 만들게 하자. 나는 각 CBA와 ABD가 두 직각이거나 그 합이 두 직각과 같다고 말한다.\n\n각 CBA가 ABD와 같다면 두 직각이다. 그렇지 않다면 B에서 CD [직선]에 직각인 BE를 그어라. 그러면 각 CBE와 EBD는 두 직각이다. 각 CBE는 두 각 CBA와 ABE의 합과 같으므로 공통인 각 EBD를 더하라. 따라서 각 CBE와 EBD의 합은 세 각 CBA, ABE, EBD의 합과 같다. 다시 각 DBA는 두 각 DBE, EBA의 합과 같으므로 공통인 각 ABC를 더하라. 따라서 각 DBA와 ABC의 합은 세 각 DBE, EBA, ABC의 합과 같다. 각 CBE와 EBD도 앞서 같은 세 각의 합과 같음이 증명되었다. 같은 것과 같은 것들은 서로 같으므로 각 CBE와 EBD의 합은 각 DBA와 ABC의 합과 같다. 그런데 각 CBE와 EBD는 두 직각이다. 그러므로 각 DBA와 ABC의 합도 두 직각과 같다.\n\n그러므로 한 직선이 다른 직선 위에 서서 각들을 만들면 두 직각을 만들거나 그 합이 두 직각과 같게 만든다. 이것이 증명해야 할 것이었다.",
+              "en": "Let a straight line AB stand on straight line CD, making angles CBA and ABD. I say that these angles are either two right angles or together equal to two right angles.\n\nIf angle CBA equals ABD, they are two right angles. Otherwise draw BE at right angles to CD [straight line] from B. Angles CBE and EBD are then two right angles. As CBE equals CBA and ABE together, add the common angle EBD. Thus CBE and EBD together equal CBA, ABE and EBD together. Again, since DBA equals DBE and EBA together, add the common angle ABC. Thus DBA and ABC together equal DBE, EBA and ABC together. CBE and EBD have also been shown equal to the same three angles together. Things equal to the same thing are equal to one another, so CBE and EBD together equal DBA and ABC together. But CBE and EBD are two right angles. Thus DBA and ABC together are equal to two right angles.\n\nThus if a straight line stands on another making angles, it makes either two right angles or angles together equal to two right angles. This is what had to be proved."
+            }
+          }
+        },
+        {
+          "id": "i-prop-14",
+          "kind": "prop",
+          "number": 14,
+          "reference": "I.prop.14",
+          "book": 1,
+          "title": {
+            "ko": "인접각의 합으로 직선 판정",
+            "en": "Converse: adjacent angles forming a straight line"
+          },
+          "original": "ἐὰν πρός τινι εὐθείᾳ καὶ τῷ πρὸς αὐτῇ σημείῳ δύο εὐθεῖαι μὴ ἐπὶ τὰ αὐτὰ μέρη κείμεναι τὰς ἐφεξῆς γωνίας δυσὶν ὀρθαῖς ἴσας ποιῶσιν, ἐπʼ εὐθείας ἔσονται ἀλλήλαις αἱ εὐθεῖαι.",
+          "translation": {
+            "ko": "어떤 직선과 그 위의 점에서, 같은 쪽에 있지 않은 두 직선이 서로 인접한 각들의 합을 두 직각과 같게 만들면 두 직선은 하나의 직선 위에 놓인다.",
+            "en": "If at a point on a straight line two straight lines not on the same side make adjacent angles together equal to two right angles, those two straight lines are in one straight line."
+          },
+          "note": {
+            "ko": "명제 13의 역에 해당하며 귀류법을 사용한다. 인접각의 합이 두 직각이라는 조건과 반대 방향으로 곧게 이어지지 않는다는 가정을 동시에 충족하는 그림은 그릴 수 없다. 다른 가능한 비공선 후보를 비교하는 모식도는 이 가정의 실패만 표시한다.",
+            "en": "The converse of Proposition 13 is established by contradiction. The condition that adjacent angles total two right angles and the supposition that the two rays are not straight continuations cannot both be realized. A non-collinear illustrative candidate only demonstrates the failed condition."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.14/",
+          "proof": {
+            "original": "πρὸς γάρ τινι εὐθείᾳ τῇ ΑΒ καὶ τῷ πρὸς αὐτῇ σημείῳ τῷ Β δύο εὐθεῖαι αἱ ΒΓ, ΒΔ μὴ ἐπὶ τὰ αὐτὰ μέρη κείμεναι τὰς ἐφεξῆς γωνίας τὰς ὑπὸ ΑΒΓ, ΑΒΔ δύο ὀρθαῖς ἴσας ποιείτωσαν· λέγω, ὅτι ἐπʼ εὐθείας ἐστὶ τῇ ΓΒ ἡ ΒΔ.\n\nεἰ γὰρ μή ἐστι τῇ ΒΓ ἐπʼ εὐθείας ἡ ΒΔ, ἔστω τῇ ΓΒ ἐπʼ εὐθείας ἡ ΒΕ.\n\nἐπεὶ οὖν εὐθεῖα ἡ ΑΒ ἐπʼ εὐθεῖαν τὴν ΓΒΕ ἐφέστηκεν, αἱ ἄρα ὑπὸ ΑΒΓ, ΑΒΕ γωνίαι δύο ὀρθαῖς ἴσαι εἰσίν· εἰσὶ δὲ καὶ αἱ ὑπὸ ΑΒΓ, ΑΒΔ δύο ὀρθαῖς ἴσαι· αἱ ἄρα ὑπὸ ΓΒΑ, ΑΒΕ ταῖς ὑπὸ ΓΒΑ, ΑΒΔ ἴσαι εἰσίν. κοινὴ ἀφῃρήσθω ἡ ὑπὸ ΓΒΑ· λοιπὴ ἄρα ἡ ὑπὸ ΑΒΕ λοιπῇ τῇ ὑπὸ ΑΒΔ ἐστιν ἴση, ἡ ἐλάσσων τῇ μείζονι· ὅπερ ἐστὶν ἀδύνατον. οὐκ ἄρα ἐπʼ εὐθείας ἐστὶν ἡ ΒΕ τῇ ΓΒ. ὁμοίως δὴ δείξομεν, ὅτι οὐδὲ ἄλλη τις πλὴν τῆς ΒΔ· ἐπʼ εὐθείας ἄρα ἐστὶν ἡ ΓΒ τῇ ΒΔ.\n\nἐὰν ἄρα πρός τινι εὐθείᾳ καὶ τῷ πρὸς αὐτῇ σημείῳ δύο εὐθεῖαι μὴ ἐπὶ τὰ αὐτὰ μέρη κείμεναι τὰς ἐφεξῆς γωνίας δυσὶν ὀρθαῖς ἴσας ποιῶσιν, ἐπʼ εὐθείας ἔσονται ἀλλήλαις αἱ εὐθεῖαι· ὅπερ ἔδει δεῖξαι.",
+            "translation": {
+              "ko": "어떤 직선 AB와 그 위의 점 B에서 같은 쪽에 있지 않은 두 직선 BC, BD가 인접각 ABC, ABD의 합을 두 직각과 같게 한다고 하자. 나는 BD가 CB와 하나의 직선 위에 놓인다고 말한다.\n\n만일 BD가 BC와 하나의 직선 위에 있지 않다면 BE가 CB와 하나의 직선 위에 놓이게 하자.\n\n직선 AB가 직선 CBE 위에 서 있으므로 각 ABC, ABE의 합은 두 직각과 같다. 각 ABC, ABD의 합도 두 직각과 같다. 따라서 각 CBA와 ABE의 합은 각 CBA와 ABD의 합과 같다. 공통인 각 CBA를 빼면 남은 각 ABE는 남은 각 ABD와 같다. 작은 각이 큰 각과 같은 셈이니 불가능하다. 따라서 BE가 CB와 하나의 직선 위에 있지 않다. 마찬가지로 BD 이외의 다른 직선도 그러하지 않음을 보일 수 있다. 그러므로 CB와 BD가 하나의 직선 위에 놓인다.\n\n그러므로 어떤 직선과 그 위의 점에서 같은 쪽에 있지 않은 두 직선이 인접한 각들의 합을 두 직각과 같게 만들면 그 두 직선은 하나의 직선 위에 놓인다. 이것이 증명해야 할 것이었다.",
+              "en": "At B on straight line AB let two straight lines BC and BD, not on the same side, make adjacent angles ABC and ABD together equal to two right angles. I say that BD is in a straight line with CB.\n\nIf BD is not in a straight line with BC, let BE be in a straight line with CB.\n\nSince AB stands on CBE, angles ABC and ABE together equal two right angles. Angles ABC and ABD together also equal two right angles. Thus CBA and ABE together equal CBA and ABD together. Subtract the common angle CBA: the remaining ABE equals the remaining ABD, the lesser equal to the greater, which is impossible. So BE is not in a straight line with CB. Likewise it can be shown that no other line except BD is so. Therefore CB and BD are in one straight line.\n\nThus if at a point on a straight line two straight lines not on the same side make adjacent angles together equal to two right angles, they are in one straight line. This is what had to be proved."
+            }
+          }
+        },
+        {
+          "id": "i-prop-15",
+          "kind": "prop",
+          "number": 15,
+          "reference": "I.prop.15",
+          "book": 1,
+          "title": {
+            "ko": "맞꼭지각의 같음",
+            "en": "Equality of vertically opposite angles"
+          },
+          "original": "ἐὰν δύο εὐθεῖαι τέμνωσιν ἀλλήλας, τὰς κατὰ κορυφὴν γωνίας ἴσας ἀλλήλαις ποιοῦσιν.",
+          "translation": {
+            "ko": "두 직선이 서로 교차하면 서로 마주 보는 꼭짓점의 각들을 같게 만든다.",
+            "en": "If two straight lines intersect, they make the vertically opposite angles equal to one another."
+          },
+          "note": {
+            "ko": "명제 13을 두 번 적용하고 공통개념 3으로 공통각을 빼는 증명이다. 원문 끝의 대괄호 부분은 이 디지털 판본의 삭제 표시된 따름정리이며 일반 증명과 구분한다. 네 각의 합 360도라는 현대 표기는 이 따름정리 내용의 설명용이다.",
+            "en": "The argument applies Proposition 13 twice and subtracts the common angle by Common Notion 3. Bracketed material at the end is the deleted corollary in this digital edition, distinct from the proof. The modern 360-degree notation illustrates that corollary."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.15/",
+          "proof": {
+            "original": "δύο γὰρ εὐθεῖαι αἱ ΑΒ, ΓΔ τεμνέτωσαν ἀλλήλας κατὰ τὸ Ε σημεῖον· λέγω, ὅτι ἴση ἐστὶν ἡ μὲν ὑπὸ ΑΕΓ γωνία τῇ ὑπὸ ΔΕΒ, ἡ δὲ ὑπὸ ΓΕΒ τῇ ὑπὸ ΑΕΔ.\n\nἐπεὶ γὰρ εὐθεῖα ἡ ΑΕ ἐπʼ εὐθεῖαν τὴν ΓΔ ἐφέστηκε γωνίας ποιοῦσα τὰς ὑπὸ ΓΕΑ, ΑΕΔ, αἱ ἄρα ὑπὸ ΓΕΑ, ΑΕΔ γωνίαι δυσὶν ὀρθαῖς ἴσαι εἰσίν. πάλιν, ἐπεὶ εὐθεῖα ἡ ΔΕ ἐπʼ εὐθεῖαν τὴν ΑΒ ἐφέστηκε γωνίας ποιοῦσα τὰς ὑπὸ ΑΕΔ, ΔΕΒ, αἱ ἄρα ὑπὸ ΑΕΔ, ΔΕΒ γωνίαι δυσὶν ὀρθαῖς ἴσαι εἰσίν. ἐδείχθησαν δὲ καὶ αἱ ὑπὸ ΓΕΑ, ΑΕΔ δυσὶν ὀρθαῖς ἴσαι· αἱ ἄρα ὑπὸ ΓΕΑ, ΑΕΔ ταῖς ὑπὸ ΑΕΔ, ΔΕΒ ἴσαι εἰσίν. κοινὴ ἀφῃρήσθω ἡ ὑπὸ ΑΕΔ· λοιπὴ ἄρα ἡ ὑπὸ ΓΕΑ λοιπῇ τῇ ὑπὸ ΒΕΔ ἴση ἐστίν· ὁμοίως δὴ δειχθήσεται, ὅτι καὶ αἱ ὑπὸ ΓΕΒ, ΔΕΑ ἴσαι εἰσίν.\n\nἐὰν ἄρα δύο εὐθεῖαι τέμνωσιν ἀλλήλας, τὰς κατὰ κορυφὴν γωνίας ἴσας ἀλλήλαις ποιοῦσιν· ὅπερ ἔδει δεῖξαι.\n\n[Πόρισμα]\n\n[ἐκ δὴ τούτου φανερὸν ὅτι, ἐὰν δύο εὐθεῖαι τέμνωσιν ἀλλήλας, τὰς πρὸς τῇ τομῇ γωνίας τέτρασιν ὀρθαῖς ἴσας ποιήσουσιν.]",
+            "translation": {
+              "ko": "두 직선 AB, CD가 점 E에서 서로 교차하게 하자. 나는 각 AEC가 DEB와 같고, 각 CEB가 AED와 같다고 말한다.\n\n직선 AE가 직선 CD 위에 서서 각 CEA와 AED를 만들므로 그 두 각의 합은 두 직각과 같다. 다시 직선 DE가 직선 AB 위에 서서 각 AED와 DEB를 만들므로 두 각의 합도 두 직각과 같다. 앞서 각 CEA와 AED의 합도 두 직각과 같음이 증명되었다. 따라서 각 CEA와 AED의 합은 각 AED와 DEB의 합과 같다. 공통인 각 AED를 빼면 남은 각 CEA는 남은 각 BED와 같다. 마찬가지로 각 CEB와 DEA도 같음을 증명할 수 있다.\n\n그러므로 두 직선이 서로 교차하면 서로 마주 보는 꼭짓점의 각들을 같게 만든다. 이것이 증명해야 할 것이었다.\n\n[따름정리]\n\n[여기서 두 직선이 서로 교차하면 교점의 각들의 합이 네 직각과 같게 됨이 분명하다.]",
+              "en": "Let two straight lines AB and CD intersect at E. I say that angle AEC equals DEB, and CEB equals AED.\n\nSince AE stands on CD making angles CEA and AED, those angles together equal two right angles. Again, DE stands on AB making angles AED and DEB; these too together equal two right angles. CEA and AED have also been shown equal to two right angles. Thus CEA and AED together equal AED and DEB together. Subtract the common angle AED: the remaining CEA equals the remaining BED. Likewise CEB and DEA may be shown equal.\n\nThus if two straight lines intersect, the vertically opposite angles are equal to one another. This is what had to be proved.\n\n[Corollary]\n\n[From this it is evident that if two straight lines intersect, they make the angles at the intersection together equal to four right angles.]"
             }
           }
         }
