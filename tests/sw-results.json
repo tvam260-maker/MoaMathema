@@ -1,5 +1,5 @@
 {
-  "build": "0.124-20270101.1",
+  "build": "0.125-20270101.1",
   "environment": "Node.js v24.24.0",
   "scope": "Service worker and Cache API test doubles with real SHA-256",
   "results": [

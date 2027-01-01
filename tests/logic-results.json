@@ -1,5 +1,5 @@
 {
-  "build": "0.124-20270101.1",
+  "build": "0.125-20270101.1",
   "environment": "Node.js v24.24.0",
   "scope": "static and simulated DOM; not a real browser",
   "results": [
@@ -131,7 +131,7 @@
     {
       "id": "CL-01",
       "result": "PASS",
-      "observed": "서가 및 제1권 발췌 52개·고전 초고 표시"
+      "observed": "서가 및 제1권 발췌 57개·고전 초고 표시"
     },
     {
       "id": "CL-02",
@@ -196,7 +196,7 @@
     {
       "id": "GEO-04",
       "result": "PASS",
-      "observed": "모든 4209개 단계·입력 조합의 유한 좌표·도형 범위·관련 출전·양언어"
+      "observed": "모든 5673개 단계·입력 조합의 유한 좌표·도형 범위·관련 출전·양언어"
     },
     {
       "id": "GEO-05",
@@ -211,7 +211,7 @@
     {
       "id": "CON-UI-01",
       "result": "PASS",
-      "observed": "명제 패널 15개, 각 버튼 및 캔버스에 의미 있는 안내"
+      "observed": "명제 패널 20개, 각 버튼 및 캔버스에 의미 있는 안내"
     },
     {
       "id": "CON-UI-02",
@@ -302,6 +302,36 @@
       "id": "CON-UI-06",
       "result": "PASS",
       "observed": "I.11–15 끝 단계·키보드 값 단위·리셋 및 독립 조절"
+    },
+    {
+      "id": "GEO-19",
+      "result": "PASS",
+      "observed": "I.16 두 외각 비교: 중점·연장·합동·부분각 및 맞꼭지각"
+    },
+    {
+      "id": "GEO-20",
+      "result": "PASS",
+      "observed": "I.17 모든 쌍의 각 합 및 동일각 덧셈"
+    },
+    {
+      "id": "GEO-21",
+      "result": "PASS",
+      "observed": "I.18 긴 변에서 큰 각: 잘라낸 AD, 이등변·외각 부등식"
+    },
+    {
+      "id": "GEO-22",
+      "result": "PASS",
+      "observed": "I.19 역정리: 실제 조건·같음·반대 대소관계의 세 사례"
+    },
+    {
+      "id": "GEO-23",
+      "result": "PASS",
+      "observed": "I.20 삼각부등식: 연장과 이등변·각 순서 및 세 엄격 부등식"
+    },
+    {
+      "id": "CON-UI-07",
+      "result": "PASS",
+      "observed": "I.16–20 끝 단계·길이 조절·수치 표시·단계 초기화"
     },
     {
       "id": "SW-UI-01",

@@ -1,6 +1,6 @@
 'use strict';
 // Generated sw.js contains the exact SHA-256 of every immutable shell asset.
-const BUILD='0.124-20270101.1';
+const BUILD='0.125-20270101.1';
 const CACHE='moamathema-shell:'+self.registration.scope+':'+BUILD;
 const ASSETS=/*__ASSET_HASHES__*/{};
 const urls=new Map(Object.entries(ASSETS).map(([p,hash])=>[new URL(p,self.registration.scope).href,hash]));

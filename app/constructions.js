@@ -1,5 +1,5 @@
 'use strict';
-// Original schematic reconstructions of Euclid I.1–15 (not historical facsimiles).
+// Original schematic reconstructions of Euclid I.1–20 (not historical facsimiles).
 // Geometry uses ordinary Euclidean coordinates; numerical checks illustrate, not prove.
 (function(root,factory){
   const api=factory();
@@ -107,6 +107,40 @@
       step('직선 AB 위의 인접각','Adjacent angles on AB','DE가 직선 AB 위에 서므로 각 AED와 DEB의 합도 두 직각이다.','DE stands on AB, so angles AED and DEB together also equal two right angles.',['I.prop.13']),
       step('공통각 AED를 빼기','Subtract common angle AED','두 합에서 공통각 AED를 빼면 CEA=DEB이다. 다른 두 맞꼭지각도 마찬가지다.','Subtract common angle AED from both sums to obtain CEA=DEB. The other vertical pair follows similarly.',['I.comm_not.3']),
       step('두 쌍의 맞꼭지각','Two pairs of vertical angles','각 AEC=DEB이고 CEB=AED이다. 네 각의 수치 합은 360도이며 원전의 삭제 표시된 따름정리와 구별해 읽는다.','AEC=DEB and CEB=AED. The numerical total is 360 degrees; read this separately from the edition’s deleted corollary.',['I.prop.15'])
+    ],
+    'i-prop-16':[
+      step('삼각형과 외각 ACD','Triangle and exterior angle ACD','삼각형 ABC의 BC를 D까지 연장한다. 꼭짓점 A의 높이를 바꿀 수 있다. 목표는 외각 ACD가 각 A와 B 각각보다 큼을 보이는 것이다.','Extend BC to D in triangle ABC. Adjust the height of A. The aim is to show that exterior ACD is greater than each of angles A and B.',['I.post.2','I.prop.16']),
+      step('AC의 중점 E','Midpoint E of AC','명제 10으로 AC를 E에서 이등분하고 BE를 잇는다.','Bisect AC at E by Proposition 10 and join BE.',['I.prop.10','I.post.1']),
+      step('BE를 F까지 연장하고 FC 연결','Extend BE to F and join FC','EF=BE가 되게 BE를 연장하고 FC를 잇고 AC를 G까지 연장한다.','Extend BE to F so EF=BE, join FC, and extend AC to G.',['I.post.2','I.prop.3','I.post.1']),
+      step('합동에서 외각의 부분 비교','Congruence and part of exterior angle','AE=EC, BE=EF, 맞꼭지각 AEB=FEC로 두 삼각형은 합동이다. ∠BAE=∠ECF이고 ∠ECF는 외각 ACD의 진부분이므로 ∠ACD>∠BAC이다.','AE=EC, BE=EF and vertical angles AEB=FEC give congruence. BAE=ECF, a proper part of exterior ACD, so ACD exceeds BAC.',['I.prop.15','I.prop.4','I.comm_not.8']),
+      step('BC의 중점으로 두 번째 비교','Second comparison with midpoint of BC','원전의 두 번째 논증을 펼쳐 그린다. BC의 중점 M을 지나 A를 반대쪽 N으로 옮겨 AM=MN으로 둔다. ∠ABC=∠BCN이고 BCG가 BCN보다 크다. M과 N은 현대 보조 기호다.','Expand the original second argument: let M bisect BC, reflect A through M to N so AM=MN. ABC=BCN and BCG exceeds BCN. M and N are modern supplementary labels.',['I.prop.10','I.prop.15','I.prop.4','I.comm_not.8']),
+      step('외각은 마주 보는 두 내각 각각보다 크다','Exterior exceeds each remote interior angle','맞꼭지각 BCG=ACD이므로 외각 ACD는 각 BAC와 ABC 각각보다 크다. 이 단계에서는 외각과 두 내각의 합이 같다는 후속 명제를 전제하지 않는다.','Since vertical angles BCG=ACD, exterior ACD exceeds each of BAC and ABC. The later exterior-angle sum theorem is not assumed.',['I.prop.15','I.prop.16'])
+    ],
+    'i-prop-17':[
+      step('삼각형의 임의의 두 각','Any two triangle angles','삼각형 ABC에서 어느 두 각을 택하더라도 그 합이 두 직각보다 작음을 보인다.','Show that any two angles of triangle ABC have a sum less than two right angles.',['I.prop.17']),
+      step('BC를 D까지 연장','Extend BC to D','BC를 D까지 연장한다. 명제 16에 의해 외각 ACD는 내각 ABC보다 크다.','Extend BC to D. Proposition 16 gives exterior ACD greater than interior ABC.',['I.post.2','I.prop.16']),
+      step('양쪽에 공통각 ACB를 더하기','Add common angle ACB to both sides','ACD>ABC에 같은 각 ACB를 더한다. 외각 ACD와 ACB는 두 직각과 같으므로 ABC와 ACB의 합은 180도보다 작다.','Add the same angle ACB to ACD>ABC. Since ACD and ACB sum to two right angles, ABC and ACB total less than 180 degrees.',['I.comm_not.2','I.prop.13']),
+      step('세 가지 각 쌍의 합','Sums of all three angle pairs','다른 쌍도 삼각형의 다른 변을 연장해 같은 방법으로 증명한다. 수치로 각 쌍의 합이 두 직각보다 작음을 비교한다.','For the other pairs extend the corresponding side and reason similarly. Numerically compare each pair with two right angles.',['I.prop.17'])
+    ],
+    'i-prop-18':[
+      step('변 AC가 AB보다 긴 삼각형','Triangle with AC greater than AB','AC>AB인 예를 표시한다. 높이를 바꾸어도 이 조건은 유지된다.','Show an example with AC>AB. This condition is preserved when the height is adjusted.',['I.prop.18']),
+      step('AC 위에 AD=AB인 점 D','Point D on AC with AD=AB','긴 변 AC에서 AB와 같은 AD를 잘라 내고 BD를 잇는다.','Cut off AD equal to AB on the longer side AC and join BD.',['I.prop.3','I.post.1']),
+      step('이등변삼각형 ABD','Isosceles triangle ABD','AB=AD이므로 명제 5에 의해 ∠ABD=∠ADB이다.','Since AB=AD, Proposition 5 gives ABD=ADB.',['I.prop.5']),
+      step('외각 ADB와 각 DCB 비교','Compare exterior ADB with DCB','삼각형 BCD의 외각 ADB는 명제 16에 의해 DCB보다 크다. 따라서 ABD도 ACB보다 크다.','By Proposition 16 the exterior ADB of triangle BCD exceeds DCB. Thus ABD also exceeds ACB.',['I.prop.16','I.prop.5']),
+      step('긴 변과 큰 각','Greater side and greater angle','∠ABC는 ∠ABD보다 크므로 ∠ABC>∠ACB이다. AC>AB인 조건과 마주 보는 각의 순서를 확인한다.','Since ABC exceeds ABD, ABC exceeds ACB. Compare the given AC>AB and the corresponding opposite angles.',['I.comm_not.8','I.prop.18'])
+    ],
+    'i-prop-19':[
+      step('각 ABC가 ACB보다 큰 조건','Given ABC greater than ACB','각 ABC>ACB인 실제 삼각형을 표시한다. 목표는 AC>AB를 보이는 것이다.','Show an actual triangle with ABC>ACB. The goal is AC>AB.',['I.prop.19']),
+      step('AC=AB라고 가정하는 경우','Suppose AC=AB','이등변인 가상 예에서는 명제 5에 의해 ∠ABC=∠ACB이다. 따라서 이 가상 그림은 처음의 각 조건을 충족하지 않는다.','In the hypothetical isosceles case Proposition 5 gives ABC=ACB. This sketch does not satisfy the initial strict angle condition.',['I.prop.5','I.prop.19']),
+      step('AC가 AB보다 짧다고 가정하는 경우','Suppose AC<AB','이 가상 예에서는 명제 18에 의해 ∠ABC<∠ACB이다. 처음의 각 조건과 반대이므로 이 경우도 배제한다.','In this hypothetical example Proposition 18 gives ABC<ACB, the reverse of the premise. Exclude this case as well.',['I.prop.18','I.prop.19']),
+      step('큰 각과 마주 보는 변이 더 길다','Greater angle subtends the greater side','같음과 작음이 모두 불가능하므로 AC>AB이다. 다시 원래 각 조건을 만족하는 예로 돌아와 측정값을 확인한다.','Equality and lesser length are excluded, so AC>AB. Return to the example satisfying the given angle condition and compare measurements.',['I.prop.19'])
+    ],
+    'i-prop-20':[
+      step('삼각형 ABC','Given triangle ABC','비퇴화 삼각형 ABC에서 어느 두 변의 길이 합도 나머지 변보다 큼을 보인다. 높이를 바꿔 비교할 수 있다.','For non-degenerate triangle ABC show that any two sides together exceed the third. Adjust its height.',['I.prop.20']),
+      step('BA의 연장선에서 AD=AC','Extend BA so AD=AC','BA를 A 너머 D까지 연장하고 AD=AC로 둔다. DC를 잇는다.','Extend BA beyond A to D with AD=AC, then join DC.',['I.post.2','I.prop.3','I.post.1']),
+      step('이등변삼각형 ADC','Isosceles triangle ADC','명제 5로 ∠ADC=∠ACD이다. ∠BCD는 ∠ACD를 진부분으로 포함하므로 ∠BCD가 ∠BDC보다 크다.','Proposition 5 gives ADC=ACD. BCD properly contains ACD, so BCD exceeds BDC.',['I.prop.5','I.comm_not.8']),
+      step('큰 각에 마주 보는 변','Side opposite the greater angle','삼각형 DCB에서 ∠BCD>∠BDC이므로 명제 19로 DB>BC이다. DB=BA+AD=BA+AC이다.','In triangle DCB, BCD>BDC, so Proposition 19 gives DB>BC. Since DB=BA+AD=BA+AC, the first inequality follows.',['I.prop.19','I.comm_not.1']),
+      step('세 가지 삼각부등식','All three triangle inequalities','변의 역할을 바꾸면 다른 두 부등식도 성립한다. 세 변 길이와 각 두 변의 합을 수치로 비교한다. 퇴화한 일직선은 이 명제의 삼각형에 포함하지 않는다.','Permuting side roles gives the other two inequalities. Compare the lengths and each pairwise sum numerically. Degenerate collinear triples are excluded.',['I.prop.20'])
     ]
   };
   const point=(x,y)=>({x,y});
@@ -260,6 +294,40 @@
       if(i===1){A(c,e,a,'built',25);A(a,e,d,'result',25);}
       if(i===2){A(a,e,d,'result',25);A(d,e,b,'built',25);}
       if(i===3||i===4){A(c,e,a,'result',25);A(d,e,b,'result',25);if(i===4){A(c,e,b,'built',35);A(a,e,d,'built',35);measure=[['∠AEC',angle(a,e,c),'°'],['∠DEB',angle(d,e,b),'°'],['∠CEB',angle(c,e,b),'°'],['∠AED',angle(a,e,d),'°'],['Σ',angle(a,e,c)+angle(d,e,b)+angle(c,e,b)+angle(a,e,d),'°']];measurement='angle';}}
+
+    }else if(id==='i-prop-16'){
+      const a=P('A',point(-.32,length),-8,-12),b=P('B',point(-.95,0),-16,15),c=P('C',point(.9,0),-5,17),d=P('D',point(1.85,0),7,15);
+      const e=mul(add(a,c),.5),f=sub(mul(e,2),b),g=add(c,mul(unit(a,c),.55)),m=mul(add(b,c),.5),n=sub(mul(m,2),a);
+      bounds=[-1.23,-1.55,2.13,1.68];tri(a,b,c,'given');S(c,d,'extension');
+      if(i===1||i===2||i===3){P('E',e,-17,-11);S(b,e,'built');}
+      if(i===2||i===3){P('F',f,9,-10);P('G',g,7,13);S(e,f,'built');S(f,c,'built');S(c,g,'extension');}
+      if(i===0){A(a,c,d,'result',29);}
+      if(i===3){S(a,b,'result');S(c,f,'result');A(b,a,e,'result',22);A(e,c,f,'result',22);A(e,c,d,'built',35);}
+      if(i===4){P('M',m,-7,15);P('N',n,8,14);P('G',g,7,13);S(a,m,'built');S(m,n,'built');S(n,c,'built');S(c,g,'extension');A(a,b,c,'result',23);A(b,c,n,'result',23);A(b,c,g,'built',36);}
+      if(i===5){A(b,a,c,'built',22);A(a,b,c,'built',22);A(a,c,d,'result',33);measure=[['∠ACD',angle(a,c,d),'°'],['∠BAC',angle(b,a,c),'°'],['∠ABC',angle(a,b,c),'°']];measurement='angle';}
+    }else if(id==='i-prop-17'){
+      const a=P('A',point(-.32,length),-8,-12),b=P('B',point(-.95,0),-16,15),c=P('C',point(.9,0),7,15),d=point(1.8,0);
+      bounds=[-1.22,-.36,2.07,1.57];tri(a,b,c,'given');
+      if(i===1||i===2){P('D',d,7,15);S(c,d,'extension');A(a,c,d,'result',31);A(a,b,c,'built',23);if(i===2)A(a,c,b,'built',23);}
+      if(i===3){A(b,a,c,'result',23);A(a,b,c,'result',23);A(a,c,b,'result',23);const aa=angle(b,a,c),bb=angle(a,b,c),cc=angle(a,c,b);measure=[['∠B+∠C',bb+cc,'°'],['∠A+∠C',aa+cc,'°'],['∠A+∠B',aa+bb,'°']];measurement='angle';}
+    }else if(id==='i-prop-18'){
+      const a=P('A',point(-.32,length),-8,-12),b=P('B',point(-.95,0),-16,14),c=P('C',point(.9,0),7,14),d=add(a,mul(unit(a,c),distance(a,b)));
+      bounds=[-1.23,-.34,1.19,1.6];tri(a,b,c,'given');
+      if(i===0){S(a,c,'result');S(a,b,'built');}
+      if(i>=1&&i<=3){P('D',d,9,-5);S(b,d,'built');if(i===2){S(a,b,'result');S(a,d,'result');A(a,b,d,'result',26);A(a,d,b,'result',26);}if(i===3){A(a,d,b,'result',26);A(d,c,b,'built',23);A(a,b,d,'result',26);}}
+      if(i===4){S(a,c,'result');S(a,b,'built');A(a,b,c,'result',30);A(a,c,b,'built',25);measure=[['AC',distance(a,c)],['AB',distance(a,b)],['∠ABC',angle(a,b,c),'°'],['∠ACB',angle(a,c,b),'°']];measurement='mixed';}
+    }else if(id==='i-prop-19'){
+      const a=P('A',point(i===1?-.025:i===2?.36:-.32,length),-8,-12),b=P('B',point(-.95,0),-16,14),c=P('C',point(.9,0),7,14);
+      bounds=[-1.24,-.35,1.22,1.6];tri(a,b,c,'given');
+      A(a,b,c,i===2?'built':'result',26);A(a,c,b,i===2?'result':'built',26);
+      if(i===1){S(a,b,'built');S(a,c,'built');}
+      if(i===2){S(a,b,'result');S(a,c,'extension');}
+      if(i===3){S(a,c,'result');S(a,b,'built');measure=[['∠ABC',angle(a,b,c),'°'],['∠ACB',angle(a,c,b),'°'],['AC',distance(a,c)],['AB',distance(a,b)]];measurement='mixed';}
+    }else if(id==='i-prop-20'){
+      const a=P('A',point(-.25,length),-17,3),b=P('B',point(-1,0),-16,14),c=P('C',point(1,0),7,14),d=add(a,mul(unit(b,a),distance(a,c)));
+      bounds=[-1.3,-.36,1.4,3.1];tri(a,b,c,'given');
+      if(i>=1&&i<=3){P('D',d,8,-10);S(a,d,'built');S(d,c,'built');if(i===2){S(a,d,'result');S(a,c,'result');A(a,d,c,'result',22);A(a,c,d,'result',22);A(b,c,d,'built',34);}if(i===3){A(b,c,d,'result',32);A(b,d,c,'built',25);S(b,a,'result');S(a,d,'result');S(b,c,'built');}}
+      if(i===4){const ab=distance(a,b),ac=distance(a,c),bc=distance(b,c);S(a,b,'result');S(a,c,'result');S(b,c,'result');measure=[['AB+AC',ab+ac],['BC',bc],['AB+BC',ab+bc],['AC',ac],['BC+AC',bc+ac],['AB',ab]];}
 
     }
     return {id,index:i,length,steps:steps.length,points,lines,circles,labels,bounds,measure,measurement,arcs,fills,description:steps[i]};

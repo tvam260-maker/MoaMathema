@@ -1,6 +1,6 @@
 'use strict';
 (() => {
-  const BUILD='0.124-20270101.1', KEY='moamathema.preferences.v1';
+  const BUILD='0.125-20270101.1', KEY='moamathema.preferences.v1';
   const GUIDE_KEY='moamathema.guide.progress.v1';
   const CLASSIC_KEY='moamathema.classics.progress.v1';
   const classicModes=['original','ko','en','both'];

@@ -1,15 +1,15 @@
 'use strict';
 // Generated sw.js contains the exact SHA-256 of every immutable shell asset.
-const BUILD='0.124-20270101.1';
+const BUILD='0.125-20270101.1';
 const CACHE='moamathema-shell:'+self.registration.scope+':'+BUILD;
 const ASSETS={
-  "./index.html": "9e9582a6378fae3a9c9c54fd340956fa6f2936ea2be670f383f649642885c3ec",
+  "./index.html": "da4b84f02c7015bd2eeb6c9132f9b342d1ae3781d47af8b9fcb5d2811d1f261f",
   "./styles.css": "cbf1b30899fa896331edd45249ec6b586a9d8160e4eff4c99f80a81f5359149c",
-  "./locales.js": "77edd88b6b62786a4e98a496367824b6fdbe1d03d1d0fb9920d443b995f9f401",
+  "./locales.js": "6b8c06c278799e56b3294f6c7b41e0b545205d410e841aed9e02a8e19b564aa0",
   "./guide-data.js": "0e7e73bada04289ce822c8901c9d2018a8093c1e71cc6243f2c7c9a42fc486d7",
-  "./classics-data.js": "2c862f5e2b3b950dde8d479666b6f0802af2c9040d822fca388998786df82e10",
-  "./constructions.js": "7531d2a7e11e2c22a4e0945ffad8d856a2b91b8dd48f3678126a3f3546aaf411",
-  "./app.js": "447fad33a4e1db313e2d24e44acfe6146e06ecc94f4995bc27735f95419536cc",
+  "./classics-data.js": "968177c5552e3fe4fae6b7adabfc1567f85eec742c919b767c9bef7d4ae1eff7",
+  "./constructions.js": "3c2be94a6022ccc8b9f8f32120ebfba334a6755da59e47efea90ba86574cfc1a",
+  "./app.js": "9fc8448e947cd6141d9f64b9f28a49eff8a9b6e240c730ebb61160d1d5ed92c5",
   "./manifest.webmanifest": "46d1cdfeaba45680e254c890765fba9cc02189a4120b877c133a619e96b74e2f",
   "./assets/icon-192.png": "dc81f0a2bc3a6df52014f032dfc12053f2f19275e8f1e7238751ba34fa2c878f",
   "./assets/icon-512.png": "1822c92f11f606abdf12207a27ce778a197d9229e4265d90bcb77bee46ce4e98",

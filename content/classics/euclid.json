@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "0.1.3",
+  "contentVersion": "0.1.4",
   "works": [
     {
       "id": "euclid-elements",
@@ -13,8 +13,8 @@
         "en": "Euclid"
       },
       "scope": {
-        "ko": "제1권 정의 1–23, 공준 1–5, 공통개념 1–9(판본 번호), 명제 1–15 발췌 (전문 아님)",
-        "en": "Book I: Definitions 1–23, Postulates 1–5, Common Notions 1–9 (edition numbering), Propositions 1–15; not the full book"
+        "ko": "제1권 정의 1–23, 공준 1–5, 공통개념 1–9(판본 번호), 명제 1–20 발췌 (전문 아님)",
+        "en": "Book I: Definitions 1–23, Postulates 1–5, Common Notions 1–9 (edition numbering), Propositions 1–20; not the full book"
       },
       "language": "grc",
       "edition": "Euclid. Euclidis Opera omnia, Vol. 1, ed. J. L. Heiberg. Leipzig: Teubner, 1883.",
@@ -1222,6 +1222,146 @@
             "translation": {
               "ko": "두 직선 AB, CD가 점 E에서 서로 교차하게 하자. 나는 각 AEC가 DEB와 같고, 각 CEB가 AED와 같다고 말한다.\n\n직선 AE가 직선 CD 위에 서서 각 CEA와 AED를 만들므로 그 두 각의 합은 두 직각과 같다. 다시 직선 DE가 직선 AB 위에 서서 각 AED와 DEB를 만들므로 두 각의 합도 두 직각과 같다. 앞서 각 CEA와 AED의 합도 두 직각과 같음이 증명되었다. 따라서 각 CEA와 AED의 합은 각 AED와 DEB의 합과 같다. 공통인 각 AED를 빼면 남은 각 CEA는 남은 각 BED와 같다. 마찬가지로 각 CEB와 DEA도 같음을 증명할 수 있다.\n\n그러므로 두 직선이 서로 교차하면 서로 마주 보는 꼭짓점의 각들을 같게 만든다. 이것이 증명해야 할 것이었다.\n\n[따름정리]\n\n[여기서 두 직선이 서로 교차하면 교점의 각들의 합이 네 직각과 같게 됨이 분명하다.]",
               "en": "Let two straight lines AB and CD intersect at E. I say that angle AEC equals DEB, and CEB equals AED.\n\nSince AE stands on CD making angles CEA and AED, those angles together equal two right angles. Again, DE stands on AB making angles AED and DEB; these too together equal two right angles. CEA and AED have also been shown equal to two right angles. Thus CEA and AED together equal AED and DEB together. Subtract the common angle AED: the remaining CEA equals the remaining BED. Likewise CEB and DEA may be shown equal.\n\nThus if two straight lines intersect, the vertically opposite angles are equal to one another. This is what had to be proved.\n\n[Corollary]\n\n[From this it is evident that if two straight lines intersect, they make the angles at the intersection together equal to four right angles.]"
+            }
+          }
+        },
+        {
+          "id": "i-prop-16",
+          "kind": "prop",
+          "number": 16,
+          "reference": "I.prop.16",
+          "book": 1,
+          "title": {
+            "ko": "삼각형의 외각은 마주 보는 각보다 크다",
+            "en": "Exterior angle exceeds either remote interior angle"
+          },
+          "original": "παντὸς τριγώνου μιᾶς τῶν πλευρῶν προσεκβληθείσης ἡ ἐκτὸς γωνία ἑκατέρας τῶν ἐντὸς καὶ ἀπεναντίον γωνιῶν μείζων ἐστίν.",
+          "translation": {
+            "ko": "모든 삼각형에서 한 변을 연장하면 외각은 그와 마주 보는 두 내각 각각보다 크다.",
+            "en": "In every triangle, when one side is extended, the exterior angle is greater than either of the interior and opposite angles."
+          },
+          "note": {
+            "ko": "이 명제는 외각이 두 마주 보는 내각의 합과 같다는 명제 32보다 앞선다. 명제 10·3·15·4와 전체가 부분보다 크다는 공통개념 8을 이용한다. 원문의 두 번째 비교는 BC의 이등분으로 동일하게 증명한다고만 적혀 있으므로 현대적 보조 그림의 M, N은 새 기호로 표시한다.",
+            "en": "This precedes Proposition 32, which asserts equality of the exterior angle with the sum of its remote interior angles. It uses Propositions 10, 3, 15 and 4, and Common Notion 8. The text merely states that the second comparison follows similarly by bisecting BC; M and N are new labels in the supplementary diagram."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.16/",
+          "proof": {
+            "original": "ἔστω τρίγωνον τὸ ΑΒΓ, καὶ προσεκβεβλήσθω αὐτοῦ μία πλευρὰ ἡ ΒΓ ἐπὶ τὸ Δ· λέγω, ὅτι ἡ ἐκτὸς γωνία ἡ ὑπὸ ΑΓΔ μείζων ἐστὶν ἑκατέρας τῶν ἐντὸς καὶ ἀπεναντίον τῶν ὑπὸ ΓΒΑ, ΒΑΓ γωνιῶν.\n\nτετμήσθω ἡ ΑΓ δίχα κατὰ τὸ Ε, καὶ ἐπιζευχθεῖσα ἡ ΒΕ ἐκβεβλήσθω ἐπʼ εὐθείας ἐπὶ τὸ Ζ, καὶ κείσθω τῇ ΒΕ ἴση ἡ ΕΖ, καὶ ἐπεζεύχθω ἡ ΖΓ, καὶ διήχθω ἡ ΑΓ ἐπὶ τὸ Η.\n\nἐπεὶ οὖν ἴση ἐστὶν ἡ μὲν ΑΕ τῇ ΕΓ, ἡ δὲ ΒΕ τῇ ΕΖ, δύο δὴ αἱ ΑΕ, ΕΒ δυσὶ ταῖς ΓΕ, ΕΖ ἴσαι εἰσὶν ἑκατέρα ἑκατέρᾳ· καὶ γωνία ἡ ὑπὸ ΑΕΒ γωνίᾳ τῇ ὑπὸ ΖΕΓ ἴση ἐστίν· κατὰ κορυφὴν γάρ· βάσις ἄρα ἡ ΑΒ βάσει τῇ ΖΓ ἴση ἐστίν, καὶ τὸ ΑΒΕ τρίγωνον τῷ ΖΕΓ τριγώνῳ ἐστὶν ἴσον, καὶ αἱ λοιπαὶ γωνίαι ταῖς λοιπαῖς γωνίαις ἴσαι εἰσὶν ἑκατέρα ἑκατέρᾳ, ὑφʼ ἃς αἱ ἴσαι πλευραὶ ὑποτείνουσιν· ἴση ἄρα ἐστὶν ἡ ὑπὸ ΒΑΕ τῇ ὑπὸ ΕΓΖ. μείζων δέ ἐστιν ἡ ὑπὸ ΕΓΔ τῆς ὑπὸ ΕΓΖ· μείζων ἄρα ἡ ὑπὸ ΑΓΔ τῆς ὑπὸ ΒΑΕ. ὁμοίως δὴ τῆς ΒΓ τετμημένης δίχα δειχθήσεται καὶ ἡ ὑπὸ ΒΓΗ, τουτέστιν ἡ ὑπὸ ΑΓΔ, μείζων καὶ τῆς ὑπὸ ΑΒΓ.\n\nπαντὸς ἄρα τριγώνου μιᾶς τῶν πλευρῶν προσεκβληθείσης ἡ ἐκτὸς γωνία ἑκατέρας τῶν ἐντὸς καὶ ἀπεναντίον γωνιῶν μείζων ἐστίν· ὅπερ ἔδει δεῖξαι.",
+            "translation": {
+              "ko": "삼각형 ABC를 놓고 그 한 변 BC를 D까지 연장하자. 나는 외각 ACD가 마주 보는 내각 CBA와 BAC 각각보다 크다고 말한다.\n\nAC를 점 E에서 이등분하고 BE를 이어 직선으로 F까지 연장하여 EF를 BE와 같게 놓자. FC를 잇고 AC를 G까지 연장하자.\n\nAE가 EC와 같고 BE가 EF와 같으므로 AE, EB는 각각 CE, EF와 같다. 각 AEB는 각 FEC와 같으니 맞꼭지각이기 때문이다. 따라서 밑변 AB는 밑변 FC와 같고 삼각형 ABE는 삼각형 FEC와 같으며, 나머지 각들도 같은 변과 마주 보는 것끼리 각각 같다. 그러므로 각 BAE는 각 ECF와 같다. 그런데 각 ECD는 각 ECF보다 크므로 각 ACD는 각 BAE보다 크다. 마찬가지로 BC를 이등분하면 각 BCG, 곧 각 ACD가 각 ABC보다도 큼을 보일 수 있다.\n\n그러므로 모든 삼각형에서 한 변을 연장하면 외각은 마주 보는 두 내각 각각보다 크다. 이것이 증명해야 할 것이었다.",
+              "en": "Let ABC be a triangle, and extend its side BC to D. I say that exterior angle ACD is greater than either of the remote interior angles CBA and BAC.\n\nBisect AC at E, join BE and extend it in a straight line to F, laying off EF equal to BE. Join FC and produce AC to G.\n\nSince AE equals EC and BE equals EF, AE and EB respectively equal CE and EF. Angle AEB equals FEC, being vertically opposite. Thus base AB equals base FC, triangle ABE equals triangle FEC, and the remaining angles opposite equal sides are respectively equal. Hence angle BAE equals ECF. But ECD is greater than ECF; therefore ACD is greater than BAE. Similarly, by bisecting BC it will be shown that angle BCG, that is ACD, is also greater than ABC.\n\nThus in every triangle, when one side is extended, the exterior angle is greater than either of the remote interior angles. This is what had to be proved."
+            }
+          }
+        },
+        {
+          "id": "i-prop-17",
+          "kind": "prop",
+          "number": 17,
+          "reference": "I.prop.17",
+          "book": 1,
+          "title": {
+            "ko": "삼각형의 임의의 두 각의 합",
+            "en": "Any two angles of a triangle"
+          },
+          "original": "παντὸς τριγώνου αἱ δύο γωνίαι δύο ὀρθῶν ἐλάσσονές εἰσι πάντῃ μεταλαμβανόμεναι.",
+          "translation": {
+            "ko": "모든 삼각형에서 어느 두 각을 택하든 그 합은 두 직각보다 작다.",
+            "en": "In every triangle, any two angles taken together are less than two right angles."
+          },
+          "note": {
+            "ko": "명제 16의 외각 부등식에 공통인 내각을 더하고 명제 13의 인접각 합을 사용한다. 삼각형의 세 내각 합이 두 직각이라는 명제 32를 전제하지 않는다.",
+            "en": "Add the common interior angle to the exterior-angle inequality of Proposition 16, then use the adjacent-angle sum of Proposition 13. The sum of all three angles in Proposition 32 is not assumed."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.17/",
+          "proof": {
+            "original": "ἔστω τρίγωνον τὸ ΑΒΓ· λέγω, ὅτι τοῦ ΑΒΓ τριγώνου αἱ δύο γωνίαι δύο ὀρθῶν ἐλάττονές εἰσι πάντῃ μεταλαμβανόμεναι.\n\nἘκβεβλήσθω γὰρ ἡ ΒΓ ἐπὶ τὸ Δ.\n\nκαὶ ἐπεὶ τριγώνου τοῦ ΑΒΓ ἐκτός ἐστι γωνία ἡ ὑπὸ ΑΓΔ, μείζων ἐστὶ τῆς ἐντὸς καὶ ἀπεναντίον τῆς ὑπὸ ΑΒΓ. κοινὴ προσκείσθω ἡ ὑπὸ ΑΓΒ· αἱ ἄρα ὑπὸ ΑΓΔ, ΑΓΒ τῶν ὑπὸ ΑΒΓ, ΒΓΑ μείζονές εἰσιν. ἀλλʼ αἱ ὑπὸ ΑΓΔ, ΑΓΒ δύο ὀρθαῖς ἴσαι εἰσίν· αἱ ἄρα ὑπὸ ΑΒΓ, ΒΓΑ δύο ὀρθῶν ἐλάσσονές εἰσιν. ὁμοίως δὴ δείξομεν, ὅτι καὶ αἱ ὑπὸ ΒΑΓ, ΑΓΒ δύο ὀρθῶν ἐλάσσονές εἰσι καὶ ἔτι αἱ ὑπὸ ΓΑΒ, ΑΒΓ.\n\nπαντὸς ἄρα τριγώνου αἱ δύο γωνίαι δύο ὀρθῶν ἐλάσσονές εἰσι πάντῃ μεταλαμβανόμεναι· ὅπερ ἔδει δεῖξαι.",
+            "translation": {
+              "ko": "삼각형 ABC를 놓자. 나는 삼각형 ABC에서 어느 두 각을 택하든 그 합은 두 직각보다 작다고 말한다.\n\nBC를 D까지 연장하자.\n\n각 ACD는 삼각형 ABC의 외각이므로 마주 보는 내각 ABC보다 크다. 공통인 각 ACB를 더하자. 그러면 각 ACD와 ACB의 합은 각 ABC와 BCA의 합보다 크다. 그런데 각 ACD와 ACB의 합은 두 직각과 같다. 그러므로 각 ABC와 BCA의 합은 두 직각보다 작다. 마찬가지로 각 BAC와 ACB의 합도 두 직각보다 작고, 또한 각 CAB와 ABC의 합도 그러함을 보일 수 있다.\n\n그러므로 모든 삼각형에서 어느 두 각을 택하든 그 합은 두 직각보다 작다. 이것이 증명해야 할 것이었다.",
+              "en": "Let ABC be a triangle. I say that any two angles of triangle ABC taken together are less than two right angles.\n\nExtend BC to D.\n\nSince angle ACD is an exterior angle of triangle ABC, it is greater than the opposite interior angle ABC. Add the common angle ACB. Thus ACD and ACB together exceed ABC and BCA together. But ACD and ACB together equal two right angles. Thus ABC and BCA together are less than two right angles. Similarly it will be shown that BAC and ACB together are less than two right angles, and likewise CAB and ABC.\n\nThus in every triangle any two angles taken together are less than two right angles. This is what had to be proved."
+            }
+          }
+        },
+        {
+          "id": "i-prop-18",
+          "kind": "prop",
+          "number": 18,
+          "reference": "I.prop.18",
+          "book": 1,
+          "title": {
+            "ko": "긴 변과 마주 보는 큰 각",
+            "en": "The greater side subtends the greater angle"
+          },
+          "original": "παντὸς τριγώνου ἡ μείζων πλευρὰ τὴν μείζονα γωνίαν ὑποτείνει.",
+          "translation": {
+            "ko": "모든 삼각형에서 더 긴 변은 더 큰 각과 마주 본다.",
+            "en": "In every triangle the greater side subtends the greater angle."
+          },
+          "note": {
+            "ko": "AC>AB를 전제로 AC에서 AD=AB를 잘라 내고 BD를 이음으로써 이등변삼각형 ABD를 구성한다. 명제 5와 16의 부등식을 결합한다.",
+            "en": "Assume AC>AB, cut off AD=AB on AC and join BD to form isosceles triangle ABD. Combine Proposition 5 with the exterior-angle inequality of Proposition 16."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.18/",
+          "proof": {
+            "original": "ἔστω γὰρ τρίγωνον τὸ ΑΒΓ μείζονα ἔχον τὴν ΑΓ πλευρὰν τῆς ΑΒ· λέγω, ὅτι καὶ γωνία ἡ ὑπὸ ΑΒΓ μείζων ἐστὶ τῆς ὑπὸ ΒΓΑ.\n\nἐπεὶ γὰρ μείζων ἐστὶν ἡ ΑΓ τῆς ΑΒ, κείσθω τῇ ΑΒ ἴση ἡ ΑΔ, καὶ ἐπεζεύχθω ἡ ΒΔ.\n\nκαὶ ἐπεὶ τριγώνου τοῦ ΒΓΔ ἐκτός ἐστι γωνία ἡ ὑπὸ ΑΔΒ, μείζων ἐστὶ τῆς ἐντὸς καὶ ἀπεναντίον τῆς ὑπὸ ΔΓΒ· ἴση δὲ ἡ ὑπὸ ΑΔΒ τῇ ὑπὸ ΑΒΔ, ἐπεὶ καὶ πλευρὰ ἡ ΑΒ τῇ ΑΔ ἐστιν ἴση· μείζων ἄρα καὶ ἡ ὑπὸ ΑΒΔ τῆς ὑπὸ ΑΓΒ· πολλῷ ἄρα ἡ ὑπὸ ΑΒΓ μείζων ἐστὶ τῆς ὑπὸ ΑΓΒ.\n\nπαντὸς ἄρα τριγώνου ἡ μείζων πλευρὰ τὴν μείζονα γωνίαν ὑποτείνει· ὅπερ ἔδει δεῖξαι.",
+            "translation": {
+              "ko": "삼각형 ABC에서 변 AC가 AB보다 길다고 하자. 나는 각 ABC 역시 BCA보다 크다고 말한다.\n\nAC가 AB보다 길므로 AD를 AB와 같게 놓고 BD를 잇자.\n\n각 ADB는 삼각형 BCD의 외각이므로 마주 보는 내각 DCB보다 크다. 그런데 변 AB가 AD와 같으므로 각 ADB는 ABD와 같다. 따라서 각 ABD 또한 ACB보다 크다. 하물며 각 ABC는 ACB보다 크다.\n\n그러므로 모든 삼각형에서 더 긴 변은 더 큰 각과 마주 본다. 이것이 증명해야 할 것이었다.",
+              "en": "Let ABC be a triangle with side AC greater than AB. I say that angle ABC is also greater than BCA.\n\nSince AC is greater than AB, lay off AD equal to AB and join BD.\n\nSince ADB is an exterior angle of triangle BCD, it is greater than the remote interior angle DCB. But angle ADB equals ABD, since side AB equals AD. Thus ABD is also greater than ACB. All the more, ABC is greater than ACB.\n\nThus in every triangle the greater side subtends the greater angle. This is what had to be proved."
+            }
+          }
+        },
+        {
+          "id": "i-prop-19",
+          "kind": "prop",
+          "number": 19,
+          "reference": "I.prop.19",
+          "book": 1,
+          "title": {
+            "ko": "큰 각과 마주 보는 긴 변",
+            "en": "The greater angle subtends the greater side"
+          },
+          "original": "παντὸς τριγώνου ὑπὸ τὴν μείζονα γωνίαν ἡ μείζων πλευρὰ ὑποτείνει.",
+          "translation": {
+            "ko": "모든 삼각형에서 더 큰 각과 마주 보는 변이 더 길다.",
+            "en": "In every triangle the greater side lies opposite the greater angle."
+          },
+          "note": {
+            "ko": "명제 18의 역이다. AC=AB이면 명제 5로 두 각이 같고, AC<AB이면 명제 18로 각의 대소관계가 반대이다. 두 배제 사례는 원래 각 조건을 충족하지 않는 모식도이고, 등호·작다는 경우를 귀류로 배제한다.",
+            "en": "The converse of Proposition 18. If AC=AB, Proposition 5 implies equal angles; if AC<AB, Proposition 18 implies the reverse ordering. The two excluded cases are sketches that do not satisfy the initial angle hypothesis."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.19/",
+          "proof": {
+            "original": "ἔστω τρίγωνον τὸ ΑΒΓ μείζονα ἔχον τὴν ὑπὸ ΑΒΓ γωνίαν τῆς ὑπὸ ΒΓΑ· λέγω, ὅτι καὶ πλευρὰ ἡ ΑΓ πλευρᾶς τῆς ΑΒ μείζων ἐστίν.\n\nεἰ γὰρ μή, ἤτοι ἴση ἐστὶν ἡ ΑΓ τῇ ΑΒ ἢ ἐλάσσων· ἴση μὲν οὖν οὐκ ἔστιν ἡ ΑΓ τῇ ΑΒ· ἴση γὰρ ἂν ἦν καὶ γωνία ἡ ὑπὸ ΑΒΓ τῇ ὑπὸ ΑΓΒ· οὐκ ἔστι δέ· οὐκ ἄρα ἴση ἐστὶν ἡ ΑΓ τῇ ΑΒ. οὐδὲ μὴν ἐλάσσων ἐστὶν ἡ ΑΓ τῆς ΑΒ· ἐλάσσων γὰρ ἂν ἦν καὶ γωνία ἡ ὑπὸ ΑΒΓ τῆς ὑπὸ ΑΓΒ· οὐκ ἔστι δέ· οὐκ ἄρα ἐλάσσων ἐστὶν ἡ ΑΓ τῆς ΑΒ. ἐδείχθη δέ, ὅτι οὐδὲ ἴση ἐστίν. μείζων ἄρα ἐστὶν ἡ ΑΓ τῆς ΑΒ.\n\nπαντὸς ἄρα τριγώνου ὑπὸ τὴν μείζονα γωνίαν ἡ μείζων πλευρὰ ὑποτείνει· ὅπερ ἔδει δεῖξαι.",
+            "translation": {
+              "ko": "삼각형 ABC에서 각 ABC가 BCA보다 크다고 하자. 나는 변 AC도 변 AB보다 길다고 말한다.\n\n그렇지 않다면 AC는 AB와 같거나 그보다 짧을 것이다. 그런데 AC는 AB와 같지 않다. 만일 같다면 각 ABC도 ACB와 같을 것이기 때문이다. 그러나 같지 않다. 따라서 AC는 AB와 같지 않다. 또한 AC는 AB보다 짧지도 않다. 만일 짧다면 각 ABC도 ACB보다 작을 것이기 때문이다. 그러나 작지 않다. 따라서 AC는 AB보다 짧지 않다. 같지도 않음이 증명되었으므로 AC는 AB보다 길다.\n\n그러므로 모든 삼각형에서 더 큰 각과 마주 보는 변이 더 길다. 이것이 증명해야 할 것이었다.",
+              "en": "Let ABC be a triangle with angle ABC greater than BCA. I say that side AC is also greater than side AB.\n\nIf not, AC is either equal to AB or less than it. AC cannot equal AB, for then angle ABC would also equal ACB, but it does not. Thus AC is not equal to AB. Nor is AC less than AB, for then ABC would be less than ACB, but it is not. Thus AC is not less than AB. It has also been shown not equal to AB. Therefore AC is greater than AB.\n\nThus in every triangle the greater side lies opposite the greater angle. This is what had to be proved."
+            }
+          }
+        },
+        {
+          "id": "i-prop-20",
+          "kind": "prop",
+          "number": 20,
+          "reference": "I.prop.20",
+          "book": 1,
+          "title": {
+            "ko": "삼각형의 두 변의 합은 나머지 변보다 길다",
+            "en": "Triangle inequality"
+          },
+          "original": "παντὸς τριγώνου αἱ δύο πλευραὶ τῆς λοιπῆς μείζονές εἰσι πάντῃ μεταλαμβανόμεναι.",
+          "translation": {
+            "ko": "모든 삼각형에서 어느 두 변을 택하든 그 길이의 합은 나머지 변의 길이보다 크다.",
+            "en": "In every triangle any two sides taken together are greater than the remaining side."
+          },
+          "note": {
+            "ko": "원전은 삼각형을 비퇴화한 도형으로 다루므로 부등식은 엄격하다. BA를 A 너머로 연장한 AD=AC, 명제 5 및 19를 이용하여 BD>BC를 보인다. 최종 그림은 세 부등식을 수치로 예시하되 수치 검산은 일반 증명을 대체하지 않는다.",
+            "en": "The inequalities are strict for non-degenerate triangles. The historical argument extends BA beyond A with AD=AC and applies Propositions 5 and 19 to obtain BD>BC. Numerical checks illustrate each inequality and do not replace proof."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.20/",
+          "proof": {
+            "original": "ἔστω γὰρ τρίγωνον τὸ ΑΒΓ· λέγω, ὅτι τοῦ ΑΒΓ τριγώνου αἱ δύο πλευραὶ τῆς λοιπῆς μείζονές εἰσι πάντῃ μεταλαμβανόμεναι, αἱ μὲν ΒΑ, ΑΓ τῆς ΒΓ, αἱ δὲ ΑΒ, ΒΓ τῆς ΑΓ, αἱ δὲ ΒΓ, ΓΑ τῆς ΑΒ.\n\nδιήχθω γὰρ ἡ ΒΑ ἐπὶ τὸ Δ σημεῖον, καὶ κείσθω τῇ ΓΑ ἴση ἡ ΑΔ, καὶ ἐπεζεύχθω ἡ ΔΓ.\n\nἐπεὶ οὖν ἴση ἐστὶν ἡ ΔΑ τῇ ΑΓ, ἴση ἐστὶ καὶ γωνία ἡ ὑπὸ ΑΔΓ τῇ ὑπὸ ΑΓΔ· μείζων ἄρα ἡ ὑπὸ ΒΓΔ τῆς ὑπὸ ΑΔΓ· καὶ ἐπεὶ τρίγωνόν ἐστι τὸ ΔΓΒ μείζονα ἔχον τὴν ὑπὸ ΒΓΔ γωνίαν τῆς ὑπὸ ΒΔΓ, ὑπὸ δὲ τὴν μείζονα γωνίαν ἡ μείζων πλευρὰ ὑποτείνει, ἡ ΔΒ ἄρα τῆς ΒΓ ἐστι μείζων. ἴση δὲ ἡ ΔΑ τῇ ΑΓ· μείζονες ἄρα αἱ ΒΑ, ΑΓ τῆς ΒΓ· ὁμοίως δὴ δείξομεν, ὅτι καὶ αἱ μὲν ΑΒ, ΒΓ τῆς ΓΑ μείζονές εἰσιν, αἱ δὲ ΒΓ, ΓΑ τῆς ΑΒ.\n\nπαντὸς ἄρα τριγώνου αἱ δύο πλευραὶ τῆς λοιπῆς μείζονές εἰσι πάντῃ μεταλαμβανόμεναι· ὅπερ ἔδει δεῖξαι.",
+            "translation": {
+              "ko": "삼각형 ABC를 놓자. 나는 삼각형 ABC에서 어느 두 변을 택하든 그 합은 나머지 변보다 크다고 말한다. 곧 BA와 AC의 합은 BC보다 크고 AB와 BC의 합은 AC보다 크며 BC와 CA의 합은 AB보다 크다.\n\nBA를 점 D까지 연장하여 AD를 CA와 같게 놓고 DC를 잇자.\n\nDA가 AC와 같으므로 각 ADC도 ACD와 같다. 따라서 각 BCD는 ADC보다 크다. 삼각형 DCB에서 각 BCD는 BDC보다 크고 더 큰 각에 더 긴 변이 마주 보므로 DB는 BC보다 길다. 그런데 DA는 AC와 같으므로 BA와 AC의 합은 BC보다 크다. 마찬가지로 AB와 BC의 합은 CA보다 크고 BC와 CA의 합은 AB보다 큼을 보일 수 있다.\n\n그러므로 모든 삼각형에서 어느 두 변을 택하든 그 합은 나머지 변보다 크다. 이것이 증명해야 할 것이었다.",
+              "en": "Let ABC be a triangle. I say that any two sides taken together exceed the remaining side: BA and AC together exceed BC, AB and BC together exceed AC, and BC and CA together exceed AB.\n\nProduce BA to D, lay off AD equal to CA, and join DC.\n\nSince DA equals AC, angle ADC equals ACD. Thus angle BCD is greater than ADC. Triangle DCB has angle BCD greater than BDC, and the greater side lies opposite the greater angle, so DB is greater than BC. Since DA equals AC, BA and AC together exceed BC. Similarly it will be shown that AB and BC together exceed CA, and BC and CA together exceed AB.\n\nThus in every triangle any two sides taken together are greater than the remaining side. This is what had to be proved."
             }
           }
         }

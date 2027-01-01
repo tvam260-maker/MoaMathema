@@ -1,1 +1,1 @@
-{"build":"0.124-20270101.1","engine":"Chromium headless","status":"BLOCKED","reason":"Chromium wrapper exists, underlying /usr/lib/chromium/chromium executable missing. Full browser regression and real smartphone install/offline tests pending.","results":[]}
+{"build":"0.125-20270101.1","engine":"Chromium headless","status":"BLOCKED","reason":"Chromium wrapper exists, underlying /usr/lib/chromium/chromium executable missing. Full browser regression and real smartphone install/offline tests pending.","results":[]}
