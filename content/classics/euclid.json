@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "0.1.4",
+  "contentVersion": "0.1.5",
   "works": [
     {
       "id": "euclid-elements",
@@ -13,8 +13,8 @@
         "en": "Euclid"
       },
       "scope": {
-        "ko": "제1권 정의 1–23, 공준 1–5, 공통개념 1–9(판본 번호), 명제 1–20 발췌 (전문 아님)",
-        "en": "Book I: Definitions 1–23, Postulates 1–5, Common Notions 1–9 (edition numbering), Propositions 1–20; not the full book"
+        "ko": "제1권 정의 1–23, 공준 1–5, 공통개념 1–9(판본 번호), 명제 1–25 발췌 (전문 아님)",
+        "en": "Book I: Definitions 1–23, Postulates 1–5, Common Notions 1–9 (edition numbering), Propositions 1–25; not the full book"
       },
       "language": "grc",
       "edition": "Euclid. Euclidis Opera omnia, Vol. 1, ed. J. L. Heiberg. Leipzig: Teubner, 1883.",
@@ -1362,6 +1362,146 @@
             "translation": {
               "ko": "삼각형 ABC를 놓자. 나는 삼각형 ABC에서 어느 두 변을 택하든 그 합은 나머지 변보다 크다고 말한다. 곧 BA와 AC의 합은 BC보다 크고 AB와 BC의 합은 AC보다 크며 BC와 CA의 합은 AB보다 크다.\n\nBA를 점 D까지 연장하여 AD를 CA와 같게 놓고 DC를 잇자.\n\nDA가 AC와 같으므로 각 ADC도 ACD와 같다. 따라서 각 BCD는 ADC보다 크다. 삼각형 DCB에서 각 BCD는 BDC보다 크고 더 큰 각에 더 긴 변이 마주 보므로 DB는 BC보다 길다. 그런데 DA는 AC와 같으므로 BA와 AC의 합은 BC보다 크다. 마찬가지로 AB와 BC의 합은 CA보다 크고 BC와 CA의 합은 AB보다 큼을 보일 수 있다.\n\n그러므로 모든 삼각형에서 어느 두 변을 택하든 그 합은 나머지 변보다 크다. 이것이 증명해야 할 것이었다.",
               "en": "Let ABC be a triangle. I say that any two sides taken together exceed the remaining side: BA and AC together exceed BC, AB and BC together exceed AC, and BC and CA together exceed AB.\n\nProduce BA to D, lay off AD equal to CA, and join DC.\n\nSince DA equals AC, angle ADC equals ACD. Thus angle BCD is greater than ADC. Triangle DCB has angle BCD greater than BDC, and the greater side lies opposite the greater angle, so DB is greater than BC. Since DA equals AC, BA and AC together exceed BC. Similarly it will be shown that AB and BC together exceed CA, and BC and CA together exceed AB.\n\nThus in every triangle any two sides taken together are greater than the remaining side. This is what had to be proved."
+            }
+          }
+        },
+        {
+          "id": "i-prop-21",
+          "kind": "prop",
+          "number": 21,
+          "reference": "I.prop.21",
+          "book": 1,
+          "title": {
+            "ko": "삼각형 내부의 두 선분과 각",
+            "en": "Interior broken path and angle"
+          },
+          "original": "ἐὰν τριγώνου ἐπὶ μιᾶς τῶν πλευρῶν ἀπὸ τῶν περάτων δύο εὐθεῖαι ἐντὸς συσταθῶσιν, αἱ συσταθεῖσαι τῶν λοιπῶν τοῦ τριγώνου δύο πλευρῶν ἐλάττονες μὲν ἔσονται, μείζονα δὲ γωνίαν περιέξουσιν.",
+          "translation": {
+            "ko": "삼각형의 한 변의 양 끝에서 내부의 한 점으로 두 직선을 이으면, 그 두 선분의 길이 합은 나머지 두 변의 길이 합보다 작고 그 사이의 각은 더 크다.",
+            "en": "If two straight lines from the endpoints of one side of a triangle meet inside it, their combined length is less than that of the other two sides, but they enclose a greater angle."
+          },
+          "note": {
+            "ko": "점 D는 삼각형 ABC의 엄밀한 내부에 있다. BD를 AC와 만나는 E까지 연장하여 명제 20과 16을 각각 두 번 적용한다. 경계점이나 퇴화 삼각형은 이 엄격한 부등식의 조건에서 제외한다.",
+            "en": "Point D lies strictly inside triangle ABC. Extend BD to meet AC at E, then apply Propositions 20 and 16 twice each. Boundary points and degenerate triangles are excluded from the strict inequalities."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.21/",
+          "proof": {
+            "original": "τριγώνου γὰρ τοῦ ΑΒΓ ἐπὶ μιᾶς τῶν πλευρῶν τῆς ΒΓ ἀπὸ τῶν περάτων τῶν Β, Γ δύο εὐθεῖαι ἐντὸς συνεστάτωσαν αἱ ΒΔ, ΔΓ· λέγω, ὅτι αἱ ΒΔ, ΔΓ τῶν λοιπῶν τοῦ τριγώνου δύο πλευρῶν τῶν ΒΑ, ΑΓ ἐλάσσονες μέν εἰσιν, μείζονα δὲ γωνίαν περιέχουσι τὴν ὑπὸ ΒΔΓ τῆς ὑπὸ ΒΑΓ.\n\nδιήχθω γὰρ ἡ ΒΔ ἐπὶ τὸ Ε. καὶ ἐπεὶ παντὸς τριγώνου αἱ δύο πλευραὶ τῆς λοιπῆς μείζονές εἰσιν, τοῦ ΑΒΕ ἄρα τριγώνου αἱ δύο πλευραὶ αἱ ΑΒ, ΑΕ τῆς ΒΕ μείζονές εἰσιν· κοινὴ προσκείσθω ἡ ΕΓ· αἱ ἄρα ΒΑ, ΑΓ τῶν ΒΕ, ΕΓ μείζονές εἰσιν. πάλιν, ἐπεὶ τοῦ ΓΕΔ τριγώνου αἱ δύο πλευραὶ αἱ ΓΕ, ΕΔ τῆς ΓΔ μείζονές εἰσιν, κοινὴ προσκείσθω ἡ ΔΒ· αἱ ΓΕ, ΕΒ ἄρα τῶν ΓΔ, ΔΒ μείζονές εἰσιν. ἀλλὰ τῶν ΒΕ, ΕΓ μείζονες ἐδείχθησαν αἱ ΒΑ, ΑΓ· πολλῷ ἄρα αἱ ΒΑ, ΑΓ τῶν ΒΔ, ΔΓ μείζονές εἰσιν.\n\nπάλιν, ἐπεὶ παντὸς τριγώνου ἡ ἐκτὸς γωνία τῆς ἐντὸς καὶ ἀπεναντίον μείζων ἐστίν, τοῦ ΓΔΕ ἄρα τριγώνου ἡ ἐκτὸς γωνία ἡ ὑπὸ ΒΔΓ μείζων ἐστὶ τῆς ὑπὸ ΓΕΔ. διὰ ταὐτὰ τοίνυν καὶ τοῦ ΑΒΕ τριγώνου ἡ ἐκτὸς γωνία ἡ ὑπὸ ΓΕΒ μείζων ἐστὶ τῆς ὑπὸ ΒΑΓ. ἀλλὰ τῆς ὑπὸ ΓΕΒ μείζων ἐδείχθη ἡ ὑπὸ ΒΔΓ· πολλῷ ἄρα ἡ ὑπὸ ΒΔΓ μείζων ἐστὶ τῆς ὑπὸ ΒΑΓ.\n\nἐὰν ἄρα τριγώνου ἐπὶ μιᾶς τῶν πλευρῶν ἀπὸ τῶν περάτων δύο εὐθεῖαι ἐντὸς συσταθῶσιν, αἱ συσταθεῖσαι τῶν λοιπῶν τοῦ τριγώνου δύο πλευρῶν ἐλάττονες μέν εἰσιν, μείζονα δὲ γωνίαν περιέχουσιν· ὅπερ ἔδει δεῖξαι.",
+            "translation": {
+              "ko": "삼각형 ABC의 변 BC의 양 끝 B, C에서 내부의 두 직선 BD, DC가 만나게 하자. 나는 BD와 DC의 합이 나머지 두 변 BA와 AC의 합보다 작고, 끼인각 BDC가 각 BAC보다 크다고 말한다.\n\nBD를 E까지 연장하자. 모든 삼각형의 두 변의 합은 나머지 변보다 크므로 삼각형 ABE에서 AB와 AE의 합은 BE보다 크다. 공통인 EC를 더하면 BA와 AC의 합은 BE와 EC의 합보다 크다. 다시 삼각형 CED에서 CE와 ED의 합은 CD보다 크므로 공통인 DB를 더하면 CE와 EB의 합은 CD와 DB의 합보다 크다. 그런데 BA와 AC의 합은 BE와 EC의 합보다 크다고 증명했으므로 BA와 AC의 합은 BD와 DC의 합보다 훨씬 크다.\n\n다시 모든 삼각형의 외각은 마주 보는 내각보다 크므로 삼각형 CDE의 외각 BDC는 CED보다 크다. 같은 이유로 삼각형 ABE의 외각 CEB는 BAC보다 크다. BDC는 CEB보다 크다고 증명했으므로 BDC는 BAC보다 훨씬 크다.\n\n그러므로 삼각형의 한 변 양 끝에서 내부로 두 직선을 이으면, 그 두 선분의 합은 나머지 두 변의 합보다 작고 끼인각은 더 크다. 이것이 증명해야 할 것이었다.",
+              "en": "Let BD and DC from the endpoints B and C of side BC of triangle ABC meet inside it. I say their combined length is less than that of BA and AC and their included angle BDC exceeds BAC.\n\nExtend BD to E. In every triangle two sides together exceed the remaining side; in triangle ABE, AB and AE together exceed BE. Add common EC, so BA and AC together exceed BE and EC. Again in triangle CED, CE and ED together exceed CD. Add common DB, so CE and EB together exceed CD and DB. Since BA and AC were shown to exceed BE and EC, all the more BA and AC together exceed BD and DC.\n\nAgain, an exterior angle of any triangle exceeds the opposite interior angle, so exterior BDC of triangle CDE exceeds CED. For the same reason exterior CEB of triangle ABE exceeds BAC. Since BDC was shown greater than CEB, all the more BDC exceeds BAC.\n\nThus two straight lines from the ends of one triangle side meeting inside it are together shorter than the other two sides and enclose a greater angle. This is what had to be proved."
+            }
+          }
+        },
+        {
+          "id": "i-prop-22",
+          "kind": "prop",
+          "number": 22,
+          "reference": "I.prop.22",
+          "book": 1,
+          "title": {
+            "ko": "주어진 세 길이로 삼각형 작도",
+            "en": "Construct a triangle from three given lengths"
+          },
+          "original": "ἐκ τριῶν εὐθειῶν, αἵ εἰσιν ἴσαι τρισὶ ταῖς δοθείσαις [εὐθείαις], τρίγωνον συστήσασθαι· δεῖ δὲ τὰς δύο τῆς λοιπῆς μείζονας εἶναι πάντῃ μεταλαμβανομένας [διὰ τὸ καὶ παντὸς τριγώνου τὰς δύο πλευρὰς τῆς λοιπῆς μείζονας εἶναι πάντῃ μεταλαμβανομένας].",
+          "translation": {
+            "ko": "주어진 세 [직선]과 각각 같은 세 직선으로 삼각형을 작도하라. 단, 어느 두 직선을 택하든 그 길이 합은 나머지 것보다 커야 한다. [모든 삼각형의 어느 두 변을 택하든 그 합은 나머지 변보다 크기 때문이다.]",
+            "en": "Construct a triangle from three straight lines equal to the three given [straight lines]. Any two taken together must exceed the remaining one [because any two sides of every triangle taken together exceed the remaining side]."
+          },
+          "note": {
+            "ko": "세 양의 길이가 엄격한 삼각부등식을 만족해야 한다. 두 원의 교점 존재를 원전은 별도로 증명하지 않는다. 현대 좌표 모형에서는 원의 교점 공식을 사용하며 두 교점 중 위쪽 K를 선택한다. 원문의 삭제 표시는 대괄호로 보존한다.",
+            "en": "The three positive lengths must satisfy strict triangle inequalities. The text does not separately prove the existence of the circle intersections. The modern coordinate model uses the circle-intersection formula and chooses upper K. Editorial deletions remain in brackets."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.22/",
+          "proof": {
+            "original": "ἔστωσαν αἱ δοθεῖσαι τρεῖς εὐθεῖαι αἱ Α, Β, Γ, ὧν αἱ δύο τῆς λοιπῆς μείζονες ἔστωσαν πάντῃ μεταλαμβανόμεναι, αἱ μὲν Α, Β τῆς Γ, αἱ δὲ Α, Γ τῆς Β, καὶ ἔτι αἱ Β, Γ τῆς Α· δεῖ δὴ ἐκ τῶν ἴσων ταῖς Α, Β, Γ τρίγωνον συστήσασθαι.\n\nἘκκείσθω τις εὐθεῖα ἡ ΔΕ πεπερασμένη μὲν κατὰ τὸ Δ ἄπειρος δὲ κατὰ τὸ Ε, καὶ κείσθω τῇ μὲν Α ἴση ἡ ΔΖ, τῇ δὲ Β ἴση ἡ ΖΗ, τῇ δὲ Γ ἴση ἡ ΗΘ· καὶ κέντρῳ μὲν τῷ Ζ, διαστήματι δὲ τῷ ΖΔ κύκλος γεγράφθω ὁ ΔΚΛ· πάλιν κέντρῳ μὲν τῷ Η, διαστήματι δὲ τῷ ΗΘ κύκλος γεγράφθω ὁ ΚΛΘ, καὶ ἐπεζεύχθωσαν αἱ ΚΖ, ΚΗ· λέγω, ὅτι ἐκ τριῶν εὐθειῶν τῶν ἴσων ταῖς Α, Β, Γ τρίγωνον συνέσταται τὸ ΚΖΗ.\n\nἐπεὶ γὰρ τὸ Ζ σημεῖον κέντρον ἐστὶ τοῦ ΔΚΛ κύκλου, ἴση ἐστὶν ἡ ΖΔ τῇ ΖΚ· ἀλλὰ ἡ ΖΔ τῇ Α ἐστιν ἴση. καὶ ἡ ΚΖ ἄρα τῇ Α ἐστιν ἴση. πάλιν, ἐπεὶ τὸ Η σημεῖον κέντρον ἐστὶ τοῦ ΛΚΘ κύκλου, ἴση ἐστὶν ἡ ΗΘ τῇ ΗΚ· ἀλλὰ ἡ ΗΘ τῇ Γ ἐστιν ἴση· καὶ ἡ ΚΗ ἄρα τῇ Γ ἐστιν ἴση. ἐστὶ δὲ καὶ ἡ ΖΗ τῇ Β ἴση· αἱ τρεῖς ἄρα εὐθεῖαι αἱ ΚΖ, ΖΗ, ΗΚ τρισὶ ταῖς Α, Β, Γ ἴσαι εἰσίν.\n\nἐκ τριῶν ἄρα εὐθειῶν τῶν ΚΖ, ΖΗ, ΗΚ, αἵ εἰσιν ἴσαι τρισὶ ταῖς δοθείσαις εὐθείαις ταῖς Α, Β, Γ, τρίγωνον συνέσταται τὸ ΚΖΗ· ὅπερ ἔδει ποιῆσαι.",
+            "translation": {
+              "ko": "주어진 세 직선을 A, B, C라 하고 어느 두 길이의 합도 나머지 것보다 크다고 하자. 곧 A와 B의 합은 C보다 크고 A와 C의 합은 B보다 크며 B와 C의 합은 A보다 크다. A, B, C와 각각 같은 세 직선으로 삼각형을 작도해야 한다.\n\nD 쪽은 끝나고 E 쪽으로 무한히 뻗는 직선 DE를 놓자. DF를 A와 같게, FG를 B와 같게, GH를 C와 같게 놓자. 중심 F, 반지름 FD인 원 DKL을 그리고, 다시 중심 G, 반지름 GH인 원 KLH를 그리자. KF와 KG를 잇자. 나는 삼각형 KFG가 A, B, C와 각각 같은 세 직선으로 작도되었다고 말한다.\n\nF가 원 DKL의 중심이므로 FD와 FK가 같다. FD는 A와 같으므로 KF도 A와 같다. 다시 G가 원 LKH의 중심이므로 GH와 GK가 같고 GH는 C와 같으므로 KG도 C와 같다. 또한 FG는 B와 같다. 따라서 세 직선 KF, FG, GK는 세 직선 A, B, C와 각각 같다.\n\n따라서 주어진 세 직선 A, B, C와 각각 같은 세 직선 KF, FG, GK로 삼각형 KFG가 작도되었다. 이것이 해야 할 일이었다.",
+              "en": "Let the three given straight lines be A, B and C, any two together exceeding the third: A and B exceed C, A and C exceed B, and B and C exceed A. A triangle must be constructed from three straight lines respectively equal to A, B and C.\n\nLay out a straight line DE terminating at D and unlimited toward E. Lay off DF equal to A, FG equal to B, and GH equal to C. Draw circle DKL with centre F and radius FD, and circle KLH with centre G and radius GH. Join KF and KG. I say triangle KFG has been constructed from three straight lines equal to A, B and C.\n\nAs F is the centre of circle DKL, FD equals FK, and FD equals A, so KF equals A. Again, G is the centre of circle LKH, so GH equals GK; GH equals C, hence KG equals C. Also FG equals B. Therefore KF, FG and GK respectively equal A, B and C.\n\nThus triangle KFG has been constructed from three straight lines KF, FG and GK equal to the three given straight lines A, B and C. This is what had to be done."
+            }
+          }
+        },
+        {
+          "id": "i-prop-23",
+          "kind": "prop",
+          "number": 23,
+          "reference": "I.prop.23",
+          "book": 1,
+          "title": {
+            "ko": "주어진 각과 같은 각 작도",
+            "en": "Copy a given angle"
+          },
+          "original": "πρὸς τῇ δοθείσῃ εὐθείᾳ καὶ τῷ πρὸς αὐτῇ σημείῳ τῇ δοθείσῃ γωνίᾳ εὐθυγράμμῳ ἴσην γωνίαν εὐθύγραμμον συστήσασθαι.",
+          "translation": {
+            "ko": "주어진 직선 위의 주어진 점에서 주어진 직선각과 같은 직선각을 작도하라.",
+            "en": "At a given point on a given straight line, construct a rectilinear angle equal to a given rectilinear angle."
+          },
+          "note": {
+            "ko": "두 변 위의 D,E를 선택하여 삼각형 CDE를 만들고 명제 22로 세 변이 같은 삼각형 AFG를 작도한다. 명제 8의 SSS로 각이 같다. AF를 AB의 주어진 방향에 놓는다. 좌표 실험에서는 65–125도 범위로 제한한다.",
+            "en": "Choose D and E on the two rays to form triangle CDE; use Proposition 22 to construct triangle AFG with matching sides. Proposition 8 (SSS) gives equal angles. Place AF along the given direction AB. The coordinate experiment uses angles from 65 to 125 degrees."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.23/",
+          "proof": {
+            "original": "ἔστω ἡ μὲν δοθεῖσα εὐθεῖα ἡ ΑΒ, τὸ δὲ πρὸς αὐτῇ σημεῖον τὸ Α, ἡ δὲ δοθεῖσα γωνία εὐθύγραμμος ἡ ὑπὸ ΔΓΕ· δεῖ δὴ πρὸς τῇ δοθείσῃ εὐθείᾳ τῇ ΑΒ καὶ τῷ πρὸς αὐτῇ σημείῳ τῷ Α τῇ δοθείσῃ γωνίᾳ εὐθυγράμμῳ τῇ ὑπὸ ΔΓΕ ἴσην γωνίαν εὐθύγραμμον συστήσασθαι.\n\nεἰλήφθω ἐφʼ ἑκατέρας τῶν ΓΔ, ΓΕ τυχόντα σημεῖα τὰ Δ, Ε, καὶ ἐπεζεύχθω ἡ ΔΕ· καὶ ἐκ τριῶν εὐθειῶν, αἵ εἰσιν ἴσαι τρισὶ ταῖς ΓΔ, ΔΕ, ΓΕ, τρίγωνον συνεστάτω τὸ ΑΖΗ, ὥστε ἴσην εἶναι τὴν μὲν ΓΔ τῇ ΑΖ, τὴν δὲ ΓΕ τῇ ΑΗ, καὶ ἔτι τὴν ΔΕ τῇ ΖΗ.\n\nἐπεὶ οὖν δύο αἱ ΔΓ, ΓΕ δύο ταῖς ΖΑ, ΑΗ ἴσαι εἰσὶν ἑκατέρα ἑκατέρᾳ, καὶ βάσις ἡ ΔΕ βάσει τῇ ΖΗ ἴση, γωνία ἄρα ἡ ὑπὸ ΔΓΕ γωνίᾳ τῇ ὑπὸ ΖΑΗ ἐστιν ἴση.\n\nπρὸς ἄρα τῇ δοθείσῃ εὐθείᾳ τῇ ΑΒ καὶ τῷ πρὸς αὐτῇ σημείῳ τῷ Α τῇ δοθείσῃ γωνίᾳ εὐθυγράμμῳ τῇ ὑπὸ ΔΓΕ ἴση γωνία εὐθύγραμμος συνέσταται ἡ ὑπὸ ΖΑΗ· ὅπερ ἔδει ποιῆσαι.",
+            "translation": {
+              "ko": "주어진 직선을 AB, 그 위의 점을 A, 주어진 직선각을 DCE라 하자. 주어진 직선 AB의 점 A에서 각 DCE와 같은 직선각을 작도해야 한다.\n\nCD와 CE 위에 임의의 점 D와 E를 잡고 DE를 잇자. CD, DE, CE와 각각 같은 세 직선으로 삼각형 AFG를 작도하여 CD와 AF, CE와 AG, DE와 FG가 각각 같게 하자.\n\n그러므로 두 변 DC, CE가 두 변 FA, AG와 각각 같고 밑변 DE가 밑변 FG와 같으므로 각 DCE는 각 FAG와 같다.\n\n따라서 주어진 직선 AB 위의 주어진 점 A에서 주어진 직선각 DCE와 같은 직선각 FAG가 작도되었다. 이것이 해야 할 일이었다.",
+              "en": "Let AB be the given straight line, A its given point, and DCE the given rectilinear angle. At A on AB construct a rectilinear angle equal to DCE.\n\nTake any points D and E on CD and CE and join DE. From three straight lines equal to CD, DE and CE construct triangle AFG so that CD equals AF, CE equals AG and DE equals FG.\n\nSince DC and CE respectively equal FA and AG, and base DE equals base FG, angle DCE equals FAG.\n\nThus rectilinear angle FAG equal to the given rectilinear angle DCE has been constructed at the given point A on the given straight line AB. This is what had to be done."
+            }
+          }
+        },
+        {
+          "id": "i-prop-24",
+          "kind": "prop",
+          "number": 24,
+          "reference": "I.prop.24",
+          "book": 1,
+          "title": {
+            "ko": "두 변이 같을 때 더 큰 끼인각과 밑변",
+            "en": "Greater included angle gives greater base"
+          },
+          "original": "ἐὰν δύο τρίγωνα τὰς δύο πλευρὰς [ταῖς] δύο πλευραῖς ἴσας ἔχῃ ἑκατέραν ἑκατέρᾳ, τὴν δὲ γωνίαν τῆς γωνίας μείζονα ἔχῃ τὴν ὑπὸ τῶν ἴσων εὐθειῶν περιεχομένην, καὶ τὴν βάσιν τῆς βάσεως μείζονα ἕξει.",
+          "translation": {
+            "ko": "두 삼각형에서 두 변이 두 변과 각각 같고 그 같은 변들이 끼우는 각이 다른 쪽 각보다 크다면, 밑변도 다른 쪽 밑변보다 길다.",
+            "en": "If two triangles have two sides respectively equal to [the] two sides, but the angle enclosed by the equal sides is greater than the other angle, the base will also be greater than the other base."
+          },
+          "note": {
+            "ko": "원문의 도형 논증은 각의 부분 관계가 성립하는 배치를 사용한다. 현대 모식도는 DE를 DF보다 길게 선택하고 큰 각을 같은 쪽으로 옮겨 원문의 비교가 성립하도록 한다. 일반 정리의 현대적 증명이나 다른 배치까지 검증한 것은 아니다. 첫 문장의 삭제된 그리스어 정관사는 한국어에서 대응하는 문법적 표현이 없어 삭제 표시는 그리스어 원문에서 확인한다.",
+            "en": "The historical argument uses a configuration in which the stated angle containment holds. The schematic chooses DE longer than DF and copies the larger angle on the same side so that the comparisons hold. It does not verify every possible diagram or replace a general modern proof. The original bracketed Greek definite article has no direct Korean counterpart."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.24/",
+          "proof": {
+            "original": "ἔστω δύο τρίγωνα τὰ ΑΒΓ, ΔΕΖ τὰς δύο πλευρὰς τὰς ΑΒ, ΑΓ ταῖς δύο πλευραῖς ταῖς ΔΕ, ΔΖ ἴσας ἔχοντα ἑκατέραν ἑκατέρᾳ, τὴν μὲν ΑΒ τῇ ΔΕ τὴν δὲ ΑΓ τῇ ΔΖ, ἡ δὲ πρὸς τῷ Α γωνία τῆς πρὸς τῷ Δ γωνίας μείζων ἔστω· λέγω, ὅτι καὶ βάσις ἡ ΒΓ βάσεως τῆς ΕΖ μείζων ἐστίν.\n\nἐπεὶ γὰρ μείζων ἡ ὑπὸ ΒΑΓ γωνία τῆς ὑπὸ ΕΔΖ γωνίας, συνεστάτω πρὸς τῇ ΔΕ εὐθείᾳ καὶ τῷ πρὸς αὐτῇ σημείῳ τῷ Δ τῇ ὑπὸ ΒΑΓ γωνίᾳ ἴση ἡ ὑπὸ ΕΔΗ, καὶ κείσθω ὁποτέρᾳ τῶν ΑΓ, ΔΖ ἴση ἡ ΔΗ, καὶ ἐπεζεύχθωσαν αἱ ΕΗ, ΖΗ.\n\nἐπεὶ οὖν ἴση ἐστὶν ἡ μὲν ΑΒ τῇ ΔΕ, ἡ δὲ ΑΓ τῇ ΔΗ, δύο δὴ αἱ ΒΑ, ΑΓ δυσὶ ταῖς ΕΔ, ΔΗ ἴσαι εἰσὶν ἑκατέρα ἑκατέρᾳ· καὶ γωνία ἡ ὑπὸ ΒΑΓ γωνίᾳ τῇ ὑπὸ ΕΔΗ ἴση· βάσις ἄρα ἡ ΒΓ βάσει τῇ ΕΗ ἐστιν ἴση. πάλιν, ἐπεὶ ἴση ἐστὶν ἡ ΔΖ τῇ ΔΗ, ἴση ἐστὶ καὶ ἡ ὑπὸ ΔΗΖ γωνία τῇ ὑπὸ ΔΖΗ· μείζων ἄρα ἡ ὑπὸ ΔΖΗ τῆς ὑπὸ ΕΗΖ· πολλῷ ἄρα μείζων ἐστὶν ἡ ὑπὸ ΕΖΗ τῆς ὑπὸ ΕΗΖ. καὶ ἐπεὶ τρίγωνόν ἐστι τὸ ΕΖΗ μείζονα ἔχον τὴν ὑπὸ ΕΖΗ γωνίαν τῆς ὑπὸ ΕΗΖ, ὑπὸ δὲ τὴν μείζονα γωνίαν ἡ μείζων πλευρὰ ὑποτείνει, μείζων ἄρα καὶ πλευρὰ ἡ ΕΗ τῆς ΕΖ. ἴση δὲ ἡ ΕΗ τῇ ΒΓ· μείζων ἄρα καὶ ἡ ΒΓ τῆς ΕΖ.\n\nἐὰν ἄρα δύο τρίγωνα τὰς δύο πλευρὰς δυσὶ πλευραῖς ἴσας ἔχῃ ἑκατέραν ἑκατέρᾳ, τὴν δὲ γωνίαν τῆς γωνίας μείζονα ἔχῃ τὴν ὑπὸ τῶν ἴσων εὐθειῶν περιεχομένην, καὶ τὴν βάσιν τῆς βάσεως μείζονα ἕξει· ὅπερ ἔδει δεῖξαι.",
+            "translation": {
+              "ko": "두 삼각형 ABC, DEF에서 AB와 AC가 DE와 DF에 각각 같고, A에서의 각은 D에서의 각보다 크다고 하자. 나는 밑변 BC도 밑변 EF보다 길다고 말한다.\n\n각 BAC가 각 EDF보다 크므로 직선 DE 위의 점 D에서 각 BAC와 같은 각 EDG를 작도하자. DG를 AC 또는 DF와 같게 놓고 EG와 FG를 잇자.\n\nAB가 DE와 같고 AC가 DG와 같으므로 BA와 AC는 ED와 DG에 각각 같으며 각 BAC는 EDG와 같다. 따라서 밑변 BC는 EG와 같다. 다시 DF가 DG와 같으므로 각 DGF는 DFG와 같다. 그러므로 DFG는 EGF보다 크고 하물며 EFG는 EGF보다 크다. 삼각형 EFG에서 각 EFG가 EGF보다 크고 큰 각에 긴 변이 마주 보므로 EG는 EF보다 길다. 그런데 EG는 BC와 같으므로 BC도 EF보다 길다.\n\n그러므로 두 삼각형에서 두 변이 각각 같고 그 같은 변들이 끼우는 각이 다른 각보다 크다면 밑변도 더 길다. 이것이 증명해야 할 것이었다.",
+              "en": "Let triangles ABC and DEF have AB and AC respectively equal to DE and DF, and let the angle at A exceed the angle at D. I say base BC exceeds base EF.\n\nSince angle BAC exceeds EDF, construct angle EDG equal to BAC at D on DE. Lay off DG equal to either AC or DF and join EG and FG.\n\nSince AB equals DE and AC equals DG, BA and AC equal ED and DG respectively, and angles BAC and EDG are equal. Therefore bases BC and EG are equal. Again DF equals DG, so DGF equals DFG. Thus DFG exceeds EGF, and all the more EFG exceeds EGF. In triangle EFG, EFG exceeds EGF, and the greater side subtends the greater angle, so EG exceeds EF. Since EG equals BC, BC exceeds EF.\n\nThus if two triangles have two sides respectively equal, but the angle enclosed by the equal sides is greater than the other angle, the base will also be greater. This is what had to be proved."
+            }
+          }
+        },
+        {
+          "id": "i-prop-25",
+          "kind": "prop",
+          "number": 25,
+          "reference": "I.prop.25",
+          "book": 1,
+          "title": {
+            "ko": "두 변이 같을 때 더 긴 밑변과 끼인각",
+            "en": "Greater base gives greater included angle"
+          },
+          "original": "ἐὰν δύο τρίγωνα τὰς δύο πλευρὰς δυσὶ πλευραῖς ἴσας ἔχῃ ἑκατέραν ἑκατέρᾳ, τὴν δὲ βάσιν τῆς βάσεως μείζονα ἔχῃ, καὶ τὴν γωνίαν τῆς γωνίας μείζονα ἕξει τὴν ὑπὸ τῶν ἴσων εὐθειῶν περιεχομένην.",
+          "translation": {
+            "ko": "두 삼각형에서 두 변이 각각 같고 한 밑변이 다른 밑변보다 길다면, 그 같은 변들이 끼우는 각도 더 크다.",
+            "en": "If two triangles have two sides respectively equal but one base is greater than the other, the angle enclosed by the equal sides is also greater."
+          },
+          "note": {
+            "ko": "명제 24의 역이다. 끼인각이 같으면 명제 4에 따라 밑변이 같고, 끼인각이 작으면 명제 24에 따라 밑변이 더 짧다. 가상 배제 그림은 원래의 큰 밑변 조건을 만족하지 않는다.",
+            "en": "This is the converse of Proposition 24. Equal included angles give equal bases by Proposition 4, and a smaller included angle gives a smaller base by Proposition 24. The hypothetical excluded sketches do not satisfy the initial greater-base condition."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.prop.25/",
+          "proof": {
+            "original": "ἔστω δύο τρίγωνα τὰ ΑΒΓ, ΔΕΖ τὰς δύο πλευρὰς τὰς ΑΒ, ΑΓ ταῖς δύο πλευραῖς ταῖς ΔΕ, ΔΖ ἴσας ἔχοντα ἑκατέραν ἑκατέρᾳ, τὴν μὲν ΑΒ τῇ ΔΕ, τὴν δὲ ΑΓ τῇ ΔΖ· βάσις δὲ ἡ ΒΓ βάσεως τῆς ΕΖ μείζων ἔστω· λέγω, ὅτι καὶ γωνία ἡ ὑπὸ ΒΑΓ γωνίας τῆς ὑπὸ ΕΔΖ μείζων ἐστίν·\n\nεἰ γὰρ μή, ἤτοι ἴση ἐστὶν αὐτῇ ἢ ἐλάσσων· ἴση μὲν οὖν οὐκ ἔστιν ἡ ὑπὸ ΒΑΓ τῇ ὑπὸ ΕΔΖ· ἴση γὰρ ἂν ἦν καὶ βάσις ἡ ΒΓ βάσει τῇ ΕΖ· οὐκ ἔστι δέ. οὐκ ἄρα ἴση ἐστὶ γωνία ἡ ὑπὸ ΒΑΓ τῇ ὑπὸ ΕΔΖ· οὐδὲ μὴν ἐλάσσων ἐστὶν ἡ ὑπὸ ΒΑΓ τῆς ὑπὸ ΕΔΖ· ἐλάσσων γὰρ ἂν ἦν καὶ βάσις ἡ ΒΓ βάσεως τῆς ΕΖ· οὐκ ἔστι δέ· οὐκ ἄρα ἐλάσσων ἐστὶν ἡ ὑπὸ ΒΑΓ γωνία τῆς ὑπὸ ΕΔΖ. ἐδείχθη δὲ ὅτι οὐδὲ ἴση· μείζων ἄρα ἐστὶν ἡ ὑπὸ ΒΑΓ τῆς ὑπὸ ΕΔΖ.\n\nἐὰν ἄρα δύο τρίγωνα τὰς δύο πλευρὰς δυσὶ πλευραῖς ἴσας ἔχῃ ἑκατέραν ἑκάτερᾳ, τὴν δὲ βάσιν τῆς βάσεως μείζονα ἔχῃ, καὶ τὴν γωνίαν τῆς γωνίας μείζονα ἕξει τὴν ὑπὸ τῶν ἴσων εὐθειῶν περιεχομένην· ὅπερ ἔδει δεῖξαι.",
+            "translation": {
+              "ko": "두 삼각형 ABC, DEF에서 AB와 AC가 DE와 DF에 각각 같다고 하자. 밑변 BC는 밑변 EF보다 길다고 하자. 나는 각 BAC도 각 EDF보다 크다고 말한다.\n\n그렇지 않다면 각 BAC는 EDF와 같거나 그보다 작을 것이다. BAC는 EDF와 같지 않다. 같다면 밑변 BC도 EF와 같을 것이나 같지 않다. 따라서 각 BAC는 EDF와 같지 않다. 또한 BAC는 EDF보다 작지 않다. 작다면 밑변 BC도 EF보다 짧을 것이나 그렇지 않다. 따라서 BAC는 EDF보다 작지 않다. 같지도 않다고 증명했으므로 BAC는 EDF보다 크다.\n\n그러므로 두 삼각형에서 두 변이 각각 같고 한 밑변이 다른 밑변보다 길다면 같은 변들이 끼우는 각도 더 크다. 이것이 증명해야 할 것이었다.",
+              "en": "Let triangles ABC and DEF have AB and AC respectively equal to DE and DF. Let base BC exceed base EF. I say angle BAC also exceeds EDF.\n\nIf not, BAC is either equal to EDF or less than it. BAC is not equal to EDF, for base BC would then equal EF, but it does not. Thus BAC is not equal to EDF. Nor is BAC less than EDF, for then base BC would be less than EF, but it is not. Thus BAC is not less than EDF. It has been shown not equal, so BAC exceeds EDF.\n\nThus if two triangles have two sides respectively equal and one base greater than the other, the angle enclosed by the equal sides is also greater. This is what had to be proved."
             }
           }
         }

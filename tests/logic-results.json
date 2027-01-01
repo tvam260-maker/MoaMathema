@@ -1,5 +1,5 @@
 {
-  "build": "0.125-20270101.1",
+  "build": "0.126-20270101.1",
   "environment": "Node.js v24.24.0",
   "scope": "static and simulated DOM; not a real browser",
   "results": [
@@ -131,7 +131,7 @@
     {
       "id": "CL-01",
       "result": "PASS",
-      "observed": "서가 및 제1권 발췌 57개·고전 초고 표시"
+      "observed": "서가 및 제1권 발췌 62개·고전 초고 표시"
     },
     {
       "id": "CL-02",
@@ -196,7 +196,7 @@
     {
       "id": "GEO-04",
       "result": "PASS",
-      "observed": "모든 5673개 단계·입력 조합의 유한 좌표·도형 범위·관련 출전·양언어"
+      "observed": "모든 7137개 단계·입력 조합의 유한 좌표·도형 범위·관련 출전·양언어"
     },
     {
       "id": "GEO-05",
@@ -211,7 +211,7 @@
     {
       "id": "CON-UI-01",
       "result": "PASS",
-      "observed": "명제 패널 20개, 각 버튼 및 캔버스에 의미 있는 안내"
+      "observed": "명제 패널 25개, 각 버튼 및 캔버스에 의미 있는 안내"
     },
     {
       "id": "CON-UI-02",
@@ -332,6 +332,41 @@
       "id": "CON-UI-07",
       "result": "PASS",
       "observed": "I.16–20 끝 단계·길이 조절·수치 표시·단계 초기화"
+    },
+    {
+      "id": "CL-12",
+      "result": "PASS",
+      "observed": "I.22 판본 삭제 표시 및 I.24 삭제 정관사의 원문·주석 보존"
+    },
+    {
+      "id": "GEO-24",
+      "result": "PASS",
+      "observed": "I.21 엄밀한 내부점·연장·두 삼각부등식과 두 외각 비교"
+    },
+    {
+      "id": "GEO-25",
+      "result": "PASS",
+      "observed": "I.22 삼각부등식·두 원의 교점·세 길이의 대응"
+    },
+    {
+      "id": "GEO-26",
+      "result": "PASS",
+      "observed": "I.23 두 원 교점 SSS·각 복사 및 AF가 AB 위에 놓임"
+    },
+    {
+      "id": "GEO-27",
+      "result": "PASS",
+      "observed": "I.24 같은 두 변·각 복사·SAS와 부분각·밑변 순서"
+    },
+    {
+      "id": "GEO-28",
+      "result": "PASS",
+      "observed": "I.25 원래 큰 밑변 및 두 귀류 배제 사례"
+    },
+    {
+      "id": "CON-UI-08",
+      "result": "PASS",
+      "observed": "I.21–25 끝 단계·길이/각도 조절·초기화 및 독립 상태"
     },
     {
       "id": "SW-UI-01",

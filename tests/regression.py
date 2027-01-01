@@ -51,11 +51,11 @@ def run():
       page.locator('[data-area=classics]').click();page.wait_for_url('**/#classics')
       check('UI-01f','고전 서가 1종 이동',page.locator('h1').inner_text()=='Classics' and page.locator('[data-work=euclid-elements]').count()==1)
       page.locator('[data-work=euclid-elements]').click();page.wait_for_url('**/#classic-euclid-elements')
-      check('CL-BR-01','발췌 57개와 초고 표시',page.locator('.classic-passage').count()==57 and 'Draft translation' in page.locator('.guide-review').inner_text())
+      check('CL-BR-01','발췌 62개와 초고 표시',page.locator('.classic-passage').count()==62 and 'Draft translation' in page.locator('.guide-review').inner_text())
       page.locator('#classic-mode-both').click()
-      check('CL-BR-02','그리스어 원문 및 대조 번역',page.locator('.classic-passage [lang=grc]').count()>=57)
+      check('CL-BR-02','그리스어 원문 및 대조 번역',page.locator('.classic-passage [lang=grc]').count()>=62)
       page.locator('#classic-compare-lang').select_option('en')
-      check('CL-BR-03','대조 번역 영어 전환',page.locator('.guide-language[lang=en]').count()==77)
+      check('CL-BR-03','대조 번역 영어 전환',page.locator('.guide-language[lang=en]').count()==87)
       page.locator('#classic-kind').select_option('post')
       check('CL-BR-04','공준 5건 필터',page.locator('.classic-passage').count()==5)
       page.locator('#classic-kind').select_option('all')
@@ -82,6 +82,15 @@ def run():
       for i in range(4): page.locator('#diagram-next-i-prop-20').click()
       page.locator('#diagram-length-i-prop-20').focus();page.keyboard.press('End')
       check('CON-BR-06','삼각부등식의 세 변 합 표시 및 단계 경계',page.locator('#diagram-i-prop-20').is_visible() and page.locator('#diagram-next-i-prop-20').is_disabled() and all(x in page.locator('.construction-measure').inner_text() for x in ['AB+AC','AB+BC','BC+AC']))
+      for n in range(21,26):
+        pid=f'i-prop-{n}'
+        page.locator('#classic-item').select_option(pid)
+        next_btn=page.locator('#diagram-next-'+pid)
+        for _ in range(10):
+          if next_btn.is_disabled(): break
+          next_btn.click()
+        page.locator('#diagram-length-'+pid).focus();page.keyboard.press('End')
+        check(f'CON-BR-{n}',f'I.{n} 단계 종료 및 측정값',next_btn.is_disabled() and page.locator('#diagram-'+pid).is_visible() and page.locator('.construction-measure').is_visible())
       page.locator('a.back').click();page.wait_for_url('**/#classics')
       page.get_by_role('link',name='← Back to Home').click();page.wait_for_url('**/#home')
       check('UI-01g','홈 복귀',page.locator('.area-card').count()==8)
@@ -156,6 +165,6 @@ if __name__=='__main__':
         results.append({'id':'RUNTIME','result':'FAIL','observed':repr(e)})
         raise
     finally:
-        (ROOT/'tests'/'results.json').write_text(json.dumps({'build':'0.125-20270101.1','engine':'Chromium headless','results':results},ensure_ascii=False,indent=2))
+        (ROOT/'tests'/'results.json').write_text(json.dumps({'build':'0.126-20270101.1','engine':'Chromium headless','results':results},ensure_ascii=False,indent=2))
         print(f"{sum(x['result']=='PASS' for x in results)}/{len(results)} checks passed",flush=True)
     sys.exit(0 if all(x['result']=='PASS' for x in results) else 1)

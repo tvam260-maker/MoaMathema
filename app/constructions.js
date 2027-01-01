@@ -1,5 +1,5 @@
 'use strict';
-// Original schematic reconstructions of Euclid I.1–20 (not historical facsimiles).
+// Original schematic reconstructions of Euclid I.1–25 (not historical facsimiles).
 // Geometry uses ordinary Euclidean coordinates; numerical checks illustrate, not prove.
 (function(root,factory){
   const api=factory();
@@ -141,6 +141,40 @@
       step('이등변삼각형 ADC','Isosceles triangle ADC','명제 5로 ∠ADC=∠ACD이다. ∠BCD는 ∠ACD를 진부분으로 포함하므로 ∠BCD가 ∠BDC보다 크다.','Proposition 5 gives ADC=ACD. BCD properly contains ACD, so BCD exceeds BDC.',['I.prop.5','I.comm_not.8']),
       step('큰 각에 마주 보는 변','Side opposite the greater angle','삼각형 DCB에서 ∠BCD>∠BDC이므로 명제 19로 DB>BC이다. DB=BA+AD=BA+AC이다.','In triangle DCB, BCD>BDC, so Proposition 19 gives DB>BC. Since DB=BA+AD=BA+AC, the first inequality follows.',['I.prop.19','I.comm_not.1']),
       step('세 가지 삼각부등식','All three triangle inequalities','변의 역할을 바꾸면 다른 두 부등식도 성립한다. 세 변 길이와 각 두 변의 합을 수치로 비교한다. 퇴화한 일직선은 이 명제의 삼각형에 포함하지 않는다.','Permuting side roles gives the other two inequalities. Compare the lengths and each pairwise sum numerically. Degenerate collinear triples are excluded.',['I.prop.20'])
+    ],
+    'i-prop-21':[
+      step('삼각형 내부의 점 D','Point D inside the triangle','삼각형 ABC의 내부에 B와 C에서 이어지는 두 선분 BD, DC를 둔다. 꼭짓점 A의 높이를 바꾸어도 D는 내부에 있다.','Join B and C to an interior point D of triangle ABC. Adjust the height of A; D remains strictly inside.',['I.prop.21']),
+      step('BD를 AC 위의 E까지 연장','Extend BD to E on AC','BD를 AC와 만나는 E까지 연장한다. 따라서 B,D,E 및 A,E,C가 각각 같은 직선 위에 놓인다.','Extend BD to meet AC at E. Thus B,D,E and A,E,C are respectively collinear.',['I.post.2']),
+      step('두 번의 삼각부등식','Apply triangle inequality twice','AB+AE>BE에 EC를 더하고 CE+ED>CD에 DB를 더한다. 따라서 BA+AC>BE+EC>BD+DC이다.','Add EC to AB+AE>BE and DB to CE+ED>CD. Thus BA+AC>BE+EC>BD+DC.',['I.prop.20','I.comm_not.2']),
+      step('두 외각 비교','Compare two exterior angles','삼각형 CDE의 외각 BDC는 CED보다 크고, 삼각형 ABE의 외각 CEB는 BAC보다 크다. ∠CED=∠CEB이다.','Exterior BDC of triangle CDE exceeds CED, and exterior CEB of triangle ABE exceeds BAC. CED equals CEB.',['I.prop.16']),
+      step('내부 경로와 끼인각','Interior path and included angle','BD+DC<BA+AC이고 ∠BDC>∠BAC이다. 두 부등식은 D가 엄밀한 내부 점일 때 성립한다.','BD+DC<BA+AC and BDC>BAC. The inequalities are strict for an interior point D.',['I.prop.21'])
+    ],
+    'i-prop-22':[
+      step('세 길이 A, B, C','Three given lengths A, B, C','양의 세 길이는 어느 두 길이의 합도 나머지 길이보다 커야 한다. A를 조절해도 이 조건은 유지된다.','Three positive lengths must satisfy all strict triangle inequalities. Adjust A while preserving them.',['I.prop.20','I.prop.22']),
+      step('직선에 세 길이를 차례로 놓기','Lay off three lengths in a row','D에서 E 방향으로 DF=A, FG=B, GH=C를 차례로 표시한다.','On the line from D toward E, lay off DF=A, FG=B and GH=C.',['I.prop.3','I.post.2']),
+      step('두 원의 교점','Intersection of two circles','F 중심 반지름 FD, G 중심 반지름 GH인 원을 그린다. 엄격한 삼각부등식 덕분에 두 교점 K,L이 있다. 좌표 모형에서 위쪽 K를 택한다.','Draw circles centred at F and G with radii FD and GH. Strict triangle inequalities ensure two intersections K,L; the coordinate model chooses upper K.',['I.post.3','I.prop.22']),
+      step('KF와 KG 연결','Join KF and KG','K를 F와 G에 연결한다. 원의 반지름이므로 KF=FD, KG=GH이다.','Join K to F and G. As radii, KF=FD and KG=GH.',['I.post.1','I.def.15']),
+      step('세 길이와 일치하는 삼각형','Triangle with the three prescribed lengths','KF=A, FG=B, KG=C인 삼각형 KFG가 완성된다. 두 원 교점의 존재는 원전에서 별도로 증명하지 않는다.','Triangle KFG has KF=A, FG=B and KG=C. The historical text does not separately prove that the two circles intersect.',['I.prop.22'])
+    ],
+    'i-prop-23':[
+      step('주어진 각 DCE와 직선 AB','Given angle DCE and line AB','점 A에서 각 DCE를 옮겨 만들 목표를 표시한다. 원각을 65–125도 사이에서 바꿀 수 있다.','The goal is to copy DCE at A on AB. Adjust the original angle from 65 to 125 degrees.',['I.prop.23']),
+      step('D와 E를 연결해 삼각형 구성','Join D and E to make a triangle','각의 두 변 위에 D와 E를 잡고 DE를 잇는다.','Choose D and E on the two rays and join DE.',['I.post.1']),
+      step('AF=CD를 AB 위에 놓기','Lay off AF=CD on AB','AF가 CD와 같도록 직선 AB 위에 F를 놓는다.','Mark F on AB such that AF equals CD.',['I.prop.3']),
+      step('세 변으로 삼각형 AFG 작도','Construct triangle AFG from three sides','A 중심 반지름 CE, F 중심 반지름 DE인 두 원에서 교점 G를 선택하고 잇는다. 원전은 명제 22를 적용한다.','Choose G at an intersection of circles centred at A and F with radii CE and DE, then join. The text applies Proposition 22.',['I.prop.22','I.post.3']),
+      step('두 각의 같음','Equality of the two angles','CD=AF, CE=AG, DE=FG이므로 명제 8에 의해 ∠DCE=∠FAG이다.','CD=AF, CE=AG and DE=FG; Proposition 8 gives DCE=FAG.',['I.prop.8','I.prop.23'])
+    ],
+    'i-prop-24':[
+      step('두 변이 같고 각 BAC가 더 크다','Two equal side pairs; BAC is larger','AB=DE, AC=DF이며 각 BAC>EDF인 두 삼각형이다. 큰 각을 65–125도에서 조절한다.','The triangles have AB=DE, AC=DF and BAC>EDF. Adjust the larger angle from 65 to 125 degrees.',['I.prop.24']),
+      step('큰 각을 D로 옮기기','Copy the larger angle at D','명제 23으로 각 EDG를 BAC와 같게 만들고 DG=AC=DF로 놓는다. EG와 FG를 잇는다.','Copy BAC as EDG by Proposition 23, lay off DG=AC=DF, and join EG and FG.',['I.prop.23','I.prop.3','I.post.1']),
+      step('SAS로 BC=EG','SAS gives BC=EG','AB=DE, AC=DG, ∠BAC=∠EDG이므로 명제 4로 BC=EG이다.','AB=DE, AC=DG and BAC=EDG, so Proposition 4 gives BC=EG.',['I.prop.4']),
+      step('이등변과 부분각 비교','Isosceles triangle and angle containment','DF=DG이므로 ∠DFG=∠DGF이다. 이 배치에서 DGF가 EGF보다 크고 EFG가 DFG보다 크므로 ∠EFG>∠EGF이다.','DF=DG gives DFG=DGF. In this configuration DGF exceeds EGF and EFG exceeds DFG, hence EFG>EGF.',['I.prop.5','I.comm_not.8']),
+      step('큰 끼인각과 긴 밑변','Greater included angle and longer base','명제 19로 EG>EF이고 BC=EG이므로 BC>EF이다. 모식도는 원전의 부분각 비교가 성립하는 배치다.','Proposition 19 gives EG>EF; BC=EG, so BC>EF. The schematic uses a configuration where the historical angle containment holds.',['I.prop.19','I.prop.24'])
+    ],
+    'i-prop-25':[
+      step('두 변이 같고 밑변 BC가 더 길다','Two equal side pairs; BC is longer','AB=DE, AC=DF, BC>EF인 실제 예에서 각 BAC>EDF임을 보인다.','In an actual example with AB=DE, AC=DF and BC>EF, show that BAC>EDF.',['I.prop.25']),
+      step('끼인각이 같다고 가정','Suppose included angles are equal','가상 예에서 끼인각이 같으면 명제 4로 밑변도 같다. 이 그림은 최초의 BC>EF 조건을 만족하지 않는다.','If included angles are equal, Proposition 4 gives equal bases. This hypothetical sketch does not satisfy the initial BC>EF premise.',['I.prop.4','I.prop.25']),
+      step('끼인각이 더 작다고 가정','Suppose the included angle is smaller','가상 예에서 BAC가 EDF보다 작으면 명제 24로 BC<EF이다. 처음 조건과 반대이므로 이 경우도 배제된다.','If BAC<EDF, Proposition 24 gives BC<EF. This hypothetical case contradicts the initial premise and is excluded.',['I.prop.24','I.prop.25']),
+      step('긴 밑변과 큰 끼인각','Longer base and greater included angle','같음과 작음이 모두 배제된다. 원래 BC>EF인 예로 돌아오면 ∠BAC>∠EDF이다.','Equality and a smaller angle have been excluded. Return to the example with BC>EF, which gives BAC>EDF.',['I.prop.25'])
     ]
   };
   const point=(x,y)=>({x,y});
@@ -151,7 +185,7 @@
   const unit=(a,b)=>mul(sub(b,a),1/distance(a,b));
   const rot=(p,a)=>point(p.x*Math.cos(a)-p.y*Math.sin(a),p.x*Math.sin(a)+p.y*Math.cos(a));
   function angle(a,v,b){const u=sub(a,v),w=sub(b,v);const x=(u.x*w.x+u.y*w.y)/(Math.hypot(u.x,u.y)*Math.hypot(w.x,w.y));return Math.acos(Math.max(-1,Math.min(1,x)))*180/Math.PI;}
-  const control=id=>['i-prop-9','i-prop-13','i-prop-14','i-prop-15'].includes(id)?'angle':'length';
+  const control=id=>['i-prop-9','i-prop-13','i-prop-14','i-prop-15','i-prop-23','i-prop-24','i-prop-25'].includes(id)?'angle':'length';
   function geometry(id,raw=0,value=initial){
     if(!Object.hasOwn(catalog,id))return null;const steps=catalog[id];
     const i=Math.max(0,Math.min(steps.length-1,Number.isFinite(Number(raw))?Math.trunc(Number(raw)):0));
@@ -328,6 +362,47 @@
       bounds=[-1.3,-.36,1.4,3.1];tri(a,b,c,'given');
       if(i>=1&&i<=3){P('D',d,8,-10);S(a,d,'built');S(d,c,'built');if(i===2){S(a,d,'result');S(a,c,'result');A(a,d,c,'result',22);A(a,c,d,'result',22);A(b,c,d,'built',34);}if(i===3){A(b,c,d,'result',32);A(b,d,c,'built',25);S(b,a,'result');S(a,d,'result');S(b,c,'built');}}
       if(i===4){const ab=distance(a,b),ac=distance(a,c),bc=distance(b,c);S(a,b,'result');S(a,c,'result');S(b,c,'result');measure=[['AB+AC',ab+ac],['BC',bc],['AB+BC',ab+bc],['AC',ac],['BC+AC',bc+ac],['AB',ab]];}
+
+    }else if(id==='i-prop-21'){
+      const a=P('A',point(-.25,length),-10,-12),b=P('B',point(-1,0),-16,14),c=P('C',point(1,0),8,14);
+      const e=add(a,mul(sub(c,a),.55)),d=P('D',add(b,mul(sub(e,b),.55)),0,15);
+      bounds=[-1.26,-.35,1.25,1.55];tri(a,b,c,'given');S(b,d,'built');S(d,c,'built');
+      if(i>=1&&i<=3){P('E',e,11,-8);S(d,e,'extension');}
+      if(i===2){S(b,a,'result');S(a,c,'result');S(b,e,'extension');S(e,c,'extension');}
+      if(i===3){A(b,d,c,'result',28);A(c,e,b,'built',24);A(b,a,c,'built',24);}
+      if(i===4){S(b,d,'built');S(d,c,'built');S(b,a,'result');S(a,c,'result');A(b,d,c,'result',29);A(b,a,c,'built',24);measure=[['BD+DC',distance(b,d)+distance(d,c)],['BA+AC',distance(b,a)+distance(a,c)],['∠BDC',angle(b,d,c),'°'],['∠BAC',angle(b,a,c),'°']];measurement='mixed';}
+    }else if(id==='i-prop-22'){
+      const lenA=length,lenB=1.4,lenC=1.05;
+      const f=point(-.7,0),g=point(.7,0),d=point(f.x-lenA,0),h=point(g.x+lenC,0),e=point(2.3,0);
+      const x=(lenA*lenA-lenC*lenC+lenB*lenB)/(2*lenB),y=Math.sqrt(lenA*lenA-x*x),k=point(f.x+x,y),l=point(f.x+x,-y);
+      bounds=[-2.17,-1.48,2.49,2.09];
+      for(const [name,start,len] of [['A',-2,lenA],['B',-.52,lenB],['C',1.14,lenC]]){const p=point(start,1.7),q=point(start+len,1.7);points[name+'1']=p;points[name+'2']=q;S(p,q,'given');labels.push({name,p:mul(add(p,q),.5),dx:-4,dy:-9});}
+      if(i>=1){P('D',d,-15,14);P('F',f,-9,15);P('G',g,0,15);P('H',h,5,15);P('E',e,7,14);S(d,f,'built');S(f,g,'built');S(g,h,'built');S(h,e,'extension');}
+      if(i>=2&&i<=3){C(f,lenA,'circleA');C(g,lenC,'circleB');P('L',l,5,13);}
+      if(i>=2){P('K',k,5,-12);if(i>=3){S(k,f,i===4?'result':'built');S(k,g,i===4?'result':'built');}}
+      if(i===4){S(f,g,'result');measure=[['A',lenA],['KF',distance(k,f)],['B',lenB],['FG',distance(f,g)],['C',lenC],['KG',distance(k,g)]];}
+    }else if(id==='i-prop-23'){
+      const theta=length*100*Math.PI/180,cd=1.05,ce=.85;
+      const c=P('C',point(-2.05,-.38),-14,15),d=P('D',add(c,point(cd,0)),4,14),e=P('E',add(c,point(ce*Math.cos(theta),ce*Math.sin(theta))),5,-10);
+      const a=P('A',point(.78,-.38),-14,15),b=P('B',point(2.32,-.38),8,15),f=add(a,point(cd,0)),x=(ce*ce-distance(d,e)**2+cd*cd)/(2*cd),g=add(a,point(x,Math.sqrt(ce*ce-x*x)));
+      bounds=i===3?[-2.82,-2.17,3.61,1.62]:[-2.82,-.75,2.62,1.04];S(c,d,'given');S(c,e,'given');S(a,b,'given');A(d,c,e,'result');
+      if(i>=1)S(d,e,'built');
+      if(i>=2){P('F',f,-3,15);S(a,f,'built');}
+      if(i===3){C(a,ce,'circleA');C(f,distance(d,e),'circleB');}
+      if(i>=3){P('G',g,6,-11);S(a,g,'built');S(f,g,'built');}
+      if(i===4){A(f,a,g,'result');S(d,e,'result');S(f,g,'result');measure=[['CD',distance(c,d)],['AF',distance(a,f)],['CE',distance(c,e)],['AG',distance(a,g)],['DE',distance(d,e)],['FG',distance(f,g)],['∠DCE',angle(d,c,e),'°'],['∠FAG',angle(f,a,g),'°']];measurement='mixed';}
+    }else if(id==='i-prop-24'||id==='i-prop-25'){
+      const big=length*100*Math.PI/180,small=40*Math.PI/180,first=id==='i-prop-25'&&i===1?small:id==='i-prop-25'&&i===2?25*Math.PI/180:big;
+      const a=P('A',point(-2.0,-.4),-12,15),b=P('B',add(a,point(1.45,0)),5,15),c=P('C',add(a,point(.85*Math.cos(first),.85*Math.sin(first))),-7,-12);
+      const d=P('D',point(.35,-.4),-13,15),e=P('E',add(d,point(1.45,0)),6,15),f=P('F',add(d,point(.85*Math.cos(small),.85*Math.sin(small))),8,-8);
+      const g=add(d,point(.85*Math.cos(big),.85*Math.sin(big)));
+      bounds=[-2.79,-.78,2.07,.84];tri(a,b,c,'given');tri(d,e,f,'given');
+      A(b,a,c,'result',24);A(e,d,f,'built',23);
+      if(id==='i-prop-24'&&i>=1){P('G',g,-12,-12);S(d,g,'built');S(e,g,'built');S(f,g,'built');A(e,d,g,'result',33);}
+      if(id==='i-prop-24'&&i===2){S(b,c,'result');S(e,g,'result');S(a,b,'result');S(d,e,'result');S(a,c,'result');S(d,g,'result');}
+      if(id==='i-prop-24'&&i===3){A(d,f,g,'built',20);A(d,g,f,'built',22);A(e,f,g,'result',29);A(e,g,f,'result',34);}
+      if(id==='i-prop-24'&&i===4||id==='i-prop-25'&&i===3){S(b,c,'result');S(e,f,'built');measure=[['∠BAC',angle(b,a,c),'°'],['∠EDF',angle(e,d,f),'°'],['BC',distance(b,c)],['EF',distance(e,f)]];if(id==='i-prop-24'){S(e,g,'result');measure.push(['EG',distance(e,g)]);}measurement='mixed';}
+      if(id==='i-prop-25'&&i<3){S(b,c,i===2?'extension':'result');S(e,f,'result');}
 
     }
     return {id,index:i,length,steps:steps.length,points,lines,circles,labels,bounds,measure,measurement,arcs,fills,description:steps[i]};

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "0.1.4",
+  "contentVersion": "0.1.5",
   "published": [
     {
       "id": "euclid-elements",
       "path": "classics/euclid.json",
-      "scope": "Book I: Definitions 1–23; Postulates 1–5; Common Notions 1–9 (including editorial deletions); Propositions 1–20",
+      "scope": "Book I: Definitions 1–23; Postulates 1–5; Common Notions 1–9 (including editorial deletions); Propositions 1–25",
       "rights": "source-license-checked",
       "textReview": "digital-edition-checked",
       "translationReview": "editorial-draft"
