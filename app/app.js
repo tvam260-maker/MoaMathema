@@ -1,7 +1,12 @@
 'use strict';
 (() => {
-  const BUILD='0.111-20270101.1', KEY='moamathema.preferences.v1';
+  const BUILD='0.12-20270101.1', KEY='moamathema.preferences.v1';
   const GUIDE_KEY='moamathema.guide.progress.v1';
+  const CLASSIC_KEY='moamathema.classics.progress.v1';
+  const classicModes=['original','ko','en','both'];
+  const classicalWorks=window.MOA_CLASSICS?.schemaVersion===1&&Array.isArray(window.MOA_CLASSICS.works)?window.MOA_CLASSICS.works:[];
+  const classicById=new Map(classicalWorks.map(w=>[w.id,w]));
+  let classicPrefs={schema:1,mode:null,last:null},classicQuery='',classicKind='all';
   const guide=window.MOA_GUIDE?.schemaVersion===1?window.MOA_GUIDE:null;
   const chapters=Array.isArray(guide?.chapters)?guide.chapters:[];
   const chapterById=new Map(chapters.map(c=>[c.id,c]));
@@ -31,6 +36,11 @@
       if(Array.isArray(stored.read))guidePrefs.read=[...new Set(stored.read.filter(id=>chapterById.has(id)))];
     }
   }catch{}
+  try{
+    const saved=JSON.parse(localStorage.getItem(CLASSIC_KEY)||'null');
+    if(saved?.schema===1){if(classicModes.includes(saved.mode))classicPrefs.mode=saved.mode;if(classicById.has(saved.last?.work))classicPrefs.last={work:saved.last.work};}
+  }catch{}
+  function persistClassic(){try{localStorage.setItem(CLASSIC_KEY,JSON.stringify(classicPrefs));return true;}catch{return false;}}
   function persistGuide(){
     try{localStorage.setItem(GUIDE_KEY,JSON.stringify(guidePrefs));return true;}catch{return false;}
   }
@@ -46,7 +56,7 @@
   function btn(text,cls,fn){const b=el('button',cls,text);b.type='button';b.addEventListener('click',fn);return b;}
   function announce(text){message=text;notice.textContent=message;notice.hidden=false;clearTimeout(timer);timer=setTimeout(()=>{notice.hidden=true;message='';},5500);}
   function link(text,href,cls){const a=el('a',cls,text);a.href=href;return a;}
-  function route(){const hash=decodeSafe(location.hash.slice(1));return ['home','settings','guide',...areas].includes(hash)||hash.startsWith('guide-')&&chapterById.has(hash.slice(6))?hash:'home';}
+  function route(){const hash=decodeSafe(location.hash.slice(1));return ['home','settings','guide',...areas].includes(hash)||hash.startsWith('guide-')&&chapterById.has(hash.slice(6))||hash.startsWith('classic-')&&classicById.has(hash.slice(8))?hash:'home';}
   function decodeSafe(s){try{return decodeURIComponent(s);}catch{return '';}}
   function updateStatus(){
     $('connection-status').textContent=(navigator.onLine?T().networkOnline:T().networkOffline)+' · '+T()[offlineState];
@@ -73,7 +83,7 @@
     const copy=T()[id], a=link('', '#'+id,'area-card');a.dataset.area=id;
     const top=el('div','area-top');
     const symbol=el('span','symbol',copy.symbol);symbol.setAttribute('aria-hidden','true');
-    top.append(symbol,el('span','pending',T().pending));a.append(top,el('h3','',copy.title),el('p','',copy.desc),el('span','area-link',T().details+' →'));
+    const ready=id==='classics'&&classicalWorks.length>0;top.append(symbol,el('span',ready?'available':'pending',ready?T().classicAvailable:T().pending));a.append(top,el('h3','',copy.title),el('p','',copy.desc),el('span','area-link',(ready?T().classicOpen:T().details)+' →'));
     return a;
   }
   function filterGrid(){
@@ -102,6 +112,7 @@
     const lower=el('div','lower-grid'), reading=el('section','box'), install=el('section','box');
     reading.append(el('h2','',T().reading));
     const recent=chapterById.get(guidePrefs.last);
+    if(classicPrefs.last&&classicById.has(classicPrefs.last.work)){const w=classicById.get(classicPrefs.last.work);reading.append(el('p','',w.title[prefs.lang]),link(T().guideContinue,'#classic-'+w.id,'secondary button-link'));}
     if(recent){reading.append(el('p','',T().guideChapter(recent.number)+' · '+recent[prefs.lang].title),link(T().guideContinue,'#guide-'+recent.id,'secondary button-link'));}
     else reading.append(el('p','',T().readingEmpty));
     reading.append(el('p','',T().readingHelp));
@@ -274,10 +285,87 @@
     if(c.number<chapters.length){const next=chapters[c.number];nav.append(link(T().guideNext+' · '+next[prefs.lang].title+' →','#guide-'+next.id,'primary button-link'));}
     root.append(nav);screen.append(root);
   }
+  // Independent classical-text workspace. No remote request is made by the reader.
+  function classicMode(){return classicModes.includes(classicPrefs.mode)?classicPrefs.mode:prefs.translation;}
+  function classicRef(p){return (prefs.lang==='ko'?'제1권 ':'Book I · ')+(p.kind==='def'?T().classicDefinition:T().classicPostulate)+' '+p.number;}
+  function classicExternal(label,url){
+    if(!url||!url.startsWith('https'+':'+'//'))return null;
+    const a=link(label,url,'source-title');a.target='_blank';a.rel='noopener noreferrer';return a;
+  }
+  function renderClassics(){
+    const root=el('section','guide-index');root.append(link('← '+T().returnHome,'#home','back'),el('h1','',T().classics.title),el('p','setting-hint',T().classicIntro));
+    if(!classicalWorks.length){root.append(el('p','empty',T().classicUnavailable));screen.append(root);return;}
+    const grid=el('div','guide-grid classic-shelf');grid.id='classic-shelf';
+    for(const w of classicalWorks){
+      const a=link('','#classic-'+w.id,'guide-chapter-card');a.dataset.work=w.id;
+      a.append(el('span','guide-status',T().classicAvailable),el('h3','',w.title[prefs.lang]),el('p','',w.scope[prefs.lang]),el('p','',T().classicCount(w.passages.length)));grid.append(a);
+    }
+    root.append(grid);
+    if(classicPrefs.last&&classicById.has(classicPrefs.last.work)){
+      const recent=classicById.get(classicPrefs.last.work);root.append(link(T().guideContinue+' · '+recent.title[prefs.lang],'#classic-'+recent.id,'primary button-link classic-continue'));
+    }
+    root.append(el('p','setting-hint',T().classicMore),link(T().guideTitle,'#guide','guide-related-link'));screen.append(root);
+  }
+  function filterClassic(w){
+    const root=$('classic-passages'),count=$('classic-result-count');if(!root||!count)return;
+    const q=classicQuery.trim().normalize('NFKC').toLocaleLowerCase();
+    const matches=w.passages.filter(p=>(classicKind==='all'||p.kind===classicKind)&&(!q||[p.reference,classicRef(p),p.original,p.translation.ko,p.translation.en,p.title.ko,p.title.en].join(' ').normalize('NFKC').toLocaleLowerCase().includes(q)));
+    root.replaceChildren(...matches.map(p=>classicPassage(w,p)));count.textContent=T().classicCount(matches.length);
+    if(!matches.length)root.append(el('p','empty',T().classicNone));
+  }
+  function classicPassage(w,p){
+    const section=el('article','guide-section classic-passage');section.dataset.passage=p.id;
+    section.append(el('span','guide-kind',classicRef(p)),el('h2','classic-title',p.title[prefs.lang]));
+    const mode=classicMode(),grid=el('div','guide-section-grid'+(mode==='both'?' parallel':''));
+    const original=el('div','guide-language'),gr=el('p','classic-original',p.original);gr.setAttribute('lang',w.language);
+    original.append(el('span','guide-language-label',T().classicGreek),gr);
+    if(mode==='original'||mode==='both')grid.append(original);
+    if(mode!=='original'){
+      const langs=mode==='both'?[prefs.translation]:[mode];
+      for(const lang of langs){const body=el('div','guide-language');body.setAttribute('lang',lang);
+        body.append(el('span','guide-language-label',T().classicDraft+' · '+(lang==='ko'?'한국어':'English')),el('p','',p.translation[lang]));grid.append(body);}
+    }
+    section.append(grid);
+    const note=el('details','classic-note');note.append(el('summary','',T().classicNote),el('p','',p.note[prefs.lang]));section.append(note);
+    const cite=el('div','guide-citations');cite.append(el('span','',T().guideSource+': '+p.reference));const a=classicExternal(T().classicSource,p.source);if(a)cite.append(a);section.append(cite);
+    return section;
+  }
+  function renderClassicWork(id){
+    const w=classicById.get(id);if(!w){renderClassics();return;}
+    if(classicPrefs.last?.work!==id){classicPrefs.last={work:id};persistClassic();}
+    const root=el('article','guide-reader classic-reader');root.append(link('← '+T().classics.title,'#classics','back'));
+    const head=el('div','guide-reader-header');head.append(el('span','guide-status',T().classicAvailable),el('h1','',w.title[prefs.lang]),el('p','guide-subtitle',w.scope[prefs.lang]));root.append(head);
+    const notice=el('div','status-panel guide-review');notice.append(el('strong','',T().classicDraft),el('p','',T().classicReview));root.append(notice);
+    const info=el('details','box classic-edition');info.append(el('summary','',T().classicEdition),el('p','',w.edition),el('p','',w.sourceProvider),el('p','',T().classicLicenseNote));
+    for(const [label,url] of [[T().classicSource,w.passages[0].source],['Perseus Digital Library',w.sourceHome],['XML · PerseusDL',w.sourceRepo],[w.sourceLicense,w.sourceLicenseUrl]]){const a=classicExternal(label,url);if(a)info.append(a);}
+    root.append(info);
+    const toolbar=el('div','guide-reader-toolbar');const g=el('div','guide-mode');g.setAttribute('role','group');g.setAttribute('aria-label',T().guideMode);
+    const mode=classicMode();
+    for(const [value,label] of [['original',T().classicGreek],['ko',T().guideKo],['en',T().guideEn],['both',T().classicCompare]]){
+      const b=btn(label,'secondary',()=>{classicPrefs.mode=value;const ok=persistClassic();render();$('classic-mode-'+value)?.focus();if(!ok)announce(T().storeFail);});
+      b.id='classic-mode-'+value;b.setAttribute('aria-pressed',String(mode===value));g.append(b);
+    }
+    toolbar.append(g);root.append(toolbar);
+    if(mode==='both'){
+      const row=el('div','classic-compare-settings');const label=el('label','',T().classicCompareLanguage);label.htmlFor='classic-compare-lang';
+      const select=el('select');select.id='classic-compare-lang';for(const v of ['ko','en']){const opt=el('option','',v==='ko'?T().guideKo:T().guideEn);opt.value=v;opt.selected=prefs.translation===v;select.append(opt);}
+      select.addEventListener('change',()=>{if(allowed.translation.includes(select.value)){prefs.translation=select.value;const ok=persist();render();$('classic-compare-lang')?.focus();if(!ok)announce(T().storeFail);}});
+      row.append(label,select);root.append(row);
+    }
+    const controls=el('div','section-heading');const filter=el('select');filter.id='classic-kind';filter.setAttribute('aria-label',T().classicFilter);
+    for(const [v,t] of [['all',T().classicAll],['def',T().classicDefinition],['post',T().classicPostulate]]){const o=el('option','',t);o.value=v;o.selected=v===classicKind;filter.append(o);}
+    filter.addEventListener('change',()=>{classicKind=filter.value;filterClassic(w);});
+    const search=el('div','search'),input=el('input'),lab=el('label','',T().classicSearch);lab.htmlFor='classic-search';input.id='classic-search';input.type='search';input.placeholder=T().classicSearch;input.autocomplete='off';input.value=classicQuery;
+    input.addEventListener('input',()=>{classicQuery=input.value;filterClassic(w);});
+    search.append(lab,input,btn(T().clear,'',()=>{classicQuery='';input.value='';filterClassic(w);input.focus();}));controls.append(filter,search);root.append(controls);
+    const count=el('p','count','');count.id='classic-result-count';count.setAttribute('role','status');const body=el('div');body.id='classic-passages';root.append(count,body);
+    root.append(link(T().classicRelated,'#guide-proof','guide-related-link'),link(T().classics.title,'#classics','secondary button-link classic-continue'));screen.append(root);filterClassic(w);
+  }
+
   function render(){
     const r=route();screen.replaceChildren();
     document.querySelectorAll('[data-route]').forEach(a=>{if(a.dataset.route===r||(a.dataset.route==='guide'&&r.startsWith('guide-')))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
-    if(r==='settings')renderSettings();else if(r==='guide')renderGuide();else if(r.startsWith('guide-'))renderGuideChapter(r.slice(6));else if(areas.includes(r))renderDetail(r);else renderHome();
+    if(r==='settings')renderSettings();else if(r==='guide')renderGuide();else if(r.startsWith('guide-'))renderGuideChapter(r.slice(6));else if(r==='classics')renderClassics();else if(r.startsWith('classic-'))renderClassicWork(r.slice(8));else if(areas.includes(r))renderDetail(r);else renderHome();
     refreshOfflineUI();
   }
   async function installApp(){

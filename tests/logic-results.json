@@ -1,5 +1,5 @@
 {
-  "build": "0.111-20270101.1",
+  "build": "0.12-20270101.1",
   "environment": "Node.js v24.24.0",
   "scope": "static and simulated DOM; not a real browser",
   "results": [
@@ -61,7 +61,7 @@
     {
       "id": "CT-01",
       "result": "PASS",
-      "observed": "콘텐츠의 승인·배포 레코드 0건"
+      "observed": "허용된 고전 발췌만 카탈로그에 포함"
     },
     {
       "id": "SW-STATIC-01",
@@ -76,7 +76,7 @@
     {
       "id": "SW-STATIC-02",
       "result": "PASS",
-      "observed": "명시적 캐시 범위·9개 파일의 SHA-256·기존 캐시 미삭제"
+      "observed": "명시적 캐시 범위·10개 파일의 SHA-256·기존 캐시 미삭제"
     },
     {
       "id": "UI-LOGIC-07",
@@ -127,6 +127,31 @@
       "id": "GUIDE-08",
       "result": "PASS",
       "observed": "모든 인용 출처 ID 허용 및 12개 양언어 표 데이터 대응"
+    },
+    {
+      "id": "CL-01",
+      "result": "PASS",
+      "observed": "서가 및 정의 7개·공준 4개·고전 초고 표시"
+    },
+    {
+      "id": "CL-02",
+      "result": "PASS",
+      "observed": "그리스어 원문·한글·영어·대조 전환과 독립 UI"
+    },
+    {
+      "id": "CL-03",
+      "result": "PASS",
+      "observed": "그리스어 및 번역 검색과 공준 필터"
+    },
+    {
+      "id": "CL-04",
+      "result": "PASS",
+      "observed": "고전 전용 키 보존 및 모드 복원"
+    },
+    {
+      "id": "CL-05",
+      "result": "PASS",
+      "observed": "각 발췌 고유 ID·출전·저자·판본·데이터 조건 검증"
     },
     {
       "id": "SW-UI-01",

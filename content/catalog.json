@@ -1,6 +1,15 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "0.0.0",
-  "published": [],
-  "description": "v0.10: no classical or modern learning content has been approved or distributed."
+  "contentVersion": "0.1.0",
+  "published": [
+    {
+      "id": "euclid-elements",
+      "path": "classics/euclid.json",
+      "scope": "Book I, Definitions 1–7; Postulates 1–4",
+      "rights": "source-license-checked",
+      "textReview": "digital-edition-checked",
+      "translationReview": "editorial-draft"
+    }
+  ],
+  "description": "Research preview: verified online-edition excerpts only; translations and notes are editorial drafts."
 }

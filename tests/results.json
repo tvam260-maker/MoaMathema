@@ -1,7 +1,1 @@
-{
-  "build": "0.111-20270101.1",
-  "engine": "Chromium headless",
-  "status": "BLOCKED",
-  "reason": "Chromium wrapper exists but browser binary is missing; Playwright could not start. Actual rendering, touch, installation and browser offline tests remain unexecuted.",
-  "results": []
-}
+{"build":"0.12-20270101.1","engine":"Chromium headless","status":"BLOCKED","reason":"Chromium wrapper exists, underlying /usr/lib/chromium/chromium executable missing. Full browser regression and real smartphone install/offline tests pending.","results":[]}

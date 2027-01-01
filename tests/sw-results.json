@@ -1,12 +1,12 @@
 {
-  "build": "0.111-20270101.1",
+  "build": "0.12-20270101.1",
   "environment": "Node.js v24.24.0",
   "scope": "Service worker and Cache API test doubles with real SHA-256",
   "results": [
     {
       "id": "SW-MOCK-01",
       "result": "PASS",
-      "observed": "9개 자산 SHA-256 일치 후 설치 완료"
+      "observed": "10개 자산 SHA-256 일치 후 설치 완료"
     },
     {
       "id": "SW-MOCK-02",
@@ -87,6 +87,16 @@
       "id": "SW-MOCK-17",
       "result": "PASS",
       "observed": "검증되지 않은 입문서 데이터는 혼합 빌드 설치 거부"
+    },
+    {
+      "id": "SW-MOCK-18",
+      "result": "PASS",
+      "observed": "고전 데이터의 오프라인 읽기 파일 보존"
+    },
+    {
+      "id": "SW-MOCK-19",
+      "result": "PASS",
+      "observed": "고전 데이터 혼합 빌드 설치 거부"
     }
   ]
 }

@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "0.1.0",
+  "works": [
+    {
+      "id": "euclid-elements",
+      "title": {
+        "ko": "유클리드 《원론》",
+        "en": "Euclid — Elements"
+      },
+      "author": {
+        "ko": "유클리드",
+        "en": "Euclid"
+      },
+      "scope": {
+        "ko": "제1권 정의 1–7 및 공준 1–4 발췌 (전문 아님)",
+        "en": "Book I, selected definitions 1–7 and postulates 1–4 (not the complete book)"
+      },
+      "language": "grc",
+      "edition": "Euclid. Euclidis Opera omnia, Vol. 1, ed. J. L. Heiberg. Leipzig: Teubner, 1883.",
+      "sourceProvider": "Perseus Digital Library, Tufts University (Perseus 3.0)",
+      "sourceHome": "https://www.perseus.tufts.edu/",
+      "sourceRepo": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/HEAD/data/tlg1799/tlg001/tlg1799.tlg001.perseus-grc2.xml",
+      "sourceLicense": "CC BY-SA 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceChanges": "Selected excerpts, passage identifiers and formatting added; Greek wording unchanged from the online edition.",
+      "originalReview": "digital-edition-checked",
+      "translationReview": "AI-assisted editorial draft; specialist review pending",
+      "rights": "source-license-checked",
+      "passages": [
+        {
+          "id": "i-def-1",
+          "kind": "def",
+          "number": 1,
+          "reference": "I.def.1",
+          "title": {
+            "ko": "점",
+            "en": "Point"
+          },
+          "original": "σημεῖόν ἐστιν, οὗ μέρος οὐθέν.",
+          "translation": {
+            "ko": "점은 부분이 없는 것이다.",
+            "en": "A point is something that has no part."
+          },
+          "note": {
+            "ko": "현대 공리계에서 점은 흔히 기본 대상으로 다루며, 이 설명만으로 모든 성질을 도출할 수는 없다.",
+            "en": "In modern axiom systems points are often primitive objects; this description alone does not determine all their properties."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.def.1/"
+        },
+        {
+          "id": "i-def-2",
+          "kind": "def",
+          "number": 2,
+          "reference": "I.def.2",
+          "title": {
+            "ko": "선",
+            "en": "Line"
+          },
+          "original": "γραμμὴ δὲ μῆκος ἀπλατές.",
+          "translation": {
+            "ko": "선은 폭이 없는 길이이다.",
+            "en": "A line is length without width."
+          },
+          "note": {
+            "ko": "폭 없는 이상적 대상과 종이에 그린 두께 있는 흔적을 구별한다.",
+            "en": "Distinguish the ideal object without width from the visible mark drawn on paper."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.def.2/"
+        },
+        {
+          "id": "i-def-3",
+          "kind": "def",
+          "number": 3,
+          "reference": "I.def.3",
+          "title": {
+            "ko": "선의 끝",
+            "en": "Ends of a line"
+          },
+          "original": "γραμμῆς δὲ πέρατα σημεῖα.",
+          "translation": {
+            "ko": "선의 양 끝은 점이다.",
+            "en": "The ends of a line are points."
+          },
+          "note": {
+            "ko": "현대 기하에서는 끝점이 있는 선분과 양방향으로 무한히 뻗는 직선을 구별한다. 모든 현대적 선이 끝점을 갖는다는 명제는 아니다.",
+            "en": "Modern geometry distinguishes a segment with endpoints from a line extending without bound in both directions. This is not a claim that every modern line has endpoints."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.def.3/"
+        },
+        {
+          "id": "i-def-4",
+          "kind": "def",
+          "number": 4,
+          "reference": "I.def.4",
+          "title": {
+            "ko": "직선",
+            "en": "Straight line"
+          },
+          "original": "εὐθεῖα γραμμή ἐστιν, ἥτις ἐξ ἴσου τοῖς ἐφʼ ἑαυτῆς σημείοις κεῖται.",
+          "translation": {
+            "ko": "직선은 그 위의 점들과 관련하여 고르게 놓인 선이다.",
+            "en": "A straight line is one lying evenly in relation to the points upon it."
+          },
+          "note": {
+            "ko": "‘고르게’라는 표현은 고대의 기술이다. 현대적 거리 최소나 좌표 방정식은 별도의 구조와 조건을 요구한다.",
+            "en": "The expression ‘evenly’ belongs to the ancient description. Modern metric minimization or coordinate equations require additional structure and conditions."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.def.4/"
+        },
+        {
+          "id": "i-def-5",
+          "kind": "def",
+          "number": 5,
+          "reference": "I.def.5",
+          "title": {
+            "ko": "면",
+            "en": "Surface"
+          },
+          "original": "ἐπιφάνεια δέ ἐστιν, ὃ μῆκος καὶ πλάτος μόνον ἔχει.",
+          "translation": {
+            "ko": "면은 길이와 폭만을 가진 것이다.",
+            "en": "A surface is something having only length and width."
+          },
+          "note": {
+            "ko": "면을 곧바로 평면과 동일시할 수는 없다. 곡면도 현대 기하에서 다룬다.",
+            "en": "A surface need not be a plane; modern geometry also studies curved surfaces."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.def.5/"
+        },
+        {
+          "id": "i-def-6",
+          "kind": "def",
+          "number": 6,
+          "reference": "I.def.6",
+          "title": {
+            "ko": "면의 경계",
+            "en": "Boundary of a surface"
+          },
+          "original": "ἐπιφανείας δὲ πέρατα γραμμαί.",
+          "translation": {
+            "ko": "면의 경계는 선이다.",
+            "en": "The boundaries of a surface are lines."
+          },
+          "note": {
+            "ko": "현대 위상수학에서는 경계가 없는 표면도 다룬다. 고대의 정의와 현대적 일반화를 구별한다.",
+            "en": "Modern topology includes surfaces with no boundary. The ancient description and modern generalization are distinct."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.def.6/"
+        },
+        {
+          "id": "i-def-7",
+          "kind": "def",
+          "number": 7,
+          "reference": "I.def.7",
+          "title": {
+            "ko": "평면",
+            "en": "Plane surface"
+          },
+          "original": "ἐπίπεδος ἐπιφάνειά ἐστιν, ἥτις ἐξ ἴσου ταῖς ἐφʼ ἑαυτῆς εὐθείαις κεῖται.",
+          "translation": {
+            "ko": "평면은 그 위의 직선들과 관련하여 고르게 놓인 면이다.",
+            "en": "A plane surface is a surface lying evenly in relation to the straight lines upon it."
+          },
+          "note": {
+            "ko": "평면의 현대적 공리적·좌표적 구성은 이 언어적 설명과 동일한 정의가 아니다.",
+            "en": "Modern axiomatic or coordinate constructions of planes are not identical to this verbal description."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.def.7/"
+        },
+        {
+          "id": "i-post-1",
+          "kind": "post",
+          "number": 1,
+          "reference": "I.post.1",
+          "title": {
+            "ko": "직선 긋기",
+            "en": "Drawing a straight line"
+          },
+          "original": "Ἠιτήσθω ἀπὸ παντὸς σημείου ἐπὶ πᾶν σημεῖον εὐθεῖαν γραμμὴν ἀγαγεῖν.",
+          "translation": {
+            "ko": "어느 점에서 어느 점으로든 직선을 그을 수 있다고 요청하자.",
+            "en": "Let it be required that a straight line may be drawn from any point to any point."
+          },
+          "note": {
+            "ko": "존재를 요청하는 공준이지, 이 문장 단독으로 유일성을 명시한 것은 아니다.",
+            "en": "The postulate requests existence; this sentence does not explicitly assert uniqueness."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.post.1/"
+        },
+        {
+          "id": "i-post-2",
+          "kind": "post",
+          "number": 2,
+          "reference": "I.post.2",
+          "title": {
+            "ko": "직선 연장",
+            "en": "Extending a straight line"
+          },
+          "original": "καὶ πεπερασμένην εὐθεῖαν κατὰ τὸ συνεχὲς ἐπʼ εὐθείας ἐκβαλεῖν.",
+          "translation": {
+            "ko": "또 유한한 직선을 연속하여 곧게 연장할 수 있다고 하자.",
+            "en": "And let a finite straight line be extended continuously in a straight direction."
+          },
+          "note": {
+            "ko": "현대적 표현에서는 선분과 직선을 구별한다. 연장 요청과 무한 전체의 구성은 별개이다.",
+            "en": "In modern terminology we distinguish segments and lines. The permission to extend is distinct from constructing an entire infinite object."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.post.2/"
+        },
+        {
+          "id": "i-post-3",
+          "kind": "post",
+          "number": 3,
+          "reference": "I.post.3",
+          "title": {
+            "ko": "원 긋기",
+            "en": "Drawing a circle"
+          },
+          "original": "καὶ παντὶ κέντρῳ καὶ διαστήματι κύκλον γράφεσθαι.",
+          "translation": {
+            "ko": "또 임의의 중심과 임의의 거리로 원을 그릴 수 있다고 하자.",
+            "en": "And let a circle be drawn with any center and any distance."
+          },
+          "note": {
+            "ko": "보통의 현대 유클리드 평면에서는 양의 반지름을 가진 원을 생각한다. 반지름 0의 퇴화 경우는 따로 구별한다.",
+            "en": "In the usual modern Euclidean plane a circle has positive radius; the degenerate zero-radius case is treated separately."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.post.3/"
+        },
+        {
+          "id": "i-post-4",
+          "kind": "post",
+          "number": 4,
+          "reference": "I.post.4",
+          "title": {
+            "ko": "직각의 같음",
+            "en": "Equality of right angles"
+          },
+          "original": "καὶ πάσας τὰς ὀρθὰς γωνίας ἴσας ἀλλήλαις εἶναι.",
+          "translation": {
+            "ko": "또 모든 직각은 서로 같다고 하자.",
+            "en": "And let all right angles be equal to one another."
+          },
+          "note": {
+            "ko": "각의 크기 비교를 가능하게 하는 공준이다. 90도는 현대 각도 단위로 나타낸 값이다.",
+            "en": "This postulate establishes equality among right angles. Ninety degrees is the value in a modern angle unit."
+          },
+          "source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1799.tlg001.perseus-grc2/number:1.post.4/"
+        }
+      ]
+    }
+  ]
+}

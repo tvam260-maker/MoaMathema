@@ -12,7 +12,7 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(app)))
 threading.Thread(target=server.serve_forever,daemon=True).start()
 origin=f'http://127.0.0.1:{server.server_port}'
-paths=['index.html','app.js','styles.css','locales.js','guide-data.js','sw.js','manifest.webmanifest','assets/icon-192.png','assets/icon-512.png','assets/icon-maskable-512.png']
+paths=['index.html','app.js','styles.css','locales.js','guide-data.js','classics-data.js','sw.js','manifest.webmanifest','assets/icon-192.png','assets/icon-512.png','assets/icon-maskable-512.png']
 for p in paths:
     try:
         with urllib.request.urlopen(origin+'/'+p) as res:
@@ -41,7 +41,7 @@ for name,t in [('light',light),('dark',dark)]:
     for fg,bg in [('ink','bg'),('muted','surface'),('ink','soft'),('primary','surface'),('hero-ink','hero')]:
         ratio=contrast(t[fg],t[bg])
         record(f'COLOR-{name}-{fg}-{bg}',f'{name} {fg}/{bg}: {ratio:.2f}:1 (정의된 색상 쌍만 검사)',ratio>=4.5)
-(root/'tests'/'packaging-results.json').write_text(json.dumps({'build':'0.111-20270101.1','scope':'HTTP byte checks, preview hash, declared CSS text color pairs; not browser rendering','results':checks},ensure_ascii=False,indent=2))
+(root/'tests'/'packaging-results.json').write_text(json.dumps({'build':'0.12-20270101.1','scope':'HTTP byte checks, preview hash, declared CSS text color pairs; not browser rendering','results':checks},ensure_ascii=False,indent=2))
 for r in checks:print(r['result'],r['id'],r['observed'])
 passed=sum(r['result']=='PASS' for r in checks);print(f'{passed}/{len(checks)} passed')
 raise SystemExit(0 if passed==len(checks) else 1)

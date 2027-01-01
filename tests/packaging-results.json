@@ -1,5 +1,5 @@
 {
-  "build": "0.111-20270101.1",
+  "build": "0.12-20270101.1",
   "scope": "HTTP byte checks, preview hash, declared CSS text color pairs; not browser rendering",
   "results": [
     {
@@ -26,6 +26,11 @@
       "id": "HTTP-guide-data.js",
       "result": "PASS",
       "observed": "HTTP 200 및 파일 바이트 일치: guide-data.js"
+    },
+    {
+      "id": "HTTP-classics-data.js",
+      "result": "PASS",
+      "observed": "HTTP 200 및 파일 바이트 일치: classics-data.js"
     },
     {
       "id": "HTTP-sw.js",

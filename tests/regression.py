@@ -26,7 +26,7 @@ def run():
       page.goto(url);page.wait_for_selector('.area-card')
       check('UI-01a','한국어 기본 화면 및 8개 계획 카드',page.locator('.area-card').count()==8 and page.locator('html').get_attribute('lang')=='ko')
       # ensure all cards clearly marked pending
-      check('CT-01a','8개 모두 준비 중이며 실제 고전/문제/답변 없음',page.locator('.area-card .pending').all_text_contents()==['준비 중']*8)
+      check('CT-01a','고전 발췌 1개 분야 열람, 나머지 7개 분야 준비 중',page.locator('.area-card .pending').all_text_contents()==['준비 중']*7 and page.locator('.area-card .available').count()==1)
       page.screenshot(path=str(ROOT/'tests'/'desktop-preview.png'),full_page=True)
       page.locator('#open-guide').click();page.wait_for_url('**/#guide')
       check('GUIDE-BR-01','12장 목차 및 편집 초고 표시',page.locator('.guide-chapter-card').count()==12 and '초고' in page.locator('.guide-review').inner_text())
@@ -49,7 +49,19 @@ def run():
       page.get_by_role('button',name='Clear',exact=True).click()
       check('UI-01e','검색 지우기 8개 복원',page.locator('.area-card').count()==8)
       page.locator('[data-area=classics]').click();page.wait_for_url('**/#classics')
-      check('UI-01f','계획 상세 이동·상태와 v0.12 표시',page.locator('h1').inner_text()=='Classics' and 'v0.12' in page.locator('.detail').inner_text())
+      check('UI-01f','고전 서가 1종 이동',page.locator('h1').inner_text()=='Classics' and page.locator('[data-work=euclid-elements]').count()==1)
+      page.locator('[data-work=euclid-elements]').click();page.wait_for_url('**/#classic-euclid-elements')
+      check('CL-BR-01','발췌 11개와 초고 표시',page.locator('.classic-passage').count()==11 and 'Draft translation' in page.locator('.guide-review').inner_text())
+      page.locator('#classic-mode-both').click()
+      check('CL-BR-02','그리스어 원문 및 대조 번역',page.locator('[lang=grc]').count()==11)
+      page.locator('#classic-compare-lang').select_option('en')
+      check('CL-BR-03','대조 번역 영어 전환',page.locator('.guide-language[lang=en]').count()==11)
+      page.locator('#classic-kind').select_option('post')
+      check('CL-BR-04','공준 4건 필터',page.locator('.classic-passage').count()==4)
+      page.locator('#classic-kind').select_option('all')
+      page.locator('#classic-search').fill('σημεῖόν')
+      check('CL-BR-05','그리스어 본문 검색',page.locator('.classic-passage').count()==1)
+      page.locator('a.back').click();page.wait_for_url('**/#classics')
       page.get_by_role('link',name='← Back to Home').click();page.wait_for_url('**/#home')
       check('UI-01g','홈 복귀',page.locator('.area-card').count()==8)
       page.locator('[data-route=settings]').click();page.wait_for_url('**/#settings')
@@ -64,7 +76,7 @@ def run():
       page.wait_for_function("navigator.serviceWorker.controller !== null",timeout=20000)
       page.wait_for_function("document.getElementById('connection-status').textContent.includes('준비 완료')",timeout=15000)
       cache_info=page.evaluate("""async()=>{const keys=await caches.keys();const c=await caches.open(keys.find(k=>k.startsWith('moamathema-shell:')));return (await c.keys()).length}""")
-      check('SW-01a',f'서비스 워커 제어·캐시 항목 {cache_info}개',cache_info==9 and '준비 완료' in page.locator('#connection-status').inner_text())
+      check('SW-01a',f'서비스 워커 제어·캐시 항목 {cache_info}개',cache_info==10 and '준비 완료' in page.locator('#connection-status').inner_text())
       manifest=page.evaluate("async()=>await (await fetch('./manifest.webmanifest')).json()")
       check('SW-01b','manifest scope/start_url/아이콘 3종',manifest['scope']=='./' and manifest['display']=='standalone' and len(manifest['icons'])==3)
       # Deliberately evict a shell file in this isolated test profile and verify explicit repair.
@@ -113,7 +125,7 @@ def run():
       check('SW-01f','file:// 미리보기 정상, 설치 불가 안내',filepage.locator('.area-card').count()==8 and '설치할 수 없습니다' in filepage.locator('#install-help').inner_text())
       # direct check no unapproved contents
       content=json.loads((ROOT/'content'/'catalog.json').read_text())
-      check('CT-01b','콘텐츠 스키마 v1, 배포 레코드 0건',content['schemaVersion']==1 and content['published']==[])
+      check('CT-01b','콘텐츠 스키마 v1, 승인된 디지털 발췌 1종',content['schemaVersion']==1 and len(content['published'])==1 and content['published'][0]['id']=='euclid-elements')
       browser.close()
     server.shutdown()
   return results
@@ -123,6 +135,6 @@ if __name__=='__main__':
         results.append({'id':'RUNTIME','result':'FAIL','observed':repr(e)})
         raise
     finally:
-        (ROOT/'tests'/'results.json').write_text(json.dumps({'build':'0.111-20270101.1','engine':'Chromium headless','results':results},ensure_ascii=False,indent=2))
+        (ROOT/'tests'/'results.json').write_text(json.dumps({'build':'0.12-20270101.1','engine':'Chromium headless','results':results},ensure_ascii=False,indent=2))
         print(f"{sum(x['result']=='PASS' for x in results)}/{len(results)} checks passed",flush=True)
     sys.exit(0 if all(x['result']=='PASS' for x in results) else 1)
