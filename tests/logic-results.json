@@ -1,5 +1,5 @@
 {
-  "build": "0.122-20270101.2",
+  "build": "0.123-20270101.1",
   "environment": "Node.js v24.24.0",
   "scope": "static and simulated DOM; not a real browser",
   "results": [
@@ -131,7 +131,7 @@
     {
       "id": "CL-01",
       "result": "PASS",
-      "observed": "서가 및 제1권 발췌 40개·고전 초고 표시"
+      "observed": "서가 및 제1권 발췌 47개·고전 초고 표시"
     },
     {
       "id": "CL-02",
@@ -196,7 +196,7 @@
     {
       "id": "GEO-04",
       "result": "PASS",
-      "observed": "모든 915개 단계·길이 조합의 유한 좌표·도형 범위·관련 출전·양언어"
+      "observed": "모든 2806개 단계·길이 조합의 유한 좌표·도형 범위·관련 출전·양언어"
     },
     {
       "id": "GEO-05",
@@ -211,7 +211,7 @@
     {
       "id": "CON-UI-01",
       "result": "PASS",
-      "observed": "명제 패널 3개, 각 버튼 및 캔버스에 의미 있는 안내"
+      "observed": "명제 패널 10개, 각 버튼 및 캔버스에 의미 있는 안내"
     },
     {
       "id": "CON-UI-02",
@@ -227,6 +227,46 @@
       "id": "CON-UI-04",
       "result": "PASS",
       "observed": "Canvas 미지원 환경에서 단계 텍스트·버튼은 계속 작동"
+    },
+    {
+      "id": "GEO-07",
+      "result": "PASS",
+      "observed": "I.4 포개기 및 SAS: 61개 입력에서 대응 변·각·꼭짓점 일치"
+    },
+    {
+      "id": "GEO-08",
+      "result": "PASS",
+      "observed": "I.5 이등변삼각형: 보조선과 내각·외각의 같음"
+    },
+    {
+      "id": "GEO-09",
+      "result": "PASS",
+      "observed": "I.6 귀류: 실제 이등변 예와 성립하지 않는 가정의 구별"
+    },
+    {
+      "id": "GEO-10",
+      "result": "PASS",
+      "observed": "I.7 같은 쪽 후보의 모순 및 반대쪽 교점"
+    },
+    {
+      "id": "GEO-11",
+      "result": "PASS",
+      "observed": "I.8 SSS: 대응 변과 각 일치, 가상 후보 불일치"
+    },
+    {
+      "id": "GEO-12",
+      "result": "PASS",
+      "observed": "I.9 각 이등분: 65–125도 내 원각·정삼각형·두 반각 검산"
+    },
+    {
+      "id": "GEO-13",
+      "result": "PASS",
+      "observed": "I.10 선분 이등분: 61개 길이에서 정삼각형·중점·동일각"
+    },
+    {
+      "id": "CON-UI-05",
+      "result": "PASS",
+      "observed": "각도 슬라이더·각호 렌더러·영어 단위와 설명"
     },
     {
       "id": "SW-UI-01",

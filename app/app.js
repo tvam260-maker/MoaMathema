@@ -1,6 +1,6 @@
 'use strict';
 (() => {
-  const BUILD='0.122-20270101.2', KEY='moamathema.preferences.v1';
+  const BUILD='0.123-20270101.1', KEY='moamathema.preferences.v1';
   const GUIDE_KEY='moamathema.guide.progress.v1';
   const CLASSIC_KEY='moamathema.classics.progress.v1';
   const classicModes=['original','ko','en','both'];
@@ -350,9 +350,11 @@
     const [x0,y0,x1,y1]=model.bounds,k=Math.min((W-44)/(x1-x0),(H-40)/(y1-y0));
     const px=p=>({x:W/2+(p.x-(x0+x1)/2)*k,y:H/2-(p.y-(y0+y1)/2)*k});
     ctx.lineCap='round';ctx.lineJoin='round';
+    for(const fill of model.fills||[]){const v=fill.vertices.map(px);ctx.beginPath();ctx.fillStyle=color[fill.style]+'26';ctx.moveTo(v[0].x,v[0].y);for(const p of v.slice(1))ctx.lineTo(p.x,p.y);ctx.lineTo(v[0].x,v[0].y);ctx.fill();}
     for(const c of model.circles){const p=px(c.center);ctx.beginPath();ctx.strokeStyle=color[c.style];ctx.lineWidth=1.6;ctx.setLineDash(c.style==='circleA'?[7,5]:[2,5]);ctx.arc(p.x,p.y,c.r*k,0,Math.PI*2);ctx.stroke();}
     for(const line of model.lines){const a=px(line.a),b=px(line.b);ctx.beginPath();ctx.strokeStyle=color[line.style];ctx.lineWidth=line.style==='result'?4.3:line.style==='extension'?1.5:2.7;ctx.setLineDash(line.style==='extension'?[6,5]:[]);ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}
     ctx.setLineDash([]);
+    for(const arc of model.arcs||[]){const a=px(arc.a),v=px(arc.v),b=px(arc.b),start=Math.atan2(a.y-v.y,a.x-v.x),end=Math.atan2(b.y-v.y,b.x-v.x),delta=(end-start+3*Math.PI)%(2*Math.PI)-Math.PI;ctx.beginPath();ctx.strokeStyle=color[arc.style];ctx.lineWidth=2.4;ctx.arc(v.x,v.y,arc.r,start,start+delta,delta<0);ctx.stroke();}
     for(const p of Object.values(model.points)){const v=px(p);ctx.fillStyle=color.ink;ctx.beginPath();ctx.arc(v.x,v.y,3.0,0,Math.PI*2);ctx.fill();}
     ctx.font='700 17px system-ui,sans-serif';ctx.textBaseline='middle';ctx.lineWidth=4;ctx.strokeStyle=color.bg;ctx.fillStyle=color.ink;
     for(const label of model.labels){const p=px(label.p),x=p.x+label.dx,y=p.y+label.dy;ctx.strokeText(label.name,x,y);ctx.fillText(label.name,x,y);}
@@ -362,7 +364,7 @@
     const api=window.MOA_CONSTRUCTIONS;
     if(!api?.catalog[p.id])return null;
     const model=api.catalog[p.id],state=diagramPositions.get(p.id)||{step:0,length:api.initial};
-    diagramPositions.set(p.id,state);
+    diagramPositions.set(p.id,state);const isAngle=api.control(p.id)==='angle';
     const section=el('section','construction-panel');section.dataset.diagram=p.id;
     const heading=el('h3','classic-part-title construction-heading',T().constructionTitle),sub=el('p','setting-hint construction-notice',T().constructionNotice);
     const canvas=el('canvas','construction-canvas');canvas.setAttribute('role','img');canvas.id='diagram-'+p.id;canvas.width=880;canvas.height=720;
@@ -371,7 +373,7 @@
     text.append(explanation,refs,measure,fallback);
     const control=el('div','construction-control'),prev=btn('← '+T().constructionPrev,'secondary',()=>change(-1)),next=btn(T().constructionNext+' →','primary',()=>change(1)),reset=btn(T().constructionReset,'secondary',()=>{state.step=0;state.length=api.initial;update();});
     prev.id='diagram-prev-'+p.id;next.id='diagram-next-'+p.id;reset.id='diagram-reset-'+p.id;
-    const rangeBox=el('div','construction-range'),label=el('label','',T().constructionLength),range=el('input'),value=el('output','construction-value');
+    const rangeBox=el('div','construction-range'),label=el('label','',isAngle?T().constructionAngle:T().constructionLength),range=el('input'),value=el('output','construction-value');
     range.id='diagram-length-'+p.id;label.htmlFor=range.id;range.type='range';range.min=String(api.min);range.max=String(api.max);range.step='5';range.value=String(state.length);value.setAttribute('for',range.id);
     range.addEventListener('input',()=>{state.length=Number(range.value);update();});
     const change=d=>{state.step=Math.max(0,Math.min(model.length-1,state.step+d));update();};
@@ -380,10 +382,10 @@
       status.textContent=T().constructionStep(g.index+1,g.steps)+' · '+desc.title[prefs.lang];
       explanation.textContent=desc.text[prefs.lang];
       refs.textContent=T().constructionRefs+': '+desc.refs.join(' · ');
-      const numeric=g.measure.map(([n,v])=>n+' = '+v.toFixed(2));
-      measure.hidden=!numeric.length;measure.textContent=numeric.length?T().constructionNumerical+': '+numeric.join(' · '):'';
-      range.value=String(state.length);value.textContent=g.length.toFixed(2);
-      range.setAttribute('aria-valuetext',g.length.toFixed(2)+' '+T().constructionUnits);
+      const numeric=g.measure.map(([n,v,unit=''])=>n+' = '+v.toFixed(2)+unit),measurement=g.measurement==='angle'?T().constructionNumericalAngle:g.measurement==='mixed'?T().constructionNumericalMixed:T().constructionNumerical;
+      measure.hidden=!numeric.length;measure.textContent=numeric.length?measurement+': '+numeric.join(' · '):'';
+      range.value=String(state.length);value.textContent=isAngle?state.length+'°':g.length.toFixed(2);
+      range.setAttribute('aria-valuetext',isAngle?state.length+' '+T().constructionDegrees:g.length.toFixed(2)+' '+T().constructionUnits);
       canvas.setAttribute('aria-label',desc.title[prefs.lang]+'. '+desc.text[prefs.lang]);
       try{fallback.hidden=drawConstruction(canvas,g);}catch{fallback.hidden=false;}canvas.hidden=!fallback.hidden;
       prev.disabled=g.index===0;next.disabled=g.index===g.steps-1;
