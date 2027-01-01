@@ -1,12 +1,12 @@
 {
-  "build": "0.121-20270101.1",
+  "build": "0.122-20270101.1",
   "environment": "Node.js v24.24.0",
   "scope": "Service worker and Cache API test doubles with real SHA-256",
   "results": [
     {
       "id": "SW-MOCK-01",
       "result": "PASS",
-      "observed": "10개 자산 SHA-256 일치 후 설치 완료"
+      "observed": "11개 자산 SHA-256 일치 후 설치 완료"
     },
     {
       "id": "SW-MOCK-02",
@@ -97,6 +97,16 @@
       "id": "SW-MOCK-19",
       "result": "PASS",
       "observed": "고전 데이터 혼합 빌드 설치 거부"
+    },
+    {
+      "id": "SW-MOCK-20",
+      "result": "PASS",
+      "observed": "작도 엔진 오프라인 캐시 제공"
+    },
+    {
+      "id": "SW-MOCK-21",
+      "result": "PASS",
+      "observed": "작도 엔진 혼합 빌드 거부"
     }
   ]
 }

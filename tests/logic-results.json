@@ -1,5 +1,5 @@
 {
-  "build": "0.121-20270101.1",
+  "build": "0.122-20270101.1",
   "environment": "Node.js v24.24.0",
   "scope": "static and simulated DOM; not a real browser",
   "results": [
@@ -76,7 +76,7 @@
     {
       "id": "SW-STATIC-02",
       "result": "PASS",
-      "observed": "명시적 캐시 범위·10개 파일의 SHA-256·기존 캐시 미삭제"
+      "observed": "명시적 캐시 범위·11개 파일의 SHA-256·기존 캐시 미삭제"
     },
     {
       "id": "UI-LOGIC-07",
@@ -177,6 +177,56 @@
       "id": "CL-10",
       "result": "PASS",
       "observed": "증명 본문 검색·검색 결과 내 항목 선택"
+    },
+    {
+      "id": "GEO-01",
+      "result": "PASS",
+      "observed": "명제 I.1: 모든 길이 (61개)에서 두 원 교점과 세 변 일치"
+    },
+    {
+      "id": "GEO-02",
+      "result": "PASS",
+      "observed": "명제 I.2: 모든 길이에서 정삼각형, 연장선, 두 원 교점과 AL=BG=BC"
+    },
+    {
+      "id": "GEO-03",
+      "result": "PASS",
+      "observed": "명제 I.3: 모든 길이에서 C<AB, A–E–B 순서와 AE=C"
+    },
+    {
+      "id": "GEO-04",
+      "result": "PASS",
+      "observed": "모든 915개 단계·길이 조합의 유한 좌표·도형 범위·관련 출전·양언어"
+    },
+    {
+      "id": "GEO-05",
+      "result": "PASS",
+      "observed": "범위 초과·비정상 값과 미지원 명제 안전 처리"
+    },
+    {
+      "id": "GEO-06",
+      "result": "PASS",
+      "observed": "단계 진행에 따라 원·선·점이 추가되며 최종 측정은 마지막 단계만"
+    },
+    {
+      "id": "CON-UI-01",
+      "result": "PASS",
+      "observed": "명제 패널 3개, 각 버튼 및 캔버스에 의미 있는 안내"
+    },
+    {
+      "id": "CON-UI-02",
+      "result": "PASS",
+      "observed": "명제 1 단계 이동·종료·길이 조절·리셋·명제별 독립 상태"
+    },
+    {
+      "id": "CON-UI-03",
+      "result": "PASS",
+      "observed": "한국어/영어 변경 및 고전 읽기 모드 전환에서 단계 유지"
+    },
+    {
+      "id": "CON-UI-04",
+      "result": "PASS",
+      "observed": "Canvas 미지원 환경에서 단계 텍스트·버튼은 계속 작동"
     },
     {
       "id": "SW-UI-01",

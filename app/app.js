@@ -1,6 +1,6 @@
 'use strict';
 (() => {
-  const BUILD='0.121-20270101.1', KEY='moamathema.preferences.v1';
+  const BUILD='0.122-20270101.1', KEY='moamathema.preferences.v1';
   const GUIDE_KEY='moamathema.guide.progress.v1';
   const CLASSIC_KEY='moamathema.classics.progress.v1';
   const classicModes=['original','ko','en','both'];
@@ -45,7 +45,7 @@
     try{localStorage.setItem(GUIDE_KEY,JSON.stringify(guidePrefs));return true;}catch{return false;}
   }
   const systemTheme=matchMedia('(prefers-color-scheme: dark)');
-  function theme(){document.documentElement.dataset.theme=prefs.theme==='system'?(systemTheme.matches?'dark':'light'):prefs.theme;document.documentElement.dataset.size=prefs.size;}
+  function theme(){document.documentElement.dataset.theme=prefs.theme==='system'?(systemTheme.matches?'dark':'light'):prefs.theme;document.documentElement.dataset.size=prefs.size;document.querySelectorAll('.construction-canvas').forEach(c=>c.redrawDiagram?.());}
   systemTheme.addEventListener?.('change',theme);
   function persist(){
     try{localStorage.setItem(KEY,JSON.stringify(prefs));storageOK=true;return true;}catch{storageOK=false;return false;}
@@ -338,12 +338,68 @@
     }
     return grid;
   }
+  // Standalone diagram renderer; geometry and bilingual stage descriptions are independent.
+  const diagramPositions=new Map();
+  function drawConstruction(canvas,model){
+    const ctx=canvas.getContext?.('2d');if(!ctx)return false;
+    const W=440,H=360,scale=2;canvas.width=W*scale;canvas.height=H*scale;
+    ctx.setTransform(scale,0,0,scale,0,0);
+    const dark=document.documentElement.dataset.theme==='dark';
+    const color=dark?{bg:'#17262c',ink:'#f2f7f7',given:'#e5eff0',built:'#99d7de',extension:'#839ca4',circleA:'#e8b96d',circleB:'#93c3e9',result:'#76e5b6'}:{bg:'#f2f7f7',ink:'#173a43',given:'#263d49',built:'#146b7c',extension:'#526c75',circleA:'#97580b',circleB:'#315c9e',result:'#007850'};
+    ctx.fillStyle=color.bg;ctx.fillRect(0,0,W,H);
+    const [x0,y0,x1,y1]=model.bounds,k=Math.min((W-44)/(x1-x0),(H-40)/(y1-y0));
+    const px=p=>({x:W/2+(p.x-(x0+x1)/2)*k,y:H/2-(p.y-(y0+y1)/2)*k});
+    ctx.lineCap='round';ctx.lineJoin='round';
+    for(const c of model.circles){const p=px(c.center);ctx.beginPath();ctx.strokeStyle=color[c.style];ctx.lineWidth=1.6;ctx.setLineDash(c.style==='circleA'?[7,5]:[2,5]);ctx.arc(p.x,p.y,c.r*k,0,Math.PI*2);ctx.stroke();}
+    for(const line of model.lines){const a=px(line.a),b=px(line.b);ctx.beginPath();ctx.strokeStyle=color[line.style];ctx.lineWidth=line.style==='result'?4.3:line.style==='extension'?1.5:2.7;ctx.setLineDash(line.style==='extension'?[6,5]:[]);ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}
+    ctx.setLineDash([]);
+    for(const p of Object.values(model.points)){const v=px(p);ctx.fillStyle=color.ink;ctx.beginPath();ctx.arc(v.x,v.y,3.0,0,Math.PI*2);ctx.fill();}
+    ctx.font='700 17px system-ui,sans-serif';ctx.textBaseline='middle';ctx.lineWidth=4;ctx.strokeStyle=color.bg;ctx.fillStyle=color.ink;
+    for(const label of model.labels){const p=px(label.p),x=p.x+label.dx,y=p.y+label.dy;ctx.strokeText(label.name,x,y);ctx.fillText(label.name,x,y);}
+    return true;
+  }
+  function classicConstruction(p){
+    const api=window.MOA_CONSTRUCTIONS;
+    if(!api?.catalog[p.id])return null;
+    const model=api.catalog[p.id],state=diagramPositions.get(p.id)||{step:0,length:api.initial};
+    diagramPositions.set(p.id,state);
+    const section=el('section','construction-panel');section.dataset.diagram=p.id;
+    const heading=el('h3','classic-part-title',T().constructionTitle),sub=el('p','setting-hint',T().constructionNotice);
+    const canvas=el('canvas','construction-canvas');canvas.setAttribute('role','img');canvas.id='diagram-'+p.id;canvas.width=880;canvas.height=720;
+    canvas.textContent=T().constructionFallback;
+    const text=el('div','construction-description'),status=el('p','construction-status');status.setAttribute('role','status');status.setAttribute('aria-live','polite');
+    const explanation=el('p','construction-explanation'),refs=el('p','construction-refs'),measure=el('p','construction-measure'),fallback=el('p','setting-hint',T().constructionFallback);
+    text.append(status,explanation,refs,measure,fallback);
+    const control=el('div','construction-control'),prev=btn('← '+T().constructionPrev,'secondary',()=>change(-1)),next=btn(T().constructionNext+' →','primary',()=>change(1)),reset=btn(T().constructionReset,'secondary',()=>{state.step=0;state.length=api.initial;update();});
+    prev.id='diagram-prev-'+p.id;next.id='diagram-next-'+p.id;reset.id='diagram-reset-'+p.id;
+    const rangeBox=el('div','construction-range'),label=el('label','',T().constructionLength),range=el('input'),value=el('output','construction-value');
+    range.id='diagram-length-'+p.id;label.htmlFor=range.id;range.type='range';range.min=String(api.min);range.max=String(api.max);range.step='5';range.value=String(state.length);value.setAttribute('for',range.id);
+    range.addEventListener('input',()=>{state.length=Number(range.value);update();});
+    const change=d=>{state.step=Math.max(0,Math.min(model.length-1,state.step+d));update();};
+    const update=()=>{
+      const g=api.geometry(p.id,state.step,state.length),desc=g.description;state.step=g.index;state.length=Math.round(g.length*100);
+      status.textContent=T().constructionStep(g.index+1,g.steps)+' · '+desc.title[prefs.lang];
+      explanation.textContent=desc.text[prefs.lang];
+      refs.textContent=T().constructionRefs+': '+desc.refs.join(' · ');
+      const numeric=g.measure.map(([n,v])=>n+' = '+v.toFixed(2));
+      measure.hidden=!numeric.length;measure.textContent=numeric.length?T().constructionNumerical+': '+numeric.join(' · '):'';
+      range.value=String(state.length);value.textContent=g.length.toFixed(2);
+      range.setAttribute('aria-valuetext',g.length.toFixed(2)+' '+T().constructionUnits);
+      canvas.setAttribute('aria-label',desc.title[prefs.lang]+'. '+desc.text[prefs.lang]);
+      try{fallback.hidden=drawConstruction(canvas,g);}catch{fallback.hidden=false;}canvas.hidden=!fallback.hidden;
+      prev.disabled=g.index===0;next.disabled=g.index===g.steps-1;
+    };
+    control.append(prev,next,reset);rangeBox.append(label,range,value);section.append(heading,sub,canvas,text,control,rangeBox);canvas.redrawDiagram=update;update();
+    return section;
+  }
+
   function classicPassage(w,p){
     const section=el('article','guide-section classic-passage');section.dataset.passage=p.id;
     section.append(el('span','guide-kind',classicRef(p)),el('h2','classic-title',p.title[prefs.lang]));
     if(p.proof) section.append(el('h3','classic-part-title',T().classicStatement));
     section.append(classicTextGrid(w,p));
     if(p.proof){
+      const diagram=classicConstruction(p);if(diagram)section.append(diagram);
       const proof=el('section','classic-proof');proof.append(el('h3','classic-part-title',T().classicProof),classicTextGrid(w,p.proof));section.append(proof);
       section.append(el('p','setting-hint',T().classicDiagramNotice));
     }

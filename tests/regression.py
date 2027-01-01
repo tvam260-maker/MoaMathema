@@ -67,6 +67,13 @@ def run():
       check('CL-BR-06','명제 2와 작도 증명 구분',page.locator('[data-passage=i-prop-2]').count()==1 and page.locator('.classic-proof').count()==1)
       page.locator('#classic-next').click()
       check('CL-BR-07','다음 명제 이동과 종료 경계',page.locator('[data-passage=i-prop-3]').count()==1 and page.locator('#classic-next').is_disabled())
+      check('CON-BR-01','명제 3 작도 캔버스 표시',page.locator('#diagram-i-prop-3').is_visible())
+      for i in range(3): page.locator('#diagram-next-i-prop-3').click()
+      check('CON-BR-02','최종 단계 측정과 버튼 경계',page.locator('#diagram-next-i-prop-3').is_disabled() and 'AE = 1.00' in page.locator('.construction-measure').inner_text())
+      page.locator('#diagram-length-i-prop-3').focus();page.keyboard.press('End')
+      check('CON-BR-03','키보드 길이 조절 및 C<AB 유지','AE = 1.25' in page.locator('.construction-measure').inner_text() and 'AB = 2.60' in page.locator('.construction-measure').inner_text())
+      page.locator('#diagram-reset-i-prop-3').click()
+      check('CON-BR-04','단계 초기화',page.locator('#diagram-prev-i-prop-3').is_disabled() and page.locator('#diagram-length-i-prop-3').input_value()=='100')
       page.locator('a.back').click();page.wait_for_url('**/#classics')
       page.get_by_role('link',name='← Back to Home').click();page.wait_for_url('**/#home')
       check('UI-01g','홈 복귀',page.locator('.area-card').count()==8)
@@ -141,6 +148,6 @@ if __name__=='__main__':
         results.append({'id':'RUNTIME','result':'FAIL','observed':repr(e)})
         raise
     finally:
-        (ROOT/'tests'/'results.json').write_text(json.dumps({'build':'0.121-20270101.1','engine':'Chromium headless','results':results},ensure_ascii=False,indent=2))
+        (ROOT/'tests'/'results.json').write_text(json.dumps({'build':'0.122-20270101.1','engine':'Chromium headless','results':results},ensure_ascii=False,indent=2))
         print(f"{sum(x['result']=='PASS' for x in results)}/{len(results)} checks passed",flush=True)
     sys.exit(0 if all(x['result']=='PASS' for x in results) else 1)
