@@ -1,5 +1,5 @@
 {
-  "build": "0.122-20270101.1",
+  "build": "0.122-20270101.2",
   "environment": "Node.js v24.24.0",
   "scope": "static and simulated DOM; not a real browser",
   "results": [

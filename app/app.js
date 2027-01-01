@@ -1,6 +1,6 @@
 'use strict';
 (() => {
-  const BUILD='0.122-20270101.1', KEY='moamathema.preferences.v1';
+  const BUILD='0.122-20270101.2', KEY='moamathema.preferences.v1';
   const GUIDE_KEY='moamathema.guide.progress.v1';
   const CLASSIC_KEY='moamathema.classics.progress.v1';
   const classicModes=['original','ko','en','both'];
@@ -364,12 +364,11 @@
     const model=api.catalog[p.id],state=diagramPositions.get(p.id)||{step:0,length:api.initial};
     diagramPositions.set(p.id,state);
     const section=el('section','construction-panel');section.dataset.diagram=p.id;
-    const heading=el('h3','classic-part-title',T().constructionTitle),sub=el('p','setting-hint',T().constructionNotice);
+    const heading=el('h3','classic-part-title construction-heading',T().constructionTitle),sub=el('p','setting-hint construction-notice',T().constructionNotice);
     const canvas=el('canvas','construction-canvas');canvas.setAttribute('role','img');canvas.id='diagram-'+p.id;canvas.width=880;canvas.height=720;
-    canvas.textContent=T().constructionFallback;
     const text=el('div','construction-description'),status=el('p','construction-status');status.setAttribute('role','status');status.setAttribute('aria-live','polite');
     const explanation=el('p','construction-explanation'),refs=el('p','construction-refs'),measure=el('p','construction-measure'),fallback=el('p','setting-hint',T().constructionFallback);
-    text.append(status,explanation,refs,measure,fallback);
+    text.append(explanation,refs,measure,fallback);
     const control=el('div','construction-control'),prev=btn('← '+T().constructionPrev,'secondary',()=>change(-1)),next=btn(T().constructionNext+' →','primary',()=>change(1)),reset=btn(T().constructionReset,'secondary',()=>{state.step=0;state.length=api.initial;update();});
     prev.id='diagram-prev-'+p.id;next.id='diagram-next-'+p.id;reset.id='diagram-reset-'+p.id;
     const rangeBox=el('div','construction-range'),label=el('label','',T().constructionLength),range=el('input'),value=el('output','construction-value');
@@ -389,7 +388,7 @@
       try{fallback.hidden=drawConstruction(canvas,g);}catch{fallback.hidden=false;}canvas.hidden=!fallback.hidden;
       prev.disabled=g.index===0;next.disabled=g.index===g.steps-1;
     };
-    control.append(prev,next,reset);rangeBox.append(label,range,value);section.append(heading,sub,canvas,text,control,rangeBox);canvas.redrawDiagram=update;update();
+    control.append(prev,next,reset);rangeBox.append(label,range,value);section.append(heading,sub,status,control,rangeBox,canvas,text);canvas.redrawDiagram=update;update();
     return section;
   }
 

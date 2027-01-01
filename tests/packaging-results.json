@@ -1,5 +1,5 @@
 {
-  "build": "0.122-20270101.1",
+  "build": "0.122-20270101.2",
   "scope": "HTTP byte checks, preview hash, declared CSS text color pairs; not browser rendering",
   "results": [
     {

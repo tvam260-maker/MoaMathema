@@ -148,6 +148,6 @@ if __name__=='__main__':
         results.append({'id':'RUNTIME','result':'FAIL','observed':repr(e)})
         raise
     finally:
-        (ROOT/'tests'/'results.json').write_text(json.dumps({'build':'0.122-20270101.1','engine':'Chromium headless','results':results},ensure_ascii=False,indent=2))
+        (ROOT/'tests'/'results.json').write_text(json.dumps({'build':'0.122-20270101.2','engine':'Chromium headless','results':results},ensure_ascii=False,indent=2))
         print(f"{sum(x['result']=='PASS' for x in results)}/{len(results)} checks passed",flush=True)
     sys.exit(0 if all(x['result']=='PASS' for x in results) else 1)
